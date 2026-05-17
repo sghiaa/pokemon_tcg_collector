@@ -1,0 +1,85 @@
+{
+  "category": "Pokemon",
+  "id": "SV7a-018",
+  "illustrator": "Saya Tsuruta",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7a/018",
+  "localId": "018",
+  "name": "ムチュール",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 64,
+      "total": 94
+    },
+    "id": "SV7a",
+    "name": "楽園ドラゴーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    238
+  ],
+  "hp": 30,
+  "types": [
+    "Psychic"
+  ],
+  "description": "ちょっとでも 顔が 汚れると 水浴び。 体の 汚れは あまり 気にしていないみたい。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "name": "るんるんキッス",
+      "effect": "自分の山札から「基本エネルギー」を2枚まで選び、ベンチポケモン1匹につける。そして山札を切る。"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 0,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.881Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 787578,
+      "avg": 0.05,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.02,
+      "avg7": 0.04,
+      "avg30": 0.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

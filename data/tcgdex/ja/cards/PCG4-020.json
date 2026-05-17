@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "PCG4-020",
+  "localId": "020",
+  "name": "ho-oh ex",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "PCG4",
+    "name": "金の空、銀の海"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    250
+  ],
+  "hp": 110,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ゴールデンウィング",
+      "effect": "Ho-oh Exが相手の攻撃によるダメージによってノックアウトされた場合、あなたが好きな方法でHo-oh exに2つのエネルギーをあなたのポカモンに移動することができます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "レインボーバーン",
+      "effect": "Ho-Oh Exに取り付けられた各タイプの基本エネルギーカードに対して、10のダメージと20のダメージを与えます。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.569Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "SV1V-064",
+  "illustrator": "Pani Kobayashi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1V/064",
+  "localId": "064",
+  "name": "ワッカネズミ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1V",
+    "name": "バイオレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    924
+  ],
+  "hp": 30,
+  "types": [
+    "Colorless"
+  ],
+  "description": "どんなときでも ２匹は 一緒。 見つけた エサは ぴったりと 半分こして 仲良く 食べる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "かじる",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.655Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

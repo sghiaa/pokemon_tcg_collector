@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-210",
+  "illustrator": "sowsow",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/210",
+  "localId": "210",
+  "name": "ヒトカゲ",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    4
+  ],
+  "hp": 70,
+  "types": [
+    "Fire"
+  ],
+  "description": "生まれたときから しっぽに 炎が ともっている。 炎が 消えたとき その 命は 終わって しまう。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "まるやけ",
+      "effect": "場に出ているスタジアムをトラッシュする。"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire"
+      ],
+      "name": "ひをはく",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.481Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

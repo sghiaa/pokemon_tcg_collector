@@ -1,0 +1,93 @@
+{
+  "category": "Pokemon",
+  "id": "SV8-014",
+  "illustrator": "matazo",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8/014",
+  "localId": "014",
+  "name": "ウルガモス",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "SV8",
+    "name": "超電ブレイカー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    637
+  ],
+  "hp": 140,
+  "types": [
+    "Fire"
+  ],
+  "description": "炎の りんぷんを まき散らす。 危険なのは 高熱よりも あたりの 酸素が なくなること。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "きゅうけつ",
+      "effect": "相手のバトルポケモンに与えたダメージぶん、このポケモンのHPを回復する。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Fire",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "どとうのはばたき",
+      "effect": "このポケモンにも50ダメージ。",
+      "damage": 150
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.567Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 793448,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.03,
+      "avg30": 0.03,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

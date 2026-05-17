@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "PCG4-023",
+  "localId": "023",
+  "name": "スローブロ",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "PCG4",
+    "name": "金の空、銀の海"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    80
+  ],
+  "hp": 80,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "デュアルアーマー",
+      "effect": "Slowbroに精神エネルギーが付着している限り、Slowbroは水と精神型の両方です。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "並列ゲイン",
+      "effect": "各ポケモン（スローブロを含む）から1つのダメージカウンターを取り外します。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ローリングタックル",
+      "damage": 50
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.569Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

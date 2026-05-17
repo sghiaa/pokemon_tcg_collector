@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-063",
+  "illustrator": "GOSSAN",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/063",
+  "localId": "063",
+  "name": "ボルトロス",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    642
+  ],
+  "hp": 110,
+  "types": [
+    "Lightning"
+  ],
+  "description": "大空を 飛び回りながら あちこちに 雷を 落として 山火事を 起こすので 嫌われる。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "あくてんこう",
+      "effect": "このポケモンがバトル場にいるかぎり、自分のベンチポケモン全員は、相手のワザのダメージを受けない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Lightning"
+      ],
+      "name": "ギガントボルト",
+      "effect": "このポケモンにも90ダメージ。",
+      "damage": 140
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.480Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

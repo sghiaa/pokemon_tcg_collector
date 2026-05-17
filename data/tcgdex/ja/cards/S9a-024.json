@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-024",
+  "illustrator": "Akira Komayama",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/024",
+  "localId": "024",
+  "name": "ヒスイ イダイトウ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    902
+  ],
+  "hp": 120,
+  "types": [
+    "Water"
+  ],
+  "description": "遡上の旅路にて 志半ばに 散った 輩の魂を まとう。 ヒスイ 流れし 河川においては 敵うもの 皆無なり。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "うらみのダイブ",
+      "effect": "前の相手の番に、ワザのダメージで、自分のポケモンがきぜつしていたなら、90ダメージ追加し、相手のバトルポケモンをこんらんにする。",
+      "damage": "30＋"
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ジェットヘッド",
+      "damage": 80
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.821Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

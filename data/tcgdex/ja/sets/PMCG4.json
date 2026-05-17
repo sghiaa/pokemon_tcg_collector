@@ -1,0 +1,348 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 17,
+    "normal": 48,
+    "official": 65,
+    "reverse": 0,
+    "total": 65
+  },
+  "cards": [
+    {
+      "id": "PMCG4-001",
+      "localId": "001",
+      "name": "エカン"
+    },
+    {
+      "id": "PMCG4-002",
+      "localId": "002",
+      "name": "Zubat"
+    },
+    {
+      "id": "PMCG4-003",
+      "localId": "003",
+      "name": "奇妙な"
+    },
+    {
+      "id": "PMCG4-004",
+      "localId": "004",
+      "name": "グリマー"
+    },
+    {
+      "id": "PMCG4-005",
+      "localId": "005",
+      "name": "Koffing"
+    },
+    {
+      "id": "PMCG4-006",
+      "localId": "006",
+      "name": "暗い暗闇"
+    },
+    {
+      "id": "PMCG4-007",
+      "localId": "007",
+      "name": "暗いMuk"
+    },
+    {
+      "id": "PMCG4-008",
+      "localId": "008",
+      "name": "ダークアーボック"
+    },
+    {
+      "id": "PMCG4-009",
+      "localId": "009",
+      "name": "暗いゴルバット"
+    },
+    {
+      "id": "PMCG4-010",
+      "localId": "010",
+      "name": "暗いvileplume"
+    },
+    {
+      "id": "PMCG4-011",
+      "localId": "011",
+      "name": "暗いweezing"
+    },
+    {
+      "id": "PMCG4-012",
+      "localId": "012",
+      "name": "チャーマンダー"
+    },
+    {
+      "id": "PMCG4-013",
+      "localId": "013",
+      "name": "ポニータ"
+    },
+    {
+      "id": "PMCG4-014",
+      "localId": "014",
+      "name": "Dark Rapidash"
+    },
+    {
+      "id": "PMCG4-015",
+      "localId": "015",
+      "name": "ダークチャームレオン"
+    },
+    {
+      "id": "PMCG4-016",
+      "localId": "016",
+      "name": "ダークフレアロン"
+    },
+    {
+      "id": "PMCG4-017",
+      "localId": "017",
+      "name": "暗いカリザード"
+    },
+    {
+      "id": "PMCG4-018",
+      "localId": "018",
+      "name": "squirtle"
+    },
+    {
+      "id": "PMCG4-019",
+      "localId": "019",
+      "name": "Psyduck"
+    },
+    {
+      "id": "PMCG4-020",
+      "localId": "020",
+      "name": "Magikarp"
+    },
+    {
+      "id": "PMCG4-021",
+      "localId": "021",
+      "name": "暗いwartortle"
+    },
+    {
+      "id": "PMCG4-022",
+      "localId": "022",
+      "name": "ダークゴルダック"
+    },
+    {
+      "id": "PMCG4-023",
+      "localId": "023",
+      "name": "ダークバポレオン"
+    },
+    {
+      "id": "PMCG4-024",
+      "localId": "024",
+      "name": "ダークブラストワイズ"
+    },
+    {
+      "id": "PMCG4-025",
+      "localId": "025",
+      "name": "暗いギャラドス"
+    },
+    {
+      "id": "PMCG4-026",
+      "localId": "026",
+      "name": "マグナイト"
+    },
+    {
+      "id": "PMCG4-027",
+      "localId": "027",
+      "name": "Voltorb"
+    },
+    {
+      "id": "PMCG4-028",
+      "localId": "028",
+      "name": "暗い電極"
+    },
+    {
+      "id": "PMCG4-029",
+      "localId": "029",
+      "name": "ダークジョルテオン"
+    },
+    {
+      "id": "PMCG4-030",
+      "localId": "030",
+      "name": "ダークマグネトン"
+    },
+    {
+      "id": "PMCG4-031",
+      "localId": "031",
+      "name": "アブラ"
+    },
+    {
+      "id": "PMCG4-032",
+      "localId": "032",
+      "name": "slowpoke"
+    },
+    {
+      "id": "PMCG4-033",
+      "localId": "033",
+      "name": "ドロージー"
+    },
+    {
+      "id": "PMCG4-034",
+      "localId": "034",
+      "name": "暗いカダブラ"
+    },
+    {
+      "id": "PMCG4-035",
+      "localId": "035",
+      "name": "ダークアラカザム"
+    },
+    {
+      "id": "PMCG4-036",
+      "localId": "036",
+      "name": "暗いスローブロ"
+    },
+    {
+      "id": "PMCG4-037",
+      "localId": "037",
+      "name": "暗い催眠"
+    },
+    {
+      "id": "PMCG4-038",
+      "localId": "038",
+      "name": "ディグレット"
+    },
+    {
+      "id": "PMCG4-039",
+      "localId": "039",
+      "name": "マンキー"
+    },
+    {
+      "id": "PMCG4-040",
+      "localId": "040",
+      "name": "マチョップ"
+    },
+    {
+      "id": "PMCG4-041",
+      "localId": "041",
+      "name": "ダークプライムエーパー"
+    },
+    {
+      "id": "PMCG4-042",
+      "localId": "042",
+      "name": "暗いマチョーク"
+    },
+    {
+      "id": "PMCG4-043",
+      "localId": "043",
+      "name": "ダークディグトリオ"
+    },
+    {
+      "id": "PMCG4-044",
+      "localId": "044",
+      "name": "暗いマチャンプ"
+    },
+    {
+      "id": "PMCG4-045",
+      "localId": "045",
+      "name": "ラッタタ"
+    },
+    {
+      "id": "PMCG4-046",
+      "localId": "046",
+      "name": "暗いラティテート"
+    },
+    {
+      "id": "PMCG4-047",
+      "localId": "047",
+      "name": "meowth"
+    },
+    {
+      "id": "PMCG4-048",
+      "localId": "048",
+      "name": "暗いペルシャ語"
+    },
+    {
+      "id": "PMCG4-049",
+      "localId": "049",
+      "name": "Eevee"
+    },
+    {
+      "id": "PMCG4-050",
+      "localId": "050",
+      "name": "ポリゴン"
+    },
+    {
+      "id": "PMCG4-051",
+      "localId": "051",
+      "name": "ドラチーニ"
+    },
+    {
+      "id": "PMCG4-052",
+      "localId": "052",
+      "name": "ダークドラゴンエア"
+    },
+    {
+      "id": "PMCG4-053",
+      "localId": "053",
+      "name": "暗いドラゴナイト"
+    },
+    {
+      "id": "PMCG4-054",
+      "localId": "054",
+      "name": "寝る！"
+    },
+    {
+      "id": "PMCG4-055",
+      "localId": "055",
+      "name": "掘り"
+    },
+    {
+      "id": "PMCG4-056",
+      "localId": "056",
+      "name": "GOOPガス攻撃"
+    },
+    {
+      "id": "PMCG4-057",
+      "localId": "057",
+      "name": "毎晩のごみ走り"
+    },
+    {
+      "id": "PMCG4-058",
+      "localId": "058",
+      "name": "チャレンジ！"
+    },
+    {
+      "id": "PMCG4-059",
+      "localId": "059",
+      "name": "詐欺師オークの復ven"
+    },
+    {
+      "id": "PMCG4-060",
+      "localId": "060",
+      "name": "上司のやり方"
+    },
+    {
+      "id": "PMCG4-061",
+      "localId": "061",
+      "name": "ロケットのスニーク攻撃"
+    },
+    {
+      "id": "PMCG4-062",
+      "localId": "062",
+      "name": "これがチームロケットが来ます！"
+    },
+    {
+      "id": "PMCG4-063",
+      "localId": "063",
+      "name": "ポーションエネルギー"
+    },
+    {
+      "id": "PMCG4-064",
+      "localId": "064",
+      "name": "フルヒールエネルギー"
+    },
+    {
+      "id": "PMCG4-065",
+      "localId": "065",
+      "name": "レインボーエネルギー"
+    }
+  ],
+  "id": "PMCG4",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "ロケット団",
+  "releaseDate": "1997-11-21",
+  "serie": {
+    "id": "PMCG",
+    "name": "ポケットモンスターカードゲーム"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-110",
+  "illustrator": "PLANETA Mochizuki",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/110",
+  "localId": "110",
+  "name": "ギラティナV",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 220,
+  "types": [
+    "Dragon"
+  ],
+  "stage": "Basic",
+  "suffix": "V",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "アビスシーク",
+      "effect": "自分の山札を上から4枚見て、その中からカードを2枚選び、手札に加える。残りのカードはロストゾーンに置く。"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "ひきさく",
+      "effect": "このワザのダメージは、相手のバトルポケモンにかかっている効果を計算しない。",
+      "damage": 160
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

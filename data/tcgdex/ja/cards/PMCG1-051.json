@@ -1,0 +1,57 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG1-051",
+  "localId": "051",
+  "name": "サンドシュー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 102
+    },
+    "id": "PMCG1",
+    "name": "拡張パック"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    27
+  ],
+  "hp": 40,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "砂attack",
+      "effect": "防衛ポケモンが相手の次のターン中に攻撃を試みた場合、対戦相手はコインをひっくり返します。尾の場合、その攻撃は何もしません。",
+      "damage": 10
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.389Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

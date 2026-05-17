@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "neo3-011",
+  "localId": "011",
+  "name": "ho-oh",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 57,
+      "total": 57
+    },
+    "id": "neo3",
+    "name": "めざめる伝説",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo3/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    250
+  ],
+  "hp": 90,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "ストーク",
+      "effect": "デッキを検索して消防剤カードを検索し、Ho-Ohに添付することができます。その後、デッキをシャッフルします。"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Fire"
+      ],
+      "name": "神聖な火",
+      "effect": "コインをひっくり返します。頭の場合は、対戦相手のポケモンを1つ選択します。この攻撃は、そのポケモンに40のダメージを与えます。衰弱と抵抗を適用しないでください。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "S12-024",
+  "illustrator": "Souichirou Gunjima",
+  "image": "https://assets.tcgdex.net/ja/S/S12/024",
+  "localId": "024",
+  "name": "ピカチュウ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    25
+  ],
+  "hp": 70,
+  "types": [
+    "Lightning"
+  ],
+  "description": "つくる 電気が 強力な ピカチュウほど ほっぺの 袋は 軟らかく よく 伸びるぞ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "ピカストライク",
+      "effect": "前の自分の番、自分の「デデンネ」が「デデショート」を使っていたなら、180ダメージ追加。",
+      "damage": "20＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 680163,
+      "avg": 0.23,
+      "low": 0.02,
+      "trend": 0.26,
+      "avg1": 0.45,
+      "avg7": 0.11,
+      "avg30": 0.2,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

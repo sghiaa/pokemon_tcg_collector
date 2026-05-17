@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG3-027",
+  "localId": "027",
+  "name": "slowpoke",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 48,
+      "total": 48
+    },
+    "id": "PMCG3",
+    "name": "化石の秘密"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    79
+  ],
+  "hp": 50,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "間隔",
+      "effect": "コインをひっくり返します。頭の場合は、slowpokeからダメージカウンターを取り外します。 SlowPokeにダメージカウンターがない場合、この攻撃は使用できません。"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Psychic"
+      ],
+      "name": "清掃",
+      "effect": "この攻撃を使用するために、SlowPokeに取り付けられた1つのサイキックエネルギーカードを捨てます。廃棄の山からトレーナーカードを手に入れてください。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.378Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-086",
+  "illustrator": "GIDORA",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/086",
+  "localId": "086",
+  "name": "イダイナキバ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    984
+  ],
+  "hp": 140,
+  "types": [
+    "Fighting"
+  ],
+  "description": "近年 目撃例が ある。 イダイナキバという 名は ある本に 記された 生物から 取られた。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "じばんほうかい",
+      "effect": "相手の山札を上から1枚トラッシュする。この番、手札から「古代」のサポートを出して使っていたなら、さらに3枚トラッシュする。"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "きょだいなキバ",
+      "damage": 160
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

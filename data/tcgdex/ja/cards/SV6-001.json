@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-001",
+  "illustrator": "Naoyo Kimura",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/001",
+  "localId": "001",
+  "name": "ヒマナッツ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    191
+  ],
+  "hp": 40,
+  "types": [
+    "Grass"
+  ],
+  "description": "とても ひ弱。 襲われても 葉っぱを 必死に 振りまわして 追い払うのが やっとだ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "タネマシンガン",
+      "effect": "コインを4回投げ、オモテの数×10ダメージ。",
+      "damage": "10×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

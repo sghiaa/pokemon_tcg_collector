@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "SV3-133",
+  "illustrator": "Toshinao Aoki",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3/133",
+  "localId": "133",
+  "name": "コオリッポex",
+  "set": {
+    "cardCount": {
+      "official": 108,
+      "total": 141
+    },
+    "id": "SV3",
+    "name": "黒炎の支配者"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 210,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Basic",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Water"
+      ],
+      "name": "アツアツブロック",
+      "effect": "このポケモンについているエネルギーを1個選び、トラッシュする。次の相手の番、このワザを受けたポケモンは、ワザが使えない。",
+      "damage": 160
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.645Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV7-052",
+  "illustrator": "Mitsuhiro Arita",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7/052",
+  "localId": "052",
+  "name": "ドサイドン",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 135
+    },
+    "id": "SV7",
+    "name": "ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    464
+  ],
+  "hp": 200,
+  "types": [
+    "Fighting"
+  ],
+  "description": "脳は サイドンよりも 小さいが そのぶんの エネルギーを すべて 戦いに 使うので 強いのだ。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ワイドウォール",
+      "effect": "このポケモンがバトル場にいるかぎり、自分のポケモン全員は、相手が手札からサポートを出して使ったとき、その効果を受けない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ドリルライナー",
+      "effect": "相手のバトルポケモンについているエネルギーを1個選び、トラッシュする。",
+      "damage": 180
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.514Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 779066,
+      "avg": 0.06,
+      "low": 0.02,
+      "trend": 0.08,
+      "avg1": 0.03,
+      "avg7": 0.06,
+      "avg30": 0.12,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

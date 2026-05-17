@@ -1,0 +1,63 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG5-056",
+  "localId": "056",
+  "name": "Surge's Rattata中t",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "PMCG5",
+    "name": "リーダーズスタジアム"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    19
+  ],
+  "hp": 30,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "フォーカスエネルギー",
+      "effect": "次のターン中、サージ中佐のラッタタクイック攻撃ベースの損傷は2倍になります。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "クイック攻撃",
+      "effect": "コインをひっくり返します。頭の場合、この攻撃は10ダメージに加えて20ダメージを与えます。尾の場合、この攻撃は10ダメージを与えます。"
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

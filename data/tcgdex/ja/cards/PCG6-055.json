@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "PCG6-055",
+  "localId": "055",
+  "name": "麻山",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG6",
+    "name": "ホロンの研究塔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    297
+  ],
+  "hp": 80,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "反転オーラ",
+      "effect": "相手よりも多くの賞品が残っている限り、Hariyamaのそれぞれの攻撃は、アクティブなポカモン（脱力感と抵抗を適用する前に）に20個のダメージを与え、アクティブポカモンによって行われたダメージが20倍になります（衰弱と抵抗を適用した後）。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スラッププッシュ",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "ブリックスマッシュ",
+      "effect": "この攻撃の損傷は、抵抗、ポケの提唱、ポケボディ、または防御ポケモンに対するその他の影響の影響を受けません。",
+      "damage": 50
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.315Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

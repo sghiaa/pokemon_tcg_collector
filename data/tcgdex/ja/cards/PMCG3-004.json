@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG3-004",
+  "localId": "004",
+  "name": "アーボック",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 48,
+      "total": 48
+    },
+    "id": "PMCG3",
+    "name": "化石の秘密"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    24
+  ],
+  "hp": 60,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "テロストライキ",
+      "effect": "コインをひっくり返します。頭と相手がベンチポケモンを持っている場合、彼または彼女はそれらの1つを選択し、防御ポケモンでそれを切り替えます。 （ポケモンを切り替える前にダメージを与えます。）",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Colorless"
+      ],
+      "name": "毒の牙",
+      "effect": "防御ポケモンは現在中毒になっています。",
+      "damage": 20
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.377Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

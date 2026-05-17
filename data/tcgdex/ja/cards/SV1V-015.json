@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV1V-015",
+  "illustrator": "Tika Matsuno",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1V/015",
+  "localId": "015",
+  "name": "ガーディ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1V",
+    "name": "バイオレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    58
+  ],
+  "hp": 90,
+  "types": [
+    "Fire"
+  ],
+  "description": "人懐こく 誠実な 性格。 敵には ほえて かみつき 追い払おうとする。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "もえあがる",
+      "effect": "自分の山札から「基本エネルギー」を2枚まで選び、このポケモンにつける。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Fire"
+      ],
+      "name": "ほのおのツメ",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.654Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 693089,
+      "avg": 0.12,
+      "low": 0.02,
+      "trend": 0.13,
+      "avg1": 0.1,
+      "avg7": 0.12,
+      "avg30": 0.08,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

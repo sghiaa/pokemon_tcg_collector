@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "SVLN-001",
+  "illustrator": "satoma",
+  "image": "https://assets.tcgdex.net/ja/SV/SVLN/001",
+  "localId": "001",
+  "name": "マンタイン",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 22,
+      "total": 22
+    },
+    "id": "SVLN",
+    "name": "スターターセット テラスタイプ：ステラ ニンフィアex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    226
+  ],
+  "hp": 110,
+  "types": [
+    "Water"
+  ],
+  "description": "泳いで スピードが のってくると 波の上に 飛びだし そのまま １００メートルも 滑空 する。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "スプラッシュ",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "ウォーターダイブ",
+      "effect": "相手のポケモン1匹に、50ダメージ。［ベンチは弱点・抵抗力を計算しない。］"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:45.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

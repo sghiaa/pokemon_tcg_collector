@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "SV9a-009",
+  "illustrator": "Tetsu Kayama",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9a/009",
+  "localId": "009",
+  "name": "カジッチュ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "SV9a",
+    "name": "熱風のアリーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    840
+  ],
+  "hp": 40,
+  "types": [
+    "Grass"
+  ],
+  "description": "りんごの 果肉を 食べて 育つ。 体液で 皮の 強度を 高めつつ 腐らないようにする。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "プチドレイン",
+      "effect": "このポケモンのHPを「10」回復する。",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.751Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

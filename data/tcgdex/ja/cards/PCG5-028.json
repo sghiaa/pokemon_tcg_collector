@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "PCG5-028",
+  "localId": "028",
+  "name": "シーレオ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG5",
+    "name": "まぼろしの森"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    364
+  ],
+  "hp": 70,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "パワー循環",
+      "effect": "ターン中（攻撃の前）になったら、廃棄パイルを基本的なエネルギーカードで検索し、相手に見せて、デッキの上に置くことができます。もしそうなら、Sealeoに1つのダメージカウンターを入れます。シーレオが特別な状態の影響を受けている場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "突進します",
+      "damage": 30
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.315Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

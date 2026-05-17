@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG4-014",
+  "localId": "014",
+  "name": "Dark Rapidash",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 65,
+      "total": 65
+    },
+    "id": "PMCG4",
+    "name": "ロケット団"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    78
+  ],
+  "hp": 60,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "リアキック",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire"
+      ],
+      "name": "炎の柱",
+      "effect": "この攻撃を使用すると、Dark Rapidashに取り付けられた1つのFire Energyカードを破棄できます。そうであり、相手がベンチでポケモンを持っている場合は、そのうち1つを選択すると、この攻撃は10ダメージを与えます。 （ベンチポケモンに衰弱と抵抗を適用しないでください。）",
+      "damage": 30
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.724Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-013",
+  "illustrator": "N-DESIGN Inc.",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/013",
+  "localId": "013",
+  "name": "リザードンV",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 220,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Basic",
+  "suffix": "V",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Colorless"
+      ],
+      "name": "やきつくす",
+      "effect": "ダメージを与える前に、相手のバトルポケモンについている「ポケモンのどうぐ」をトラッシュする。",
+      "damage": 90
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Fire",
+        "Colorless"
+      ],
+      "name": "ヒートブラスト",
+      "damage": 180
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

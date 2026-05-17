@@ -1,0 +1,78 @@
+{
+  "category": "Pokemon",
+  "id": "SV9a-031",
+  "illustrator": "Shibuzoh.",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9a/031",
+  "localId": "031",
+  "name": "フローゼル",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "SV9a",
+    "name": "熱風のアリーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    419
+  ],
+  "hp": 120,
+  "types": [
+    "Water"
+  ],
+  "description": "浮き袋を ふくらませると 人を 背中に 乗せることが できる。 浮き袋を しぼませて 潜る。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "うずしお",
+      "effect": "相手のバトルポケモンについているエネルギーを1個選び、トラッシュする。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "アクアスラッシュ",
+      "effect": "次の自分の番、このポケモンはワザが使えない。",
+      "damage": 140
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.752Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

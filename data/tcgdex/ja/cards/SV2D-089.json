@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "SV2D-089",
+  "illustrator": "Eske Yoshinob",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2D/089",
+  "localId": "089",
+  "name": "オンバーンex",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2D",
+    "name": "クレイバースト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 260,
+  "types": [
+    "Dragon"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "おんみつひこう",
+      "effect": "次の相手の番、このポケモンはたねポケモンからワザのダメージを受けない。",
+      "damage": 70
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Darkness"
+      ],
+      "name": "ドミネートエコー",
+      "effect": "次の相手の番、相手は手札から特殊エネルギーを出してつけられず、スタジアムも出せない。",
+      "damage": 140
+    }
+  ],
+  "retreat": 0,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.256Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 705362,
+      "avg": 0.27,
+      "low": 0.07,
+      "trend": 0.21,
+      "avg1": 0.25,
+      "avg7": 0.2,
+      "avg30": 0.27,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

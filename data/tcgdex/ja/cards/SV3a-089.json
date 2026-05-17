@@ -1,0 +1,42 @@
+{
+  "category": "Trainer",
+  "id": "SV3a-089",
+  "illustrator": "En Morikura",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3a/089",
+  "localId": "089",
+  "name": "パラソルおねえさん",
+  "set": {
+    "cardCount": {
+      "official": 62,
+      "total": 92
+    },
+    "id": "SV3a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "自分の手札をすべて山札にもどして切る。その後、山札を4枚引く。後攻プレイヤーの最初の番に使ったなら、引く枚数は8枚になる。",
+  "trainerType": "Supporter",
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.755Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

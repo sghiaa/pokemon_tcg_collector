@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG4-050",
+  "localId": "050",
+  "name": "ポリゴン",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 65,
+      "total": 65
+    },
+    "id": "PMCG4",
+    "name": "ロケット団"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    137
+  ],
+  "hp": 40,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "変換1",
+      "effect": "防御するポケモンが弱点を持っている場合、それを無色の以外の選択の種類に変更することができます。 （いずれかのポケモンがこの効果を終了するかのいずれかのベンチを作成します。）"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "PSYBEAM",
+      "effect": "コインをひっくり返します。頭の場合、防御ポケモンは混乱しています。",
+      "damage": 20
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.724Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

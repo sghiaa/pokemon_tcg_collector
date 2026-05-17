@@ -1,0 +1,88 @@
+{
+  "category": "Pokemon",
+  "id": "SV5K-074",
+  "illustrator": "sowsow",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5K/074",
+  "localId": "074",
+  "name": "ドーミラー",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 71
+    },
+    "id": "SV5K",
+    "name": "ワイルドフォース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    436
+  ],
+  "hp": 80,
+  "types": [
+    "Psychic"
+  ],
+  "description": "ドーミラーの 背中の 模様には 神秘的な 力が 宿ると 昔の 人たちは 信じていた。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "ミラーアタック",
+      "effect": "相手のバトルポケモンがポケモンなら、30ダメージ追加。",
+      "damage": "10+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.457Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 752793,
+      "avg": 0.02,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.03,
+      "avg30": 0.04,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

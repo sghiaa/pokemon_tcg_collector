@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG4-008",
+  "localId": "008",
+  "name": "ダークアーボック",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 65,
+      "total": 65
+    },
+    "id": "PMCG4",
+    "name": "ロケット団"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    24
+  ],
+  "hp": 60,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Grass"
+      ],
+      "name": "見詰める",
+      "effect": "対戦相手のポケモンを1つ選択します。この攻撃は、そのポケモンに10ダメージを与えます。この攻撃に衰弱と抵抗を適用しないでください。 （衰弱と抵抗を適用した後に発生する他の効果はまだ起こります。）そのポケモンにポケモンの力がある場合、そのパワーは相手の次のターンの終わりまで機能しなくなります。"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Grass"
+      ],
+      "name": "毒蒸気",
+      "effect": "防御ポケモンは現在中毒になっています。この攻撃は、相手のベンチポケモンのそれぞれに10ダメージを与えます。 （ベンチポケモンに衰弱と抵抗を適用しないでください。）",
+      "damage": 10
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.723Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

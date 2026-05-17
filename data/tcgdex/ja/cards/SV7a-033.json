@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV7a-033",
+  "illustrator": "KEIICHIRO ITO",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7a/033",
+  "localId": "033",
+  "name": "オトスパス",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 64,
+      "total": 94
+    },
+    "id": "SV7a",
+    "name": "楽園ドラゴーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    853
+  ],
+  "hp": 140,
+  "types": [
+    "Fighting"
+  ],
+  "description": "全身が 筋肉の 塊。 触手を 使って 繰りだす 絞め技の 威力は 凄まじい。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "チョップ",
+      "damage": 40
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "テンタクルレイジ",
+      "effect": "このワザは、このポケモンにダメカンがのっているなら、エネルギー1個で使える。",
+      "damage": 130
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.882Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

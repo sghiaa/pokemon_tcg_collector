@@ -1,0 +1,70 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-132",
+  "illustrator": "chibi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/132",
+  "localId": "132",
+  "name": "レジギガス",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    486
+  ],
+  "hp": 160,
+  "types": [
+    "Colorless"
+  ],
+  "description": "特殊な 氷山や 岩石 マグマから 自分の 姿に 似た ポケモンを つくったと 言われる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ジュエルブレイク",
+      "effect": "相手のバトルポケモンが「テラスタル」のポケモンなら、230ダメージ追加。",
+      "damage": "100+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

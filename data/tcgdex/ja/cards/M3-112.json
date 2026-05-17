@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "M3-112",
+  "illustrator": "Cona Nitanda",
+  "localId": "112",
+  "name": "メガピクシーex",
+  "rarity": "Special illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 117
+    },
+    "id": "M3",
+    "name": "ムニキスゼロ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    36
+  ],
+  "hp": 320,
+  "types": [
+    "Psychic"
+  ],
+  "evolveFrom": "ピッピ",
+  "description": "",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ひかりのつばさ",
+      "effect": "このポケモンは、相手のポケモンから特性の効果を受けない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Psychic"
+      ],
+      "name": "シューティングムーン",
+      "effect": "のぞむなら、自分の手札からエネルギーを4枚までトラッシュし、その枚数×40ダメージ追加。",
+      "damage": "120+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.975Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 868122,
+      "avg": 27.75,
+      "low": 23,
+      "trend": 28.74,
+      "avg1": 25.72,
+      "avg7": 28.7,
+      "avg30": 27.62,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

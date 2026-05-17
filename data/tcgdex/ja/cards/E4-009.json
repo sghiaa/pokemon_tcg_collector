@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "E4-009",
+  "localId": "009",
+  "name": "クロバット",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 88,
+      "total": 91
+    },
+    "id": "E4",
+    "name": "裂けた大地"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    169
+  ],
+  "hp": 90,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "キャリーオフ",
+      "effect": "ターン中に（攻撃の前に）、コインをひっくり返すことができます。頭の場合は、相手の手を見てください。対戦相手がベビーポクモン、基本的なポクモン、または進化カードを持っている場合は、そのうち1枚を選択します。あなたの対戦相手はそのカードを彼または彼女のデッキにシャッフルします。クロバットが特別な状態の影響を受けている場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ダブルクロス",
+      "effect": "2つのコインをフリップします。この攻撃は、ヘッド数の40回のダメージ倍になります。両方が尾である場合、防御するポケモンは混乱し、毒されます。"
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.663Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

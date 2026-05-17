@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV1V-044",
+  "illustrator": "Haru Akasaka",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1V/044",
+  "localId": "044",
+  "name": "フラージェス",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1V",
+    "name": "バイオレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    671
+  ],
+  "hp": 140,
+  "types": [
+    "Psychic"
+  ],
+  "description": "フラージェスの 作った 花園は 心と 体を 癒す パワーが 絶えず 降り注いでいるという。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ブルームガーデン",
+      "effect": "このポケモンがいるかぎり、自分のポケモン全員の弱点は、すべてなくなる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ムーンフォース",
+      "effect": "次の相手の番、このワザを受けたポケモンが使うワザのダメージは「-30」される。",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.654Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 693119,
+      "avg": 0.05,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.05,
+      "avg30": 0.06,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

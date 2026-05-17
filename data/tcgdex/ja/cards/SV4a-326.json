@@ -1,0 +1,79 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-326",
+  "illustrator": "PLANETA Tsuji",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/326",
+  "localId": "326",
+  "name": "フーディンex",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 310,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Stage2",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "マインドジャック",
+      "effect": "相手のベンチポケモンの数×30ダメージ追加。",
+      "damage": "90+"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Psychic"
+      ],
+      "name": "ディメンションハンド",
+      "effect": "このワザは、このポケモンがベンチにいても使える。",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.481Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

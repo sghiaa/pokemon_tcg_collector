@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "S12-013",
+  "illustrator": "Tika Matsuno",
+  "image": "https://assets.tcgdex.net/ja/S/S12/013",
+  "localId": "013",
+  "name": "メラルバ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    636
+  ],
+  "hp": 80,
+  "types": [
+    "Fire"
+  ],
+  "description": "はるか 昔の 人々は メラルバは 太陽から 落っこちてきたと 信じていた。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "ひだね",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 680152,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.02,
+      "avg30": 0.03,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

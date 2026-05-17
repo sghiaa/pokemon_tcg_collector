@@ -1,0 +1,93 @@
+{
+  "category": "Pokemon",
+  "id": "SV2D-011",
+  "illustrator": "Shiburingaru",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2D/011",
+  "localId": "011",
+  "name": "バクーダ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2D",
+    "name": "クレイバースト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    323
+  ],
+  "hp": 140,
+  "types": [
+    "Fire"
+  ],
+  "description": "火山の 火口で 生活する。 １０年ごとに 背中の コブが 大噴火することで 有名だ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "ふんか",
+      "effect": "おたがいの山札を上から1枚ずつトラッシュし、その中にあるエネルギーの枚数×100ダメージ追加。",
+      "damage": "50+"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Colorless"
+      ],
+      "name": "ばくねつスタンプ",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.255Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 705315,
+      "avg": 0.06,
+      "low": 0.02,
+      "trend": 0.07,
+      "avg1": 0.07,
+      "avg7": 0.07,
+      "avg30": 0.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

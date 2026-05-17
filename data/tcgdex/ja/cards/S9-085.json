@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "S9-085",
+  "illustrator": "Mina Nakai",
+  "image": "https://assets.tcgdex.net/ja/S/S9/085",
+  "localId": "085",
+  "name": "チラーミィ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 127
+    },
+    "id": "S9",
+    "name": "スターバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    572
+  ],
+  "hp": 60,
+  "types": [
+    "Colorless"
+  ],
+  "description": "しっぽで 汚れを 払い落す。 掃除を するときに 助かるが 潔癖症 なので 大変。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "なかまをよぶ",
+      "effect": "自分の山札からたねポケモンを2枚まで選び、ベンチに出す。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "はたく",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.288Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 605936,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.05,
+      "avg7": 0.04,
+      "avg30": 0.04,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

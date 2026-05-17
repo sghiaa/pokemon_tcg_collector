@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "SV7a-068",
+  "illustrator": "Mitsuhiro Arita",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7a/068",
+  "localId": "068",
+  "name": "ハギギシリ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 64,
+      "total": 94
+    },
+    "id": "SV7a",
+    "name": "楽園ドラゴーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    779
+  ],
+  "hp": 110,
+  "types": [
+    "Water"
+  ],
+  "description": "歯ぎしりで 起こる 波紋に 陽の光が 反射するとき まわりの 水は 眩いばかりに きらめく。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "はんげき",
+      "effect": "このポケモンが、バトル場で相手のポケモンからワザのダメージを受けたとき、ワザを使ったポケモンにダメカンを3個のせる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "かじりつく",
+      "effect": "次の相手の番、このワザを受けたポケモンは、にげられない。",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.882Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 787572,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.04,
+      "avg30": 0.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

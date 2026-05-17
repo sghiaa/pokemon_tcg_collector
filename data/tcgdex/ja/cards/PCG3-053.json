@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "PCG3-053",
+  "localId": "053",
+  "name": "ラッタタ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 84,
+      "total": 85
+    },
+    "id": "PCG3",
+    "name": "ロケット団の逆襲"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    19
+  ],
+  "hp": 40,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "スクランブル",
+      "effect": "対戦相手が彼または彼女のアクティブなPokã©MonとしてPokã©Mon-Exを持っている限り、Rattataのリトリートコストは0です。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "フューリースワイプ",
+      "effect": "3コインをフリップします。この攻撃は、ヘッド数の10倍のダメージを与えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.235Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

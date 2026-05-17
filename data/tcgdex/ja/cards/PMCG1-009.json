@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG1-009",
+  "localId": "009",
+  "name": "カクナ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 102
+    },
+    "id": "PMCG1",
+    "name": "拡張パック"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    14
+  ],
+  "hp": 80,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "硬直",
+      "effect": "コインをひっくり返します。頭の場合は、相手の次のターン中にカクナにすべての損害を与えないようにします。 （攻撃の他の影響はまだ発生しています。）"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass"
+      ],
+      "name": "毒パウダー",
+      "effect": "コインをひっくり返します。頭の場合、防御ポケモンは現在毒されています。",
+      "damage": 20
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.389Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

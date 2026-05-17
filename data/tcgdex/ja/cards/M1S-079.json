@@ -1,0 +1,70 @@
+{
+  "category": "Pokemon",
+  "id": "M1S-079",
+  "illustrator": "5ban Graphics",
+  "localId": "079",
+  "name": "メガラティアスex",
+  "rarity": "Secret Rare",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1S",
+    "name": "メガシンフォニア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    380
+  ],
+  "hp": 280,
+  "types": [
+    "Dragon"
+  ],
+  "stage": "Basic",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ひるがえす",
+      "effect": "のぞむなら、このポケモンをベンチポケモンと入れ替える。",
+      "damage": 40
+    },
+    {
+      "cost": [
+        "Fire",
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "ミラージュインパルス",
+      "effect": "このポケモンについているエネルギーを、すべてトラッシュする。",
+      "damage": 300
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.754Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

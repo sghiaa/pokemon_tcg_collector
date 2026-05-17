@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "neo3-010",
+  "localId": "010",
+  "name": "entei",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 57,
+      "total": 57
+    },
+    "id": "neo3",
+    "name": "めざめる伝説",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo3/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    244
+  ],
+  "hp": 80,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "name": "ハウル",
+      "effect": "あなたがあなたの手からenteiをプレイするとき、あなたはあなたのデッキのトップ5カードを捨てることができます。 <em>（それよりもデッキにカードが少ない場合は、それらすべてを捨ててください。）</em>それらのいずれかがファイアエネルギーカードである場合は、選択したファイアポケモンのいずれかに添付してください。このパワーを使用して、順番を終了します。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Fire"
+      ],
+      "name": "炎を焼きます",
+      "effect": "Enteiに取り付けられた2つのファイヤーエネルギーカードを廃棄すると、この攻撃は何もしません。",
+      "damage": 60
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

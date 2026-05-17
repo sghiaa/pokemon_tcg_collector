@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-098",
+  "illustrator": "Tomowaka",
+  "localId": "098",
+  "name": "ダルマッカ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    554
+  ],
+  "hp": 80,
+  "types": [
+    "Fire"
+  ],
+  "description": "体内で 炎が 燃えていると 落ち着かなく 走り回っている。 炎が 小さくなると 眠る。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "おにび",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829341,
+      "avg": 4.01,
+      "low": 2.94,
+      "trend": 3.63,
+      "avg1": 4.5,
+      "avg7": 4.07,
+      "avg30": 4.28,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

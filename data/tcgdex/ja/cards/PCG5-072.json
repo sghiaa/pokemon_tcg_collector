@@ -1,0 +1,80 @@
+{
+  "category": "Pokemon",
+  "id": "PCG5-072",
+  "localId": "072",
+  "name": "絶対",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG5",
+    "name": "まぼろしの森"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    359
+  ],
+  "hp": 70,
+  "types": [
+    "Darkness"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "輝くホーン",
+      "effect": "あなたがプレイしている唯一のポカモンである限り、あなたの相手の基本的なポカモンは攻撃できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "余分な電話",
+      "effect": "デッキを検索してポケモンエックスを検索し、相手に見せて、手に入れてください。その後、デッキをシャッフルします。"
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "FEINT攻撃",
+      "effect": "対戦相手のポケモンを1つ選択します。この攻撃は、そのポケモンに20のダメージを与えます。この攻撃の損傷は、脱力感、抵抗、ポケの提唱、ポケボディ、またはそのポケモンに対するその他の影響の影響を受けません。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.315Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

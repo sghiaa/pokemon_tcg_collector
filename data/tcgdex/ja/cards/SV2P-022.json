@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "SV2P-022",
+  "illustrator": "Pani Kobayashi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2P/022",
+  "localId": "022",
+  "name": "ハルクジラ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2P",
+    "name": "スノーハザード"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    975
+  ],
+  "hp": 180,
+  "types": [
+    "Water"
+  ],
+  "description": "氷雪地帯を 回遊する。 強靭な 筋肉と ぶ厚い 皮下脂肪で 体を 守る。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "つららミサイル",
+      "damage": 50
+    },
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Colorless"
+      ],
+      "name": "スペシャルホーン",
+      "effect": "このポケモンに特殊エネルギーがついているなら、140ダメージ追加。",
+      "damage": "80+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.255Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

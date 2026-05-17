@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "SV2P-023",
+  "illustrator": "Anesaki Dynamic",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2P/023",
+  "localId": "023",
+  "name": "ミガルーサ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2P",
+    "name": "スノーハザード"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    976
+  ],
+  "hp": 130,
+  "types": [
+    "Water"
+  ],
+  "description": "無駄な 肉を 捨て去ると 心が 研ぎ澄まされ サイコパワーが 上がる。 贅肉は 淡白だが 美味しい。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "ぶつかる",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スリムスクリュー",
+      "effect": "このワザは、自分の手札が1枚もないなら、エネルギー1個で使える。",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.255Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

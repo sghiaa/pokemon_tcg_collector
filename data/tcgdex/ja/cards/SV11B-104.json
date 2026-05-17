@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-104",
+  "illustrator": "AKIRA EGAWA",
+  "localId": "104",
+  "name": "ウルガモス",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    637
+  ],
+  "hp": 120,
+  "types": [
+    "Fire"
+  ],
+  "evolveFrom": "メラルバ",
+  "description": "火山灰で 地上が 真っ暗に なったとき ウルガモスの 炎が 太陽の 代わりに なったという。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ねっぱりんぷん",
+      "effect": "自分の番に、自分の手札から「基本エネルギー」を1枚トラッシュするなら、1回使える。相手のバトルポケモンをやけどにする。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ほのおのつばさ",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829347,
+      "avg": 9.63,
+      "low": 7.5,
+      "trend": 11.89,
+      "avg1": 14.49,
+      "avg7": 12.28,
+      "avg30": 9.92,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

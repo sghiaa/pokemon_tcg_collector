@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG4-048",
+  "localId": "048",
+  "name": "暗いペルシャ語",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 65,
+      "total": 65
+    },
+    "id": "PMCG4",
+    "name": "ロケット団"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    53
+  ],
+  "hp": 60,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "誘惑",
+      "effect": "相手がベンチ付きポケモンを持っている場合は、コインをひっくり返します。頭の場合は、対戦相手のベンチポケモンの1つを選択し、防御ポケモンで切り替えます。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "毒爪",
+      "effect": "コインをひっくり返します。頭の場合、防御ポケモンは現在毒されています。",
+      "damage": 10
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.724Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

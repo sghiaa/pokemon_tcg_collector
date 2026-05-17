@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 55,
+    "reverse": 0,
+    "total": 55
+  },
+  "cards": [],
+  "id": "SM9a",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "ナイトユニゾン",
+  "releaseDate": "2019-01-11",
+  "serie": {
+    "id": "SM",
+    "name": "サン＆ムーン"
+  }
+}

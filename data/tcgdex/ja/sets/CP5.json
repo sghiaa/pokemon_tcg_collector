@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 36,
+    "reverse": 0,
+    "total": 36
+  },
+  "cards": [],
+  "id": "CP5",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "冷酷の反逆者",
+  "releaseDate": "2016-07-16",
+  "serie": {
+    "id": "XYb",
+    "name": "XY BREAK"
+  }
+}

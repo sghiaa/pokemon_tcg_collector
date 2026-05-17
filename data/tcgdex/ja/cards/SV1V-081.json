@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV1V-081",
+  "illustrator": "KIYOTAKA OSHIYAMA",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1V/081",
+  "localId": "081",
+  "name": "スコヴィラン",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1V",
+    "name": "バイオレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    952
+  ],
+  "hp": 110,
+  "types": [
+    "Grass"
+  ],
+  "description": "グリーンヘッドは 辛み成分に 脳が 刺激されて 凶暴化。 暴れだすと 手がつけられない。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ホットバイト",
+      "effect": "相手のバトルポケモンをやけどにする。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "げきからヒーハー",
+      "effect": "このポケモンにエネルギーがついているなら、90ダメージ追加。",
+      "damage": "90＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.655Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

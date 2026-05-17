@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-003",
+  "illustrator": "Jiro Sasumo",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/003",
+  "localId": "003",
+  "name": "ラフレシア",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    45
+  ],
+  "hp": 150,
+  "types": [
+    "Grass"
+  ],
+  "description": "世界一 大きな 花びらは 歩くたびに 揺れて 大量の 毒花粉を ばらまいてしまう。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "メガドレイン",
+      "effect": "このポケモンのHPを「30」回復する。",
+      "damage": 50
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "アレルギーストーム",
+      "effect": "コインを1回投げオモテなら、次の相手の番、相手は手札からサポートを出して使えない。ウラなら、次の相手の番、相手は手札からグッズを出して使えない。",
+      "damage": 90
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.820Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 609712,
+      "avg": 0.16,
+      "low": 0.02,
+      "trend": 0.17,
+      "avg1": 0.06,
+      "avg7": 0.16,
+      "avg30": 0.15,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

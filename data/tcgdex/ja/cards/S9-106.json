@@ -1,0 +1,70 @@
+{
+  "category": "Pokemon",
+  "id": "S9-106",
+  "illustrator": "MUGENUP",
+  "image": "https://assets.tcgdex.net/ja/S/S9/106",
+  "localId": "106",
+  "name": "ライチュウV",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 127
+    },
+    "id": "S9",
+    "name": "スターバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 200,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Basic",
+  "suffix": "V",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "ファストチャージ",
+      "effect": "このワザは、先攻プレイヤーの最初の番でも使える。自分の山札からエネルギーを1枚選び、このポケモンにつける。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Lightning"
+      ],
+      "name": "ダイナミックスパーク",
+      "effect": "自分の場のポケモンについているエネルギーを好きなだけトラッシュし、その枚数×60ダメージ。",
+      "damage": "60×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.289Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

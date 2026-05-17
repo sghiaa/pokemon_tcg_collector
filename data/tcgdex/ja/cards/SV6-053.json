@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-053",
+  "illustrator": "Asako Ito",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/053",
+  "localId": "053",
+  "name": "スナバァ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    769
+  ],
+  "hp": 90,
+  "types": [
+    "Psychic"
+  ],
+  "description": "獲物の 目を 砂で 潰し その隙に 近づこうとするが 動きが 遅いので 逃げられる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "すなかけ",
+      "effect": "次の相手の番、このワザを受けたポケモンがワザを使うとき、相手はコインを1回投げる。ウラならそのワザは失敗。",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ホロウショット",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

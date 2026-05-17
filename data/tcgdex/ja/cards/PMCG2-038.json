@@ -1,0 +1,68 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG2-038",
+  "localId": "038",
+  "name": "恐れて",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 48,
+      "total": 48
+    },
+    "id": "PMCG2",
+    "name": "ポケモンジャングル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    22
+  ],
+  "hp": 70,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "敏ility性",
+      "effect": "コインをひっくり返します。ヘッドが、相手の次のターン中に、Fearowに行われた損害を含む攻撃のすべての影響を防ぎます。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ドリルペック",
+      "damage": 40
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.378Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

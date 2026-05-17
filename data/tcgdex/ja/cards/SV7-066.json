@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "SV7-066",
+  "illustrator": "Kazumasa Yasukuni",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7/066",
+  "localId": "066",
+  "name": "オーロンゲ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 135
+    },
+    "id": "SV7",
+    "name": "ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    861
+  ],
+  "hp": 170,
+  "types": [
+    "Darkness"
+  ],
+  "description": "森の 奥深くに 暮らしている。 立派に 進化しても くだらない 悪さと 悪戯は やめないのだ。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ちょうはつクラッチ",
+      "effect": "相手のバトルポケモンをベンチポケモンと入れ替える（バトル場に出すポケモンは相手が選ぶ）。その後、新しく出てきたポケモンに160ダメージ。"
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "グーパンチ",
+      "effect": "このポケモンについているエネルギーを2個選び、トラッシュする。",
+      "damage": 160
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.514Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

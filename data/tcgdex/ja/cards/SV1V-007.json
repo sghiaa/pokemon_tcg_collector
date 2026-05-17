@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "SV1V-007",
+  "illustrator": "Kouki Saitou",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1V/007",
+  "localId": "007",
+  "name": "タマンチュラ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1V",
+    "name": "バイオレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    917
+  ],
+  "hp": 60,
+  "types": [
+    "Grass"
+  ],
+  "description": "お尻から 出す 糸は ワイヤーに 匹敵する 強度。 強さの 秘密が 研究されているのだ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "ふいをつく",
+      "effect": "コインを1回投げウラなら、このワザは失敗。",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.654Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

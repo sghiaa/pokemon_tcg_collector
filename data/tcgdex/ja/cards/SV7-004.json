@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "SV7-004",
+  "illustrator": "miki kudo",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7/004",
+  "localId": "004",
+  "name": "ユレイドル",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 135
+    },
+    "id": "SV7",
+    "name": "ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    346
+  ],
+  "hp": 150,
+  "types": [
+    "Grass"
+  ],
+  "description": "脚が 短く 歩みは 遅いが 首と 触手が ３倍 伸びて 遠くにいる 獲物を 捕まえる。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "よりどりねんえき",
+      "effect": "自分の番に1回使える。コインを1回投げオモテなら、どく・やけど・こんらんの中から1つ選び、相手のバトルポケモンをその状態にする。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "しょうきのかぜ",
+      "effect": "相手のバトルポケモンが受けている特殊状態の数×100ダメージ。",
+      "damage": "100×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.514Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 778997,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.02,
+      "avg7": 0.04,
+      "avg30": 0.04,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "S12-047",
+  "illustrator": "Yuka Morii",
+  "image": "https://assets.tcgdex.net/ja/S/S12/047",
+  "localId": "047",
+  "name": "ヤジロン",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    343
+  ],
+  "hp": 50,
+  "types": [
+    "Fighting"
+  ],
+  "description": "一本足で 回転しながら 移動する。 逆さまに なって 回転する ヤジロンも 見かける。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ともだちをさがす",
+      "effect": "自分の山札からポケモンを1枚選び、相手に見せて、手札に加える。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "ビンタ",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 680186,
+      "avg": 0.07,
+      "low": 0.02,
+      "trend": 0.06,
+      "avg1": 0.11,
+      "avg7": 0.07,
+      "avg30": 0.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

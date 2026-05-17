@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-020",
+  "illustrator": "sowsow",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/020",
+  "localId": "020",
+  "name": "ラッタ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    20
+  ],
+  "hp": 70,
+  "types": [
+    "Colorless"
+  ],
+  "description": "ヒゲは バランスを とる 大切な 器官。 どんなに 仲良くなっても 触られると 怒って 噛みつく。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "きずにかみつく",
+      "effect": "相手のバトルポケモンにのっているダメカンの数×30ダメージ追加。",
+      "damage": "30+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 0,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719462,
+      "avg": 0.18,
+      "low": 0.02,
+      "trend": 0.22,
+      "avg1": 0.04,
+      "avg7": 0.18,
+      "avg30": 0.17,
+      "avg-holo": 2.23,
+      "low-holo": 0.08,
+      "trend-holo": 3.81,
+      "avg1-holo": 0.6,
+      "avg7-holo": 1.94,
+      "avg30-holo": 1.91
+    },
+    "tcgplayer": null
+  }
+}

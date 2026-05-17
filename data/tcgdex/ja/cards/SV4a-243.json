@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-243",
+  "illustrator": "saino misaki",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/243",
+  "localId": "243",
+  "name": "パチリス",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    417
+  ],
+  "hp": 70,
+  "types": [
+    "Lightning"
+  ],
+  "description": "溜まった 電気を 分け与えようと 頬袋を こすり合わせる パチリスを 見かけることも ある。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "でんきぶくろ",
+      "effect": "このポケモンはマヒにならない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "みんなでほうでん",
+      "effect": "自分のベンチのポケモンの数×20ダメージ追加。このワザのダメージは弱点を計算しない。",
+      "damage": "10+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.481Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "PCG2-008",
+  "localId": "008",
+  "name": "美しい",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 82,
+      "total": 82
+    },
+    "id": "PCG2",
+    "name": "蒼空の激突"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    267
+  ],
+  "hp": 100,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "おしゃべり",
+      "effect": "Beautiflyの残りのHPが40以下である限り、BeautiflyはPokã©Monに40個のダメージを与えます（脱力感と抵抗を適用する前）。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "誘惑アンテナ",
+      "effect": "ダメージを与える前に、対戦相手のベンチポケモンの1つを選択し、防御ポケモンの1つで切り替えることができます。もしそうなら、この攻撃は新しい防御ポケモンに20のダメージを与えます。対戦相手は、防御するポケモンを選択して切り替えます。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "風を切る",
+      "damage": 50
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.015Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "neo1-057",
+  "localId": "057",
+  "name": "Steelix",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "neo1",
+    "name": "金、銀、新世界へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo1/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    208
+  ],
+  "hp": 110,
+  "types": [
+    "Metal"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "取り組む",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Metal",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "テールクラッシュ",
+      "effect": "コインをひっくり返します。頭の場合、この攻撃は30ダメージに加えて20ダメージを与えます。尾の場合、この攻撃は30のダメージを与えます。"
+    }
+  ],
+  "retreat": 4,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "PCG3-034",
+  "localId": "034",
+  "name": "ダークオクタリリー",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 84,
+      "total": 85
+    },
+    "id": "PCG3",
+    "name": "ロケット団の逆襲"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    224
+  ],
+  "hp": 70,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "黒い吸引カップ",
+      "effect": "防御する各ポケモンに10ダメージを与えます。コインをひっくり返します。頭の場合、防御する各ポケモンは現在麻痺しています。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "インクブラスト",
+      "effect": "30のダメージに加えて、ダークオクリリーに取り付けられた各エネルギーに対してさらに10ダメージを与えますが、この攻撃のエネルギーコストの支払いには使用されません。この方法で20以上のダメージを追加することはできません。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.234Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

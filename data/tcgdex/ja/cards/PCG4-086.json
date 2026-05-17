@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "PCG4-086",
+  "localId": "086",
+  "name": "スタントラー",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "PCG4",
+    "name": "金の空、銀の海"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    234
+  ],
+  "hp": 70,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "スクリーチの声",
+      "effect": "防御ポケモンが進化したポケモンである場合、防御ポケモンは混乱しています。",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "押しのけます",
+      "effect": "対戦相手の手を見て、そこにあるトレーナーカードを選択して、それを破棄します。",
+      "damage": 20
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.569Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

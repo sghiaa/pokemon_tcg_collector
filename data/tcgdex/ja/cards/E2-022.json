@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "E2-022",
+  "localId": "022",
+  "name": "ゴールデン",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 92,
+      "total": 92
+    },
+    "id": "E2",
+    "name": "地図にない町"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    118
+  ],
+  "hp": 40,
+  "types": [
+    "Water"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ノックアウトします",
+      "effect": "コインをひっくり返します。頭の場合、この攻撃は10ダメージに加えて10ダメージを与えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

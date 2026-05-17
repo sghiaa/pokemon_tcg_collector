@@ -1,0 +1,81 @@
+{
+  "category": "Pokemon",
+  "id": "PCG5-043",
+  "localId": "043",
+  "name": "ウォブバフェット",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG5",
+    "name": "まぼろしの森"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    202
+  ],
+  "hp": 80,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "進化の段階",
+      "effect": "Wobbuffetが進化したポカモンである限り、あなたの対戦相手は彼または彼女のアクティブなPokã©Monを後退させるために{{e}}をより多く支払います。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "粉砕",
+      "effect": "Wobbuffetに取り付けられたエネルギーの量を10回ダメージします。"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "シャドウタグ",
+      "effect": "対戦相手の次のターンの終わりに、防御ポケモンに7つのダメージカウンターを置きます。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.315Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

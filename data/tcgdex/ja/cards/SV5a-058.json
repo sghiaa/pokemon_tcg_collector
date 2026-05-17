@@ -1,0 +1,43 @@
+{
+  "category": "Trainer",
+  "id": "SV5a-058",
+  "illustrator": "Studio Bora Inc.",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5a/058",
+  "localId": "058",
+  "name": "ラブラブボール",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 96
+    },
+    "id": "SV5a",
+    "name": "クリムゾンヘイズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "自分の山札から、相手の場のポケモンと同じ名前のポケモンを1枚選び、相手に見せて、手札に加える。そして山札を切る。",
+  "trainerType": "Item",
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.021Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

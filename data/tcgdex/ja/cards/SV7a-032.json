@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "SV7a-032",
+  "illustrator": "Shimaris Yukichi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7a/032",
+  "localId": "032",
+  "name": "タタッコ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 64,
+      "total": 94
+    },
+    "id": "SV7a",
+    "name": "楽園ドラゴーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    852
+  ],
+  "hp": 70,
+  "types": [
+    "Fighting"
+  ],
+  "description": "餌を 求め 地上に 上がる。 好奇心旺盛で 目にしたものは とりあえず 触手で 殴る。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "ちょっとつっこむ",
+      "effect": "このポケモンにも10ダメージ。",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.881Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "category": "Pokemon",
+  "id": "SV8-077",
+  "illustrator": "Dsuke",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8/077",
+  "localId": "077",
+  "name": "アローラ ダグトリオ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "SV8",
+    "name": "超電ブレイカー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    51
+  ],
+  "hp": 110,
+  "types": [
+    "Metal"
+  ],
+  "description": "金属質の 髭は 重いので 素早さは いまいちだが 硬い 岩盤も 掘りぬくパワーを 持つ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "name": "スリービンゴ",
+      "effect": "自分の手札が3枚でないなら、このワザは失敗。",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.568Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

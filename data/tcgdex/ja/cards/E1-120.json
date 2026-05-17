@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "E1-120",
+  "localId": "120",
+  "name": "Dugtrio",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 128,
+      "total": 128
+    },
+    "id": "E1",
+    "name": "基本拡張パック"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    51
+  ],
+  "hp": 70,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "泥の平手打ち",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "大きさ",
+      "effect": "各ベンチポケモン（あなたと対戦相手）に10のダメージを与えます。 （ベンチポケモンに衰弱と抵抗を適用しないでください。）",
+      "damage": 40
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.326Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

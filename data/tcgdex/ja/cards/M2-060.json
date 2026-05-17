@@ -1,0 +1,98 @@
+{
+  "category": "Pokemon",
+  "id": "M2-060",
+  "illustrator": "Masako Tomii",
+  "localId": "060",
+  "name": "ドータクン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 116
+    },
+    "id": "M2",
+    "name": "インフェルノX"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    437
+  ],
+  "hp": 140,
+  "types": [
+    "Metal"
+  ],
+  "evolveFrom": "ドーミラー",
+  "description": "雨雲を 呼べる ポケモンとして 大昔から 祀られていた。 ときどき 地面に 埋められている。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "トリプルドロー",
+      "effect": "自分の山札を3枚引く。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "どうぐおとし",
+      "effect": "おたがいのポケモン全員についている「ポケモンのどうぐ」の数×40ダメージ。",
+      "damage": "40x"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "x2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.935Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 850567,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.02,
+      "avg30": 0.02,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV9-086",
+  "illustrator": "Ryota Murayama",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9/086",
+  "localId": "086",
+  "name": "ホップのバイウールー",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 132
+    },
+    "id": "SV9",
+    "name": "バトルパートナーズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    832
+  ],
+  "hp": 120,
+  "types": [
+    "Colorless"
+  ],
+  "description": "立派に 伸びた ツノは 異性に アピールするために 生えている。 武器として 使うことはない。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "チャレンジホーン",
+      "effect": "自分の番に、このカードを手札から出して進化させたとき、1回使える。相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ずつき",
+      "damage": 80
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.439Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

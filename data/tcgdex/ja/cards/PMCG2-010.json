@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG2-010",
+  "localId": "010",
+  "name": "パラセクト",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 48,
+      "total": 48
+    },
+    "id": "PMCG2",
+    "name": "ポケモンジャングル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    47
+  ],
+  "hp": 60,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Grass"
+      ],
+      "name": "胞子",
+      "effect": "防御ポケモンは今眠っています。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スラッシュ",
+      "damage": 30
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.377Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

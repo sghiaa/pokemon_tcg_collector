@@ -1,0 +1,41 @@
+{
+  "category": "Trainer",
+  "id": "S9-123",
+  "illustrator": "Ryuta Fuse",
+  "image": "https://assets.tcgdex.net/ja/S/S9/123",
+  "localId": "123",
+  "name": "チェレンの気くばり",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 127
+    },
+    "id": "S9",
+    "name": "スターバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "ダメカンがのっている自分のポケモンを1匹選び、そのポケモンと、ついているすべてのカードを、手札にもどす。",
+  "trainerType": "Supporter",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.289Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

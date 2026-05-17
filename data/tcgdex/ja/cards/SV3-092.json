@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "SV3-092",
+  "illustrator": "Kagemaru Himeno",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3/092",
+  "localId": "092",
+  "name": "ジグザグマ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 108,
+      "total": 141
+    },
+    "id": "SV3",
+    "name": "黒炎の支配者"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    263
+  ],
+  "hp": 70,
+  "types": [
+    "Colorless"
+  ],
+  "description": "好奇心 旺盛な ポケモン。 なににでも 興味を 持つので いつも ジグザグに 歩いている。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "とびだしヘッド",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ツメできりさく",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.645Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 724046,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.02,
+      "avg7": 0.03,
+      "avg30": 0.04,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

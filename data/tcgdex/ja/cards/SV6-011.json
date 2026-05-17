@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-011",
+  "illustrator": "OKUBO",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/011",
+  "localId": "011",
+  "name": "カジッチュ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    840
+  ],
+  "hp": 40,
+  "types": [
+    "Grass"
+  ],
+  "description": "りんごの 中で 暮らしている。 りんごが なくなると 体の 水分が 抜けて 弱ってしまう。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "ローリングアタック",
+      "effect": "コインを1回投げオモテなら、20ダメージ追加。",
+      "damage": "10+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

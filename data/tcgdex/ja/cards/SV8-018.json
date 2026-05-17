@@ -1,0 +1,68 @@
+{
+  "category": "Pokemon",
+  "id": "SV8-018",
+  "illustrator": "Atsuya Uki",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8/018",
+  "localId": "018",
+  "name": "アチゲータ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "SV8",
+    "name": "超電ブレイカー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    910
+  ],
+  "hp": 110,
+  "types": [
+    "Fire"
+  ],
+  "description": "声帯と 炎袋の 弁は 密接な 関係。 だみ声を 上げながら 炎を 吐き散らす。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "ヒートブレス",
+      "effect": "コインを1回投げオモテなら、50ダメージ追加。",
+      "damage": "30+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.567Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

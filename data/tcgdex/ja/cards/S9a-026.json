@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-026",
+  "illustrator": "Souichirou Gunjima",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/026",
+  "localId": "026",
+  "name": "かがやくゲッコウガ",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    658
+  ],
+  "hp": 130,
+  "types": [
+    "Water"
+  ],
+  "description": "忍者のように 神出鬼没。 素早い 動きで 翻弄しつつ 水の 手裏剣で 切り裂く。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "かくしふだ",
+      "effect": "自分の番に、自分の手札からエネルギーを1枚トラッシュするなら、1回使える。自分の山札を2枚引く。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Colorless"
+      ],
+      "name": "げっこうしゅりけん",
+      "effect": "このポケモンについているエネルギーを2個トラッシュし、相手のポケモン2匹に、それぞれ90ダメージ。［ベンチは弱点・抵抗力を計算しない。］"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.821Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

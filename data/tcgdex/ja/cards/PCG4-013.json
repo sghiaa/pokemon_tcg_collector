@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "PCG4-013",
+  "localId": "013",
+  "name": "フレアロン",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "PCG4",
+    "name": "金の空、銀の海"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    136
+  ],
+  "hp": 70,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "ファイアダンス",
+      "effect": "廃棄の山を検索して、ファイアエネルギーカードを使用して、1枚のポケモンに取り付けます。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "マルチバーン",
+      "effect": "Flareonに3つ以上の異なるタイプの基本エネルギーカードが付属している場合、この攻撃は40ダメージに20ダメージを与え、防御ポケモンが燃やされます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.568Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG3-032",
+  "localId": "032",
+  "name": "催眠",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 48,
+      "total": 48
+    },
+    "id": "PMCG3",
+    "name": "化石の秘密"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    97
+  ],
+  "hp": 90,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "預言",
+      "effect": "いずれかのプレイヤーのデッキの上部から最大3枚のカードを見て、好きなように再配置します。"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Psychic",
+        "Psychic"
+      ],
+      "name": "暗い心",
+      "effect": "対戦相手がベンチでポケモンを持っている場合は、1つを選択すると、この攻撃は10ダメージを与えます。 （ベンチポケモンに衰弱と抵抗を適用しないでください。）",
+      "damage": 30
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.378Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-014",
+  "illustrator": "mingo",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/014",
+  "localId": "014",
+  "name": "ベラカス",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    954
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "description": "玉の中に 赤ん坊が 眠る。 心地よく 眠れるように 脚で 玉を まわして あやしているのだ。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "スフィアシールド",
+      "effect": "このポケモンがいるかぎり、自分のベンチポケモン全員は、相手のポケモンからワザのダメージや効果を受けない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "サイコキネシス",
+      "effect": "相手のバトルポケモンについているエネルギーの数×30ダメージ追加。",
+      "damage": "10+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.004Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

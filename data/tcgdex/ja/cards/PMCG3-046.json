@@ -1,0 +1,38 @@
+{
+  "category": "Trainer",
+  "id": "PMCG3-046",
+  "localId": "046",
+  "name": "神秘的な化石",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 48,
+      "total": 48
+    },
+    "id": "PMCG3",
+    "name": "化石の秘密"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.378Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

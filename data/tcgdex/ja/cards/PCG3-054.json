@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "PCG3-054",
+  "localId": "054",
+  "name": "セントレット",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 84,
+      "total": 85
+    },
+    "id": "PCG3",
+    "name": "ロケット団の逆襲"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    161
+  ],
+  "hp": 50,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "友達の検索",
+      "effect": "デッキのトップ5カードを見てください。そこにある基本的なポケモンまたはエボリューションカードを選択し、相手に見せて、手に入れてください。他の4枚のカードをデッキの上に戻します。その後、デッキをシャッフルします。"
+    },
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "奇襲",
+      "effect": "コインをひっくり返します。尾の場合、この攻撃は何もしません。",
+      "damage": 20
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.235Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

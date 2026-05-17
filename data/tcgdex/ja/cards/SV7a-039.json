@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "SV7a-039",
+  "illustrator": "akagi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7a/039",
+  "localId": "039",
+  "name": "テツノカシラ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 64,
+      "total": 94
+    },
+    "id": "SV7a",
+    "name": "楽園ドラゴーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    1023
+  ],
+  "hp": 130,
+  "types": [
+    "Metal"
+  ],
+  "description": "光る 刃を 撃ちだし あたりの すべてを 切り裂いたらしいが ほかに 情報はなく 正体不明。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Metal",
+        "Colorless"
+      ],
+      "name": "デリートスラッシュ",
+      "effect": "相手のベンチポケモンの数が3匹以上なら、80ダメージ追加。",
+      "damage": "40＋"
+    },
+    {
+      "cost": [
+        "Metal",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スライスブレード",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "－30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.882Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

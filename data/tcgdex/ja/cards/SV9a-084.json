@@ -1,0 +1,43 @@
+{
+  "category": "Trainer",
+  "id": "SV9a-084",
+  "illustrator": "Iori Suzuki",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9a/084",
+  "localId": "084",
+  "name": "ヒビキの冒険",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "SV9a",
+    "name": "熱風のアリーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "自分の山札から「ヒビキのポケモン」と「基本エネルギー」を合計3枚まで選び、相手に見せて、手札に加える。そして山札を切る。",
+  "trainerType": "Supporter",
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.755Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

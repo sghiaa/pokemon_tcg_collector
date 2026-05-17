@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "M1S-015",
+  "illustrator": "Shimaris Yukichi",
+  "localId": "015",
+  "name": "マンタイン",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1S",
+    "name": "メガシンフォニア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    226
+  ],
+  "hp": 110,
+  "types": [
+    "Water"
+  ],
+  "description": "悠然と 海を 泳ぐ。 食べ残しを 狙った テッポウオが くっついていても 気にしていない。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "なかまをよぶ",
+      "effect": "自分の山札からたねポケモンを2枚まで選び、ベンチに出す。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "たきのぼり",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.751Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "SVLS-004",
+  "illustrator": "Heisuke Kitazawa",
+  "image": "https://assets.tcgdex.net/ja/SV/SVLS/004",
+  "localId": "004",
+  "name": "オドリドリ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 22,
+      "total": 22
+    },
+    "id": "SVLS",
+    "name": "スターターセット テラスタイプ：ステラ ソウブレイズex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    741
+  ],
+  "hp": 90,
+  "types": [
+    "Fire"
+  ],
+  "description": "くれないのミツを 吸った 姿。 情熱的な ステップを 踏み 激しい 炎を 巻き起こす。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "エネアシスト",
+      "effect": "自分のトラッシュから基本エネルギーを2枚まで選び、ベンチポケモン1匹につける。"
+    },
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "ひばな",
+      "effect": "このポケモンについているエネルギーを1個選び、トラッシュする。",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:45.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

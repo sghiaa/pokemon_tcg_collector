@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "PCG5-037",
+  "localId": "037",
+  "name": "ラントン",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG5",
+    "name": "まぼろしの森"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    171
+  ],
+  "hp": 80,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "デュアルアーマー",
+      "effect": "Lanturnに水エネルギーが付着している限り、Lanturnは水と稲妻の両方のタイプです。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "かみそりフィン",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ウォーターガン",
+      "effect": "40のダメージに加えて、ラントンに付着した水エネルギーごとに20のダメージがさらに20件ありますが、この攻撃のエネルギーコストの支払いには使用されません。この方法で{{sic}} 40ダメージを追加することはできません。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.315Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

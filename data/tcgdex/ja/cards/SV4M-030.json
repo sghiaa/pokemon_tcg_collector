@@ -1,0 +1,98 @@
+{
+  "category": "Pokemon",
+  "id": "SV4M-030",
+  "illustrator": "nisimono",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4M/030",
+  "localId": "030",
+  "name": "パンプジン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 95
+    },
+    "id": "SV4M",
+    "name": "未来の一閃"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    711
+  ],
+  "hp": 110,
+  "types": [
+    "Psychic"
+  ],
+  "description": "新月の 夜 玄関の ドアを パンプジンが ノックする。 開けた 人を あの世へ 連れて行くのだ。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "どっきりパンプキン",
+      "effect": "このポケモンが、相手のポケモンからワザのダメージを受けてきぜつしたとき、相手の手札からオモテを見ないで2枚選び、トラッシュする。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "かげしばり",
+      "effect": "次の相手の番、このワザを受けたポケモンは、にげられない。",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.947Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 741857,
+      "avg": 0.06,
+      "low": 0.02,
+      "trend": 0.09,
+      "avg1": 0.29,
+      "avg7": 0.1,
+      "avg30": 0.07,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

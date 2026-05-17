@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-027",
+  "illustrator": "Gemi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/027",
+  "localId": "027",
+  "name": "アズマオウ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    119
+  ],
+  "hp": 90,
+  "types": [
+    "Water"
+  ],
+  "description": "秋になると プロポーズのため 体に 脂が のってきて とても きれいな色に 変化する。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "つつきおとす",
+      "effect": "ダメージを与える前に、相手のバトルポケモンについている「ポケモンのどうぐ」をトラッシュする。",
+      "damage": 50
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "つのドリル",
+      "damage": 90
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

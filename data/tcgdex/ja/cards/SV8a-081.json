@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-081",
+  "illustrator": "saino misaki",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/081",
+  "localId": "081",
+  "name": "フカマル",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    443
+  ],
+  "hp": 70,
+  "types": [
+    "Fighting"
+  ],
+  "description": "穴倉に 潜み 獲物や 敵が 横切ると 飛びだして 噛みつく。 勢い余り 歯が 欠けることも。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "かみつく",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

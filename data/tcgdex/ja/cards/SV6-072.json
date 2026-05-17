@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-072",
+  "illustrator": "toi8",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/072",
+  "localId": "072",
+  "name": "エアームド",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    227
+  ],
+  "hp": 120,
+  "types": [
+    "Metal"
+  ],
+  "description": "抜け落ちた 羽根から 剣が 作られることから 紋章の 図案として 人気が 高い。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Metal"
+      ],
+      "name": "カッターウインド",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "おおあらし",
+      "effect": "場に出ているスタジアムをトラッシュする。",
+      "damage": 90
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

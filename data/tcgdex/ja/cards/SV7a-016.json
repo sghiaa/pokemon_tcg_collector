@@ -1,0 +1,68 @@
+{
+  "category": "Pokemon",
+  "id": "SV7a-016",
+  "illustrator": "Ayako Ozaki",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7a/016",
+  "localId": "016",
+  "name": "アルクジラ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 64,
+      "total": 94
+    },
+    "id": "SV7a",
+    "name": "楽園ドラゴーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    974
+  ],
+  "hp": 100,
+  "types": [
+    "Water"
+  ],
+  "description": "寒冷地で ５匹ほどの 群れを 作って 暮らす。 雪や 氷に 含まれる ミネラルが 大好き。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "ドレインフィン",
+      "effect": "このポケモンのHPを「20」回復する。",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.881Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

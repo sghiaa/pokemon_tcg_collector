@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV7-021",
+  "illustrator": "Shigenori Negishi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7/021",
+  "localId": "021",
+  "name": "ネオラント",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 135
+    },
+    "id": "SV7",
+    "name": "ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    457
+  ],
+  "hp": 110,
+  "types": [
+    "Water"
+  ],
+  "description": "深い 海の 底で 光る ネオラントは まるで 夜空に 輝く 星のように 見える。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "おんがえし",
+      "effect": "のぞむなら、自分の手札が6枚になるように、山札を引く。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "ひれカッター",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.514Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 779035,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.05,
+      "avg7": 0.04,
+      "avg30": 0.04,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

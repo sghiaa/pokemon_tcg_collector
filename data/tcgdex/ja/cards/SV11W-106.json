@@ -1,0 +1,95 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-106",
+  "illustrator": "GIDORA",
+  "localId": "106",
+  "name": "コアルヒー",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    580
+  ],
+  "hp": 70,
+  "types": [
+    "Water"
+  ],
+  "description": "潜水が 得意な とりポケモン。 好物の みずゴケを 食べるため 水中を 泳ぎまわる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "しょうか",
+      "effect": "相手のバトルポケモンについているエネルギーを1個選び、トラッシュする。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "つばさでうつ",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "x2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829462,
+      "avg": 5.4,
+      "low": 3,
+      "trend": 5.67,
+      "avg1": 6.44,
+      "avg7": 5.76,
+      "avg30": 5.4,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

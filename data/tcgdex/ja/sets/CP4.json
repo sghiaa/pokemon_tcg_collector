@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 131,
+    "reverse": 0,
+    "total": 131
+  },
+  "cards": [],
+  "id": "CP4",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "プレミアムチャンピオンパック EX×M×BREAK",
+  "releaseDate": "2016-04-16",
+  "serie": {
+    "id": "XYb",
+    "name": "XY BREAK"
+  }
+}

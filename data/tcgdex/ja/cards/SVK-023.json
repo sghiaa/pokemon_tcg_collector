@@ -1,0 +1,42 @@
+{
+  "category": "Trainer",
+  "id": "SVK-023",
+  "illustrator": "AYUMI ODASHIMA",
+  "image": "https://assets.tcgdex.net/ja/SV/SVK/023",
+  "localId": "023",
+  "name": "むしとりセット",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 44,
+      "total": 44
+    },
+    "id": "SVK",
+    "name": "デッキビルドBOX ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "自分の山札を上から7枚見て、その中からポケモンと「基本エネルギー」を合計2枚まで選び、相手に見せて、手札に加える。残りのカードは山札にもどして切る。",
+  "trainerType": "Item",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.050Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

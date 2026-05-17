@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV2D-048",
+  "illustrator": "Anesaki Dynamic",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2D/048",
+  "localId": "048",
+  "name": "キョジオーン",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2D",
+    "name": "クレイバースト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    934
+  ],
+  "hp": 180,
+  "types": [
+    "Fighting"
+  ],
+  "description": "指先を 擦りあわせて 塩を ケガした ポケモンに 振りかけると ひどい 傷も たちまち 治る。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "めぐみのしお",
+      "effect": "このポケモンがいるかぎり、ポケモンチェックのたび、自分のポケモン全員のHPを、それぞれ「20」回復する。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Fighting"
+      ],
+      "name": "ノックハンマー",
+      "effect": "相手の山札を上から1枚トラッシュする。",
+      "damage": 130
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.255Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

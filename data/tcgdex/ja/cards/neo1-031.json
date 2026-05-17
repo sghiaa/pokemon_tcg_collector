@@ -1,0 +1,69 @@
+{
+  "category": "Pokemon",
+  "id": "neo1-031",
+  "localId": "031",
+  "name": "quagsire",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "neo1",
+    "name": "金、銀、新世界へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo1/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    195
+  ],
+  "hp": 70,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Water"
+      ],
+      "name": "サーフィン",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "地震",
+      "effect": "あなた自身のベンチ付きポケモンのそれぞれに10ダメージを与えます。 （ベンチポケモンに衰弱と抵抗を適用しないでください。）",
+      "damage": 60
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

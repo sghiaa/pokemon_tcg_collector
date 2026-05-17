@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG1-035",
+  "localId": "035",
+  "name": "ピカチュウ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 102
+    },
+    "id": "PMCG1",
+    "name": "拡張パック"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    25
+  ],
+  "hp": 40,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "gnaw",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "サンダージョルト",
+      "effect": "コインをひっくり返します。尾の場合、このポケモンはそれ自体に10ダメージを与えます。",
+      "damage": 30
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.389Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

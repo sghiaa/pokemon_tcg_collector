@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-019",
+  "localId": "019",
+  "name": "軽いフレアロン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    136
+  ],
+  "hp": 80,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "準備し始める",
+      "effect": "ベンチ付きポケモンがある場合は、デッキをファイアエネルギーカードに検索し、1つに取り付けます。次に、デッキをシャッフルします。"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Colorless"
+      ],
+      "name": "燃えている炎",
+      "effect": "2つのコインをフリップします。それぞれの頭について、軽いフレレオンに取り付けられた火災エネルギーカードを捨てるか、この攻撃は何もしません。この攻撃は、30のダメージとヘッドごとに20のダメージを与えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

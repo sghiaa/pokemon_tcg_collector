@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "SV9-087",
+  "illustrator": "Saboteri",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9/087",
+  "localId": "087",
+  "name": "ホップのウッウ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 132
+    },
+    "id": "SV9",
+    "name": "バトルパートナーズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    845
+  ],
+  "hp": 110,
+  "types": [
+    "Colorless"
+  ],
+  "description": "なんでも 丸飲みする 習性。 大きすぎる 獲物を 詰まらせて 困っている ウッウほど 手強い。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "きまぐれスピット",
+      "effect": "相手のサイドの残り枚数が4枚・3枚でないなら、このワザは失敗。",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.439Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

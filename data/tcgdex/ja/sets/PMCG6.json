@@ -1,0 +1,513 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 15,
+    "normal": 83,
+    "official": 98,
+    "reverse": 0,
+    "total": 98
+  },
+  "cards": [
+    {
+      "id": "PMCG6-001",
+      "localId": "001",
+      "name": "コガの雑草"
+    },
+    {
+      "id": "PMCG6-002",
+      "localId": "002",
+      "name": "コガのエカン"
+    },
+    {
+      "id": "PMCG6-003",
+      "localId": "003",
+      "name": "ジョバンニのニドランf"
+    },
+    {
+      "id": "PMCG6-004",
+      "localId": "004",
+      "name": "ジョバンニのニドランm"
+    },
+    {
+      "id": "PMCG6-005",
+      "localId": "005",
+      "name": "コガのズバット"
+    },
+    {
+      "id": "PMCG6-006",
+      "localId": "006",
+      "name": "サブリナのヴェノナト"
+    },
+    {
+      "id": "PMCG6-007",
+      "localId": "007",
+      "name": "コガのグリマー"
+    },
+    {
+      "id": "PMCG6-008",
+      "localId": "008",
+      "name": "コガのコフィン（c）"
+    },
+    {
+      "id": "PMCG6-009",
+      "localId": "009",
+      "name": "コガのタンゲラ"
+    },
+    {
+      "id": "PMCG6-010",
+      "localId": "010",
+      "name": "エリカのイビサウルス"
+    },
+    {
+      "id": "PMCG6-011",
+      "localId": "011",
+      "name": "コガのカクナ"
+    },
+    {
+      "id": "PMCG6-012",
+      "localId": "012",
+      "name": "ジョバンニのニドリーナ"
+    },
+    {
+      "id": "PMCG6-013",
+      "localId": "013",
+      "name": "ジョバンニのニドリーノ"
+    },
+    {
+      "id": "PMCG6-014",
+      "localId": "014",
+      "name": "コガのゴルバット"
+    },
+    {
+      "id": "PMCG6-015",
+      "localId": "015",
+      "name": "Koga's Koffing（u）"
+    },
+    {
+      "id": "PMCG6-016",
+      "localId": "016",
+      "name": "コガのおしっこ"
+    },
+    {
+      "id": "PMCG6-017",
+      "localId": "017",
+      "name": "エリカの金星"
+    },
+    {
+      "id": "PMCG6-018",
+      "localId": "018",
+      "name": "コガのビードリル"
+    },
+    {
+      "id": "PMCG6-019",
+      "localId": "019",
+      "name": "コガのアーボック"
+    },
+    {
+      "id": "PMCG6-020",
+      "localId": "020",
+      "name": "ジョバンニのニドキーン"
+    },
+    {
+      "id": "PMCG6-021",
+      "localId": "021",
+      "name": "ジョヴァンニのニドキング"
+    },
+    {
+      "id": "PMCG6-022",
+      "localId": "022",
+      "name": "サブリナの毒液"
+    },
+    {
+      "id": "PMCG6-023",
+      "localId": "023",
+      "name": "コガのムック"
+    },
+    {
+      "id": "PMCG6-024",
+      "localId": "024",
+      "name": "ジョバンニのピンシル"
+    },
+    {
+      "id": "PMCG6-025",
+      "localId": "025",
+      "name": "ブレインのチャーチャンダー"
+    },
+    {
+      "id": "PMCG6-026",
+      "localId": "026",
+      "name": "BlaineのVulpix"
+    },
+    {
+      "id": "PMCG6-027",
+      "localId": "027",
+      "name": "ブレインのうなり声"
+    },
+    {
+      "id": "PMCG6-028",
+      "localId": "028",
+      "name": "ブレインのポニータ"
+    },
+    {
+      "id": "PMCG6-029",
+      "localId": "029",
+      "name": "ブレインのチャームレオン"
+    },
+    {
+      "id": "PMCG6-030",
+      "localId": "030",
+      "name": "ブレインのラピダッシュ"
+    },
+    {
+      "id": "PMCG6-031",
+      "localId": "031",
+      "name": "ブレインのマグマー"
+    },
+    {
+      "id": "PMCG6-032",
+      "localId": "032",
+      "name": "ブレインのカリザード"
+    },
+    {
+      "id": "PMCG6-033",
+      "localId": "033",
+      "name": "ブレインのニネタール"
+    },
+    {
+      "id": "PMCG6-034",
+      "localId": "034",
+      "name": "ブレインのアルカニン"
+    },
+    {
+      "id": "PMCG6-035",
+      "localId": "035",
+      "name": "ブレインのモルトレス"
+    },
+    {
+      "id": "PMCG6-036",
+      "localId": "036",
+      "name": "SabrinaのPsyduck"
+    },
+    {
+      "id": "PMCG6-037",
+      "localId": "037",
+      "name": "ジョバンニのマジカルプ"
+    },
+    {
+      "id": "PMCG6-038",
+      "localId": "038",
+      "name": "サブリナのゴルダック"
+    },
+    {
+      "id": "PMCG6-039",
+      "localId": "039",
+      "name": "ミスティのポリワラス"
+    },
+    {
+      "id": "PMCG6-040",
+      "localId": "040",
+      "name": "ジョバンニのジャラドス"
+    },
+    {
+      "id": "PMCG6-041",
+      "localId": "041",
+      "name": "Surge's Raichu中t"
+    },
+    {
+      "id": "PMCG6-042",
+      "localId": "042",
+      "name": "ロケットのザプドス"
+    },
+    {
+      "id": "PMCG6-043",
+      "localId": "043",
+      "name": "サブリナのアブラ"
+    },
+    {
+      "id": "PMCG6-044",
+      "localId": "044",
+      "name": "サブリナのスローポーク"
+    },
+    {
+      "id": "PMCG6-045",
+      "localId": "045",
+      "name": "サブリナのドロージー"
+    },
+    {
+      "id": "PMCG6-046",
+      "localId": "046",
+      "name": "サブリナのマイムさん"
+    },
+    {
+      "id": "PMCG6-047",
+      "localId": "047",
+      "name": "サブリナのカダブラ"
+    },
+    {
+      "id": "PMCG6-048",
+      "localId": "048",
+      "name": "サブリナのスローブロ"
+    },
+    {
+      "id": "PMCG6-049",
+      "localId": "049",
+      "name": "サブリナの激しく"
+    },
+    {
+      "id": "PMCG6-050",
+      "localId": "050",
+      "name": "Sabrina's Haunter"
+    },
+    {
+      "id": "PMCG6-051",
+      "localId": "051",
+      "name": "サブリナの催眠"
+    },
+    {
+      "id": "PMCG6-052",
+      "localId": "052",
+      "name": "サブリナのジンクス"
+    },
+    {
+      "id": "PMCG6-053",
+      "localId": "053",
+      "name": "サブリナのアラカザム"
+    },
+    {
+      "id": "PMCG6-054",
+      "localId": "054",
+      "name": "サブリナのジェンガー"
+    },
+    {
+      "id": "PMCG6-055",
+      "localId": "055",
+      "name": "ロケットのミュウツー"
+    },
+    {
+      "id": "PMCG6-056",
+      "localId": "056",
+      "name": "ブレインのマンキー"
+    },
+    {
+      "id": "PMCG6-057",
+      "localId": "057",
+      "name": "ジョヴァンニのマチュップ"
+    },
+    {
+      "id": "PMCG6-058",
+      "localId": "058",
+      "name": "ブレインの韻"
+    },
+    {
+      "id": "PMCG6-059",
+      "localId": "059",
+      "name": "ジョバンニのマチョーク"
+    },
+    {
+      "id": "PMCG6-060",
+      "localId": "060",
+      "name": "ブロックのdugtrio"
+    },
+    {
+      "id": "PMCG6-061",
+      "localId": "061",
+      "name": "ジョバンニのマチャンプ"
+    },
+    {
+      "id": "PMCG6-062",
+      "localId": "062",
+      "name": "コガのピッジー（c）"
+    },
+    {
+      "id": "PMCG6-063",
+      "localId": "063",
+      "name": "ジョバンニの首尾（c）"
+    },
+    {
+      "id": "PMCG6-064",
+      "localId": "064",
+      "name": "ブレインのドドゥオ"
+    },
+    {
+      "id": "PMCG6-065",
+      "localId": "065",
+      "name": "ブレインのタウロス"
+    },
+    {
+      "id": "PMCG6-066",
+      "localId": "066",
+      "name": "サブリナのポリゴン"
+    },
+    {
+      "id": "PMCG6-067",
+      "localId": "067",
+      "name": "コガのピッジー（u）"
+    },
+    {
+      "id": "PMCG6-068",
+      "localId": "068",
+      "name": "giovanniのmeowth（u）"
+    },
+    {
+      "id": "PMCG6-069",
+      "localId": "069",
+      "name": "ブレインのカンガスハン"
+    },
+    {
+      "id": "PMCG6-070",
+      "localId": "070",
+      "name": "コガのピッジット"
+    },
+    {
+      "id": "PMCG6-071",
+      "localId": "071",
+      "name": "ジョバンニのペルシャ語"
+    },
+    {
+      "id": "PMCG6-072",
+      "localId": "072",
+      "name": "コガの同上"
+    },
+    {
+      "id": "PMCG6-073",
+      "localId": "073",
+      "name": "ロケットのスノーラックス"
+    },
+    {
+      "id": "PMCG6-074",
+      "localId": "074",
+      "name": "Imakuni？ 's doduo"
+    },
+    {
+      "id": "PMCG6-075",
+      "localId": "075",
+      "name": "_____のチャンシー"
+    },
+    {
+      "id": "PMCG6-076",
+      "localId": "076",
+      "name": "ブレインのギャンブル"
+    },
+    {
+      "id": "PMCG6-077",
+      "localId": "077",
+      "name": "ゴミ交換"
+    },
+    {
+      "id": "PMCG6-078",
+      "localId": "078",
+      "name": "サブリナの視線"
+    },
+    {
+      "id": "PMCG6-079",
+      "localId": "079",
+      "name": "透明な壁"
+    },
+    {
+      "id": "PMCG6-080",
+      "localId": "080",
+      "name": "ワープポイント"
+    },
+    {
+      "id": "PMCG6-081",
+      "localId": "081",
+      "name": "ブレインの最後の手段"
+    },
+    {
+      "id": "PMCG6-082",
+      "localId": "082",
+      "name": "ブレインのクイズ3"
+    },
+    {
+      "id": "PMCG6-083",
+      "localId": "083",
+      "name": "コガの忍者のトリック"
+    },
+    {
+      "id": "PMCG6-084",
+      "localId": "084",
+      "name": "くすぐるマシン"
+    },
+    {
+      "id": "PMCG6-085",
+      "localId": "085",
+      "name": "Cinnabar City Gym"
+    },
+    {
+      "id": "PMCG6-086",
+      "localId": "086",
+      "name": "フクシアシティジム"
+    },
+    {
+      "id": "PMCG6-087",
+      "localId": "087",
+      "name": "Sabrina's esp"
+    },
+    {
+      "id": "PMCG6-088",
+      "localId": "088",
+      "name": "サブリナのサイキックコントロール"
+    },
+    {
+      "id": "PMCG6-089",
+      "localId": "089",
+      "name": "チームロケットのミニオン"
+    },
+    {
+      "id": "PMCG6-090",
+      "localId": "090",
+      "name": "サフランシティジム"
+    },
+    {
+      "id": "PMCG6-091",
+      "localId": "091",
+      "name": "ロケットの秘密の実験"
+    },
+    {
+      "id": "PMCG6-092",
+      "localId": "092",
+      "name": "ロケットの地雷原ジム"
+    },
+    {
+      "id": "PMCG6-093",
+      "localId": "093",
+      "name": "ブレイン"
+    },
+    {
+      "id": "PMCG6-094",
+      "localId": "094",
+      "name": "コガ"
+    },
+    {
+      "id": "PMCG6-095",
+      "localId": "095",
+      "name": "ジョバンニ"
+    },
+    {
+      "id": "PMCG6-096",
+      "localId": "096",
+      "name": "ジョバンニの最後の手段"
+    },
+    {
+      "id": "PMCG6-097",
+      "localId": "097",
+      "name": "ビリディアンシティジム"
+    },
+    {
+      "id": "PMCG6-098",
+      "localId": "098",
+      "name": "サブリナ"
+    }
+  ],
+  "id": "PMCG6",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "闇からの挑戦",
+  "releaseDate": "1999-06-25",
+  "serie": {
+    "id": "PMCG",
+    "name": "ポケットモンスターカードゲーム"
+  }
+}

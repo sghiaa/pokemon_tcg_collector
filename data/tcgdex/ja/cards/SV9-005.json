@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV9-005",
+  "illustrator": "Tetsu Kayama",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9/005",
+  "localId": "005",
+  "name": "パラセクト",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 132
+    },
+    "id": "SV9",
+    "name": "バトルパートナーズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    47
+  ],
+  "hp": 120,
+  "types": [
+    "Grass"
+  ],
+  "description": "背中の キノコが 育つほど ばらまかれる キノコの 胞子の 効果は 強力になる。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "キノコのほうし",
+      "effect": "相手のバトルポケモンをねむりにする。"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "シザースイング",
+      "effect": "コインを2回投げ、オモテの数×30ダメージ追加。",
+      "damage": "60+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.438Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 807592,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.02,
+      "avg7": 0.03,
+      "avg30": 0.03,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

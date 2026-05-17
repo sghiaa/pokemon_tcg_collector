@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "M3-090",
+  "illustrator": "kawayoo",
+  "localId": "090",
+  "name": "ドラピオン",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 117
+    },
+    "id": "M3",
+    "name": "ムニキスゼロ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    452
+  ],
+  "hp": 140,
+  "types": [
+    "Darkness"
+  ],
+  "evolveFrom": "スコルピ",
+  "description": "猛毒を もつが 使うことは  まれ。 車も 叩きつぶす  怪力で 暴れまわる。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Darkness"
+      ],
+      "name": "たたきつぶす",
+      "damage": 60
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Darkness",
+        "Darkness"
+      ],
+      "name": "ハザードテール",
+      "effect": "このポケモンにも70ダメージ。相手のバトルポケモンをどくとマヒにする。",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.975Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 868100,
+      "avg": 1.63,
+      "low": 0.75,
+      "trend": 1.7,
+      "avg1": 1.57,
+      "avg7": 1.72,
+      "avg30": 1.64,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

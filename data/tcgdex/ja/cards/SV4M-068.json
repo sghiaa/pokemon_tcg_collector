@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV4M-068",
+  "illustrator": "KEIICHIRO ITO",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4M/068",
+  "localId": "068",
+  "name": "リククラゲ",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 95
+    },
+    "id": "SV4M",
+    "name": "未来の一閃"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    949
+  ],
+  "hp": 120,
+  "types": [
+    "Grass"
+  ],
+  "description": "１０本の 触手で 絡みつき 養分を 吸い取って 苦しめる。 裾の ヒダは 珍味で 人気。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ねんきんコロニー",
+      "effect": "このポケモンがいるかぎり、相手のトラッシュにあるカードは、相手の特性またはトレーナーズの効果で、手札に加えられない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "きのこドレイン",
+      "effect": "このポケモンのHPを「30」回復する。",
+      "damage": 80
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.948Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

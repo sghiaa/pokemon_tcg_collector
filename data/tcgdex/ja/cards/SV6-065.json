@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-065",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/065",
+  "localId": "065",
+  "name": "オーガポン いしずえのめんex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 210,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Basic",
+  "suffix": "EX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "いしずえのかまえ",
+      "effect": "このポケモンは、相手の特性を持つポケモンからワザのダメージを受けない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ぶちやぶる",
+      "effect": "このワザのダメージは、弱点・抵抗力と、相手のバトルポケモンにかかっている効果を計算しない。",
+      "damage": 140
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

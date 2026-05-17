@@ -1,0 +1,63 @@
+{
+  "category": "Pokemon",
+  "id": "E2-050",
+  "localId": "050",
+  "name": "キューボン",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 92,
+      "total": 92
+    },
+    "id": "E2",
+    "name": "地図にない町"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    104
+  ],
+  "hp": 40,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "涙目",
+      "effect": "対戦相手の次のターン中に、攻撃によってキューボンに与えられた損害は20倍に減少します。"
+    },
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "取り組む",
+      "damage": 10
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.753Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "category": "Trainer",
+  "id": "SVK-034",
+  "illustrator": "Sanosuke Sakuma",
+  "image": "https://assets.tcgdex.net/ja/SV/SVK/034",
+  "localId": "034",
+  "name": "ナンジャモ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 44,
+      "total": 44
+    },
+    "id": "SVK",
+    "name": "デッキビルドBOX ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "おたがいのプレイヤーは、それぞれ自分の手札をすべてウラにして切り、山札の下にもどす。その後、それぞれ自分のサイドの残り枚数ぶん、山札を引く。",
+  "trainerType": "Supporter",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.050Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

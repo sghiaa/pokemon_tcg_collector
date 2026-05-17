@@ -1,0 +1,85 @@
+{
+  "category": "Pokemon",
+  "id": "S12-051",
+  "illustrator": "nagimiso",
+  "image": "https://assets.tcgdex.net/ja/S/S12/051",
+  "localId": "051",
+  "name": "テラキオン",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    639
+  ],
+  "hp": 130,
+  "types": [
+    "Fighting"
+  ],
+  "description": "けた外れの パワーの 持ち主。 小さな ポケモンを いじめる 相手は とことん 叩きのめす。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "がんくつタックル",
+      "effect": "次の相手の番、このポケモンはワザのダメージを受けない。前の自分の番に、自分のポケモンが「がんくつタックル」を使っていたなら、このワザは使えない。",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 680190,
+      "avg": 0.15,
+      "low": 0.02,
+      "trend": 0.16,
+      "avg1": 0.19,
+      "avg7": 0.14,
+      "avg30": 0.14,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "category": "Pokemon",
+  "id": "SV9-129",
+  "illustrator": "Tsuyoshi Nagano",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9/129",
+  "localId": "129",
+  "name": "ボーマンダex",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 132
+    },
+    "id": "SV9",
+    "name": "バトルパートナーズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 320,
+  "types": [
+    "Dragon"
+  ],
+  "stage": "Stage2",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ワイドブラスト",
+      "effect": "相手のベンチポケモン全員に、それぞれ50ダメージ。［ベンチは弱点・抵抗力を計算しない。］"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ドラゴンインパクト",
+      "effect": "このポケモンについているエネルギーを2個選び、トラッシュする。",
+      "damage": 300
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.439Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 807659,
+      "avg": 0.26,
+      "low": 0.02,
+      "trend": 0.3,
+      "avg1": 0.49,
+      "avg7": 0.36,
+      "avg30": 0.27,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-034",
+  "illustrator": "Kurata So",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/034",
+  "localId": "034",
+  "name": "オーダイル",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    160
+  ],
+  "hp": 180,
+  "types": [
+    "Water"
+  ],
+  "description": "普段は ゆっくりとした 動きだが 獲物に かみつくときは 目にも 止まらない スピードだ。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "トレントハート",
+      "effect": "自分の番に1回使える。このポケモンにダメカンを5個のせる。その場合、この番、このポケモンが使うワザの、相手のバトルポケモンへのダメージは「+120」される。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Water"
+      ],
+      "name": "おおなみ",
+      "effect": "次の自分の番、このポケモンは「おおなみ」が使えない。",
+      "damage": 160
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.004Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

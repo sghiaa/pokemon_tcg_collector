@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG2-027",
+  "localId": "027",
+  "name": "マイムさん",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 48,
+      "total": 48
+    },
+    "id": "PMCG2",
+    "name": "ポケモンジャングル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    122
+  ],
+  "hp": 40,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "目に見えない壁",
+      "effect": "攻撃が<em>（あなた自身を含む）</em>は、Mime <em>（脱力感と抵抗を適用した後）</em>に30以上のダメージを与えるときは、その損傷を防ぎます。 <em>（攻撃の他の効果はまだ発生します。）</em>このパワーは、Mime氏が眠っている、混乱し、麻痺している間に機能しなくなります。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "瞑想します",
+      "effect": "ディフェンディングポケモンの各ダメージカウンターで10ダメージと10ダメージをさらに10回します。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.378Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

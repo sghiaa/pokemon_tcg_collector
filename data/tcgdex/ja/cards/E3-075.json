@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "E3-075",
+  "localId": "075",
+  "name": "Scizor",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 87,
+      "total": 90
+    },
+    "id": "E3",
+    "name": "海からの風"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    212
+  ],
+  "hp": 80,
+  "types": [
+    "Metal"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "毒抵抗",
+      "effect": "Scizorは毒されることはできません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Metal",
+        "Colorless"
+      ],
+      "name": "スナッチ",
+      "effect": "ダメージを与える前に、ダメージカウンターなしで対戦相手のベンチ付きポケモンを1つ選択し、防御ポケモンをそれに切り替えることができます。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "重金属",
+      "effect": "Scizorに取り付けられた金属エネルギーの量に等しい多数のコインをひっくり返します。この攻撃は、30のダメージに加えて、ヘッドごとに20のダメージを与えます。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.588Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

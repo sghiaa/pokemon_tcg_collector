@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-019",
+  "localId": "019",
+  "name": "コガのアーボック",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    24
+  ],
+  "hp": 90,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "毒物の蓄積",
+      "effect": "コガのアーボックは現在毒されています。"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass"
+      ],
+      "name": "毒力",
+      "effect": "KogaのArbokが毒されている場合、この攻撃のベースダメージは20ではなく40であり、防御ポケモンが毒されています。",
+      "damage": 20
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

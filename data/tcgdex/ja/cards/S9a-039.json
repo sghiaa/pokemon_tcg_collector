@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-039",
+  "illustrator": "GOSSAN",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/039",
+  "localId": "039",
+  "name": "ドサイドン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    464
+  ],
+  "hp": 190,
+  "types": [
+    "Fighting"
+  ],
+  "description": "手の 穴に 岩や ダンゴロを 詰めて 発射。 装填できる 数は 片腕に つき ３つ。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "どせきほう",
+      "effect": "自分の山札を上から1枚トラッシュし、そのカードがエネルギーなら、100ダメージ追加。その後、トラッシュしたエネルギーをこのポケモンにつける。",
+      "damage": "50＋"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "がんせきタックル",
+      "effect": "このポケモンにも30ダメージ。",
+      "damage": 180
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.821Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 609807,
+      "avg": 0.09,
+      "low": 0.02,
+      "trend": 0.07,
+      "avg1": 0.08,
+      "avg7": 0.07,
+      "avg30": 0.07,
+      "avg-holo": 0.05,
+      "low-holo": 0.02,
+      "trend-holo": 0.15,
+      "avg1-holo": 0.03,
+      "avg7-holo": 0.12,
+      "avg30-holo": 0.17
+    },
+    "tcgplayer": null
+  }
+}

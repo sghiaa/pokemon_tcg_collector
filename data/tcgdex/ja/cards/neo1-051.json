@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "neo1-051",
+  "localId": "051",
+  "name": "sudowoodo",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "neo1",
+    "name": "金、銀、新世界へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo1/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    185
+  ],
+  "hp": 60,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "フレイル",
+      "effect": "ダメージ数のダメージ数は、sudowoodoのダメージ数をカウンターします。"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "ロックスロー",
+      "damage": 30
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

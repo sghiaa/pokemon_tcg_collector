@@ -1,0 +1,86 @@
+{
+  "category": "Pokemon",
+  "id": "S9-120",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/S/S9/120",
+  "localId": "120",
+  "name": "アルセウスVSTAR",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 127
+    },
+    "id": "S9",
+    "name": "スターバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 280,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "VMAX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "トリニティノヴァ",
+      "effect": "自分の山札から基本エネルギーを3枚まで選び、自分の「ポケモンV」に好きなようにつける。そして山札を切る。",
+      "damage": 200
+    },
+    {
+      "name": "特性"
+    },
+    {
+      "name": "スターバース",
+      "effect": "自分の番に使える。自分の山札から好きなカードを2枚まで選び、手札に加える。そして山札を切る。［対戦中、自分はVSTARパワーを1回しか使えない。］"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.289Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 605935,
+      "avg": 1.21,
+      "low": 0.85,
+      "trend": 1.35,
+      "avg1": 1.16,
+      "avg7": 1.29,
+      "avg30": 1.18,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

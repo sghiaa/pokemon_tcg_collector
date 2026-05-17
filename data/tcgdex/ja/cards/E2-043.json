@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "E2-043",
+  "localId": "043",
+  "name": "マイムさん",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 92,
+      "total": 92
+    },
+    "id": "E2",
+    "name": "地図にない町"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    122
+  ],
+  "hp": 50,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "name": "エネルギー障壁",
+      "effect": "Mime氏が攻撃によって損傷を受けた場合、Mime氏に取り付けられた基本エネルギーカードごとにそのダメージを10倍に減らします。エネルギー障壁によって減少する可能性のある損傷の最大量は20です。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "マインドショック",
+      "effect": "衰弱と抵抗を適用しないでください。",
+      "damage": 20
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

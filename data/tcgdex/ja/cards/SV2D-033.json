@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "SV2D-033",
+  "illustrator": "Kouki Saitou",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2D/033",
+  "localId": "033",
+  "name": "カヌチャン",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2D",
+    "name": "クレイバースト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    957
+  ],
+  "hp": 70,
+  "types": [
+    "Psychic"
+  ],
+  "description": "手作りの ハンマーを 振りまわして 身を 守るが 金属を 食べる ポケモンには よく 奪われる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "くだく",
+      "effect": "コインを1回投げオモテなら、相手のバトルポケモンについているエネルギーを1個選び、トラッシュする。",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.255Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

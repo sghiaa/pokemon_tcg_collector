@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-033",
+  "illustrator": "Saya Tsuruta",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/033",
+  "localId": "033",
+  "name": "キルリア",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    281
+  ],
+  "hp": 90,
+  "types": [
+    "Psychic"
+  ],
+  "description": "トレーナーが 喜ぶと キルリアに エネルギーが 満ちあふれ 楽しそうに くるくると 踊る。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "テレポートブレイク",
+      "effect": "このポケモンをベンチポケモンと入れ替える。",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.821Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 609743,
+      "avg": 0.06,
+      "low": 0.02,
+      "trend": 0.07,
+      "avg1": 0.07,
+      "avg7": 0.06,
+      "avg30": 0.06,
+      "avg-holo": 0.2,
+      "low-holo": 0.02,
+      "trend-holo": 0.22,
+      "avg1-holo": 0.25,
+      "avg7-holo": 0.2,
+      "avg30-holo": 0.26
+    },
+    "tcgplayer": null
+  }
+}

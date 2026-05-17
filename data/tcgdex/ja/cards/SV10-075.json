@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV10-075",
+  "illustrator": "Mitsuhiro Arita",
+  "image": "https://assets.tcgdex.net/ja/SV/SV10/075",
+  "localId": "075",
+  "name": "ザマゼンタ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "SV10",
+    "name": "ロケット団の栄光"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    889
+  ],
+  "hp": 130,
+  "types": [
+    "Metal"
+  ],
+  "description": "いかなる 攻撃も 弾き返す 姿は 格闘王の盾 と 呼ばれ 恐れ 崇められた。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Metal",
+        "Metal",
+        "Colorless"
+      ],
+      "name": "ストロングバッシュ",
+      "effect": "次の相手の番、このポケモンがワザのダメージを受けたとき、受けたダメージぶんのダメカンを、ワザを使ったポケモンにのせる。",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "－30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

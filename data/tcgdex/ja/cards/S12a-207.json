@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-207",
+  "illustrator": "Kouki Saitou",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/207",
+  "localId": "207",
+  "name": "パラス",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    46
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "description": "冬虫夏草と いう キノコが 虫を 操っているのだ。 虫の 意思は 無視される。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "すいとる",
+      "effect": "このポケモンのHPを「10」回復する。",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687478,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.03,
+      "avg30": 0.03,
+      "avg-holo": 1.25,
+      "low-holo": 0.1,
+      "trend-holo": 0.92,
+      "avg1-holo": 1.49,
+      "avg7-holo": 1.01,
+      "avg30-holo": 0.74
+    },
+    "tcgplayer": null
+  }
+}

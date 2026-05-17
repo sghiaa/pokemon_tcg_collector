@@ -1,0 +1,98 @@
+{
+  "category": "Pokemon",
+  "id": "S9-071",
+  "illustrator": "Megumi Higuchi",
+  "image": "https://assets.tcgdex.net/ja/S/S9/071",
+  "localId": "071",
+  "name": "ギギギアル",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 127
+    },
+    "id": "S9",
+    "name": "スターバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    601
+  ],
+  "hp": 150,
+  "types": [
+    "Metal"
+  ],
+  "description": "棘の 先から 強い 電撃を 発射。 赤いコアに たくさんの エネルギーを 蓄えている。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ギアウォール",
+      "effect": "このポケモンがいるかぎり、自分のたねポケモン全員が、相手のポケモンから受けるワザのダメージは「-20」される。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Metal",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ローリングアタック",
+      "effect": "コインを1回投げオモテなら、90ダメージ追加。",
+      "damage": "90＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "－30"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.288Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 605922,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.03,
+      "avg30": 0.04,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

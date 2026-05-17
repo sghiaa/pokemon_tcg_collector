@@ -1,0 +1,63 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG3-035",
+  "localId": "035",
+  "name": "カブト",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 48,
+      "total": 48
+    },
+    "id": "PMCG3",
+    "name": "化石の秘密"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    140
+  ],
+  "hp": 30,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "カブトの鎧",
+      "effect": "攻撃が<em>（あなた自身でさえ）</em>がカブト<em>に損傷を与えるとき（脱力と抵抗を適用した後）</em>、その攻撃はカブトへのダメージの半分しかありません（最も近い10に丸められます）。 <em>（攻撃の他の効果はまだ発生します。）</em>このパワーは機能しなくなり、カブトは特別な状態の影響を受けます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "傷",
+      "damage": 10
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.378Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

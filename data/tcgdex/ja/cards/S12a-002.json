@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-002",
+  "illustrator": "Pani Kobayashi",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/002",
+  "localId": "002",
+  "name": "パラセクト",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    47
+  ],
+  "hp": 120,
+  "types": [
+    "Grass"
+  ],
+  "description": "ムシの 方は ほぼ 死んでいて 本体は 背中の キノコだ。 もげると もう 動かなくなる。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ぐったりほうし",
+      "effect": "自分の番に、このカードを手札から出して進化させたとき、1回使える。おたがいのバトルポケモンを、それぞれどくとねむりにする。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "シザークロス",
+      "effect": "コインを1回投げオモテなら、50ダメージ追加。",
+      "damage": "50＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687479,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.02,
+      "avg7": 0.03,
+      "avg30": 0.04,
+      "avg-holo": 0.45,
+      "low-holo": 0.1,
+      "trend-holo": 0.38,
+      "avg1-holo": 0.5,
+      "avg7-holo": 0.57,
+      "avg30-holo": 0.56
+    },
+    "tcgplayer": null
+  }
+}

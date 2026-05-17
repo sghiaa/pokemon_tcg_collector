@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "SV5K-089",
+  "illustrator": "aky CG Works",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5K/089",
+  "localId": "089",
+  "name": "タケルライコex",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 71
+    },
+    "id": "SV5K",
+    "name": "ワイルドフォース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 240,
+  "types": [
+    "Dragon"
+  ],
+  "stage": "Basic",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "はじけるほうこう",
+      "effect": "自分の手札をすべてトラッシュし、山札を6枚引く。"
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Fighting"
+      ],
+      "name": "きょくらいごう",
+      "effect": "自分の場のポケモンについている基本エネルギーを好きなだけトラッシュし、その枚数×70ダメージ。",
+      "damage": "70×"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.458Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "category": "Pokemon",
+  "id": "E3-062",
+  "localId": "062",
+  "name": "ドドリオ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 87,
+      "total": 90
+    },
+    "id": "E3",
+    "name": "海からの風"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    85
+  ],
+  "hp": 70,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "トライ攻撃",
+      "effect": "3コインをフリップします。この攻撃は、ヘッド数の10倍のダメージを与えます。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ペック攻撃",
+      "effect": "2つのコインをフリップします。それらの1つがヘッドである場合、この攻撃は20のダメージを与えます。両方がヘッドである場合、この攻撃は50のダメージを与えます。両方が尾である場合、防御するポケモンは今混乱しています。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.588Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

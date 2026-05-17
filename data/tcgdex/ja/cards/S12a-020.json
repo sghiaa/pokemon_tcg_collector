@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-020",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/020",
+  "localId": "020",
+  "name": "バオッキーV",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 210,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Basic",
+  "suffix": "V",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "はじけるちから",
+      "effect": "のぞむなら、自分の手札から基本エネルギーを2枚まで選び、自分のポケモンに好きなようにつける。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Fire",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "フレアファンブル",
+      "effect": "相手のバトルポケモンについているエネルギーの数×30ダメージ追加。",
+      "damage": "90＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

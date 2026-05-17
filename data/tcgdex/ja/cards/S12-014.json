@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "S12-014",
+  "illustrator": "Yuya Oka",
+  "image": "https://assets.tcgdex.net/ja/S/S12/014",
+  "localId": "014",
+  "name": "ウルガモス",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    637
+  ],
+  "hp": 130,
+  "types": [
+    "Fire"
+  ],
+  "description": "炎の りんぷんを 振りまき 火事を 起こすとも 寒さに 苦しむものを 救うとも いう。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "おにび",
+      "damage": 40
+    },
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "ボルカニックヒート",
+      "effect": "次の自分の番、このポケモンはワザが使えない。",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 680153,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.09,
+      "avg7": 0.07,
+      "avg30": 0.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

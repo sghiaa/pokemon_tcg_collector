@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "M2-045",
+  "illustrator": "Uta",
+  "localId": "045",
+  "name": "ナックラー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 116
+    },
+    "id": "M2",
+    "name": "インフェルノX"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    328
+  ],
+  "hp": 70,
+  "types": [
+    "Fighting"
+  ],
+  "description": "乾燥した 砂漠に 生息。 すり鉢状の 巣穴の中で 獲物を じっと 待ち続ける。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "にどずつき",
+      "effect": "コインを2回投げ、オモテの数×10ダメージ。",
+      "damage": "10x"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.935Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 850552,
+      "avg": 0.02,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.02,
+      "avg7": 0.02,
+      "avg30": 0.02,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

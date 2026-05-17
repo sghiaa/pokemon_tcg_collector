@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV10-017",
+  "illustrator": "Anesaki Dynamic",
+  "image": "https://assets.tcgdex.net/ja/SV/SV10/017",
+  "localId": "017",
+  "name": "ロケット団のヘルガー",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "SV10",
+    "name": "ロケット団の栄光"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    229
+  ],
+  "hp": 130,
+  "types": [
+    "Fire"
+  ],
+  "description": "口から 吹き出す 炎で 火傷すると いつまでたっても 傷口が うずいてしまう。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "あくのひだね",
+      "effect": "相手のバトルポケモンをやけどとこんらんにする。"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "バーンアウト",
+      "effect": "このポケモンについているエネルギーを1個選び、トラッシュする。",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.196Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

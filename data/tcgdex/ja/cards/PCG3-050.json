@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "PCG3-050",
+  "localId": "050",
+  "name": "ピロスワイン",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 84,
+      "total": 85
+    },
+    "id": "PCG3",
+    "name": "ロケット団の逆襲"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    221
+  ],
+  "hp": 100,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "寒い",
+      "effect": "コインをひっくり返します。頭の場合、防御する各ポケモンは、相手の次のターン中に攻撃することはできません。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "トン数",
+      "effect": "60ダメージに加えて、さらに40ダメージを与えることができます。もしそうなら、Piloswineはそれ自体に30のダメージを与えます。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.235Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

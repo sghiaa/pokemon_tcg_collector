@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "SV2D-040",
+  "illustrator": "kawayoo",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2D/040",
+  "localId": "040",
+  "name": "グレッグル",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2D",
+    "name": "クレイバースト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    453
+  ],
+  "hp": 70,
+  "types": [
+    "Fighting"
+  ],
+  "description": "毒袋を ふくらませて 鳴らし 辺りに 不気味な 音を 響かせ 相手が ひるむと どくづきをする。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "どくばり",
+      "effect": "相手のバトルポケモンをどくにする。",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.255Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 705344,
+      "avg": 0.11,
+      "low": 0.02,
+      "trend": 0.09,
+      "avg1": 0.1,
+      "avg7": 0.1,
+      "avg30": 0.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

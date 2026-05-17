@@ -1,0 +1,43 @@
+{
+  "category": "Trainer",
+  "id": "SV1S-072",
+  "illustrator": "Toyste Beach",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1S/072",
+  "localId": "072",
+  "name": "学習装置",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1S",
+    "name": "スカーレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "自分のバトルポケモンが、相手のポケモンからワザのダメージを受けてきぜつするたび、そのポケモンについている基本エネルギーを1枚選び、このカードをつけているポケモンにつけ替えてよい。",
+  "trainerType": "Tool",
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.655Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

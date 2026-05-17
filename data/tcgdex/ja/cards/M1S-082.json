@@ -1,0 +1,42 @@
+{
+  "category": "Trainer",
+  "id": "M1S-082",
+  "illustrator": "Studio Bora Inc.",
+  "localId": "082",
+  "name": "ふしぎなアメ",
+  "rarity": "Secret Rare",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1S",
+    "name": "メガシンフォニア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "自分の手札から2進化ポケモンを1枚選び、そのポケモンへと進化する自分の場のたねポケモンにのせ、1進化をとばして進化させる。（最初の自分の番や、出したばかりのポケモンには使えない。）",
+  "trainerType": "Item",
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.754Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-140",
+  "illustrator": "Oku",
+  "localId": "140",
+  "name": "ペンドラー",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    545
+  ],
+  "hp": 160,
+  "types": [
+    "Darkness"
+  ],
+  "evolveFrom": "ホイーガ",
+  "description": "素早い 動きで 敵を 追い詰め 頭の ツノで 攻撃する。 とどめを 刺すまで 容赦しない。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "どくのトゲ",
+      "effect": "このポケモンが、バトル場で相手のポケモンからワザのダメージを受けたとき、ワザを使ったポケモンをどくにする。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "ベノムショック",
+      "effect": "相手のバトルポケモンがどくなら、90ダメージ追加。",
+      "damage": "90+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829386,
+      "avg": 5,
+      "low": 3.99,
+      "trend": 5.63,
+      "avg1": 5.99,
+      "avg7": 5.95,
+      "avg30": 5.08,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

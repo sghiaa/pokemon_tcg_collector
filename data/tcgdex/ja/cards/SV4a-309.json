@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-309",
+  "illustrator": "0313",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/309",
+  "localId": "309",
+  "name": "メタモン",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    132
+  ],
+  "hp": 60,
+  "types": [
+    "Colorless"
+  ],
+  "description": "変身は 完璧なのだが 笑わされて 力が 抜けると 変身は 解けてしまう。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "へんしんスタート",
+      "effect": "このポケモンがバトル場にいるなら、最初の自分の番にだけ1回使える。自分の山札からたねポケモン（「メタモン」をのぞく）を1枚選ぶ。その後、このポケモンと、ついているすべてのカードをトラッシュし、このポケモンがいた場所に、選んだポケモンを出す。そして山札を切る。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ぺとっ",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.481Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

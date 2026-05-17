@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV10-030",
+  "illustrator": "Kyoko Umemoto",
+  "image": "https://assets.tcgdex.net/ja/SV/SV10/030",
+  "localId": "030",
+  "name": "カマスジョー",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "SV10",
+    "name": "ロケット団の栄光"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    847
+  ],
+  "hp": 130,
+  "types": [
+    "Water"
+  ],
+  "description": "尾びれを 回転させ 勢いよく 跳びあがり 水面 近くを 飛ぶ キャモメに 激しく 食らいつく。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "するどいひれ",
+      "damage": 40
+    },
+    {
+      "cost": [
+        "Water",
+        "Water"
+      ],
+      "name": "ダイビング",
+      "effect": "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージや効果を受けない。",
+      "damage": 60
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.196Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "category": "Pokemon",
+  "id": "E2-008",
+  "localId": "008",
+  "name": "アリアドス-008/092",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 92,
+      "total": 92
+    },
+    "id": "E2",
+    "name": "地図にない町"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    168
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "name": "グルーイスライム",
+      "effect": "アリアドスが遊んでいる限り、各プレイヤーはアクティブなポクモンを後退させるために追加の無色を支払う必要があります。 Gluey Slimeは、プレーンをプレイしている場合でも、プレイヤーにポクモンを後退させるために追加の無色よりも多く支払うことはできません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "クモ力",
+      "effect": "コインをひっくり返します。頭の場合、この攻撃は20ダメージに加えて10ダメージを与えます。尾の場合、この攻撃は20ダメージを与え、防御ポケモンが麻痺しています。"
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

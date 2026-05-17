@@ -1,0 +1,68 @@
+{
+  "category": "Pokemon",
+  "id": "SV3-040",
+  "illustrator": "Shin Nagasawa",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3/040",
+  "localId": "040",
+  "name": "ズピカ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 108,
+      "total": 141
+    },
+    "id": "SV3",
+    "name": "黒炎の支配者"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    938
+  ],
+  "hp": 60,
+  "types": [
+    "Lightning"
+  ],
+  "description": "尻尾を 振って 発電する。 危険を 感じると 頭を 点滅させて 仲間に 伝える。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "ふりふりほうでん",
+      "effect": "相手のベンチポケモン1匹にも、10ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.645Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

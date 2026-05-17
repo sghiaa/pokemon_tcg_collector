@@ -1,0 +1,60 @@
+{
+  "category": "Pokemon",
+  "id": "neo1-072",
+  "localId": "072",
+  "name": "ルギア",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "neo1",
+    "name": "金、銀、新世界へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo1/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    249
+  ],
+  "hp": 90,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Water",
+        "Lightning"
+      ],
+      "name": "エレメンタルブラスト",
+      "effect": "この攻撃を使用するために、Lugiaに取り付けられた消防エネルギーカード、水エネルギーカード、Lightning Energyカードを捨てます。",
+      "damage": 90
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.024Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

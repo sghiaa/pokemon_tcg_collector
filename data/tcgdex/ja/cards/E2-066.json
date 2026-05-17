@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "E2-066",
+  "localId": "066",
+  "name": "Blissey -066/092",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 92,
+      "total": 92
+    },
+    "id": "E2",
+    "name": "地図にない町"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    242
+  ],
+  "hp": 120,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "name": "幸せな癒し",
+      "effect": "ターン中に（攻撃の前）</em> </em>、1つのベンチポクモンを選択し、コインをひっくり返します。頭の場合は、Blisseyに取り付けられたエネルギーの数を数え、選択したベンチポクモンからその多くのダメージカウンターを削除します。 Blisseyが特別な状態の影響を受けた場合、この力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スマッシュ爆撃機",
+      "effect": "コインをひっくり返します。尾の場合、この攻撃は何もしません。",
+      "damage": 50
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "category": "Pokemon",
+  "id": "SV7a-046",
+  "illustrator": "GOTO minori",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7a/046",
+  "localId": "046",
+  "name": "アップリュー",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 64,
+      "total": 94
+    },
+    "id": "SV7a",
+    "name": "楽園ドラゴーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    841
+  ],
+  "hp": 80,
+  "types": [
+    "Dragon"
+  ],
+  "description": "体液で りんごを 補修する。 歴戦の 強者の りんごは 全体的に 粘土色。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "サワースピット",
+      "effect": "相手のバトルポケモンにのっているダメカンの数×20ダメージ。",
+      "damage": "20×"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Fire"
+      ],
+      "name": "スピードひこう",
+      "damage": 70
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.882Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 787606,
+      "avg": 0.02,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.03,
+      "avg7": 0.02,
+      "avg30": 0.03,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

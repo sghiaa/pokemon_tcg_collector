@@ -1,0 +1,93 @@
+{
+  "category": "Pokemon",
+  "id": "SV3-017",
+  "illustrator": "Miki Tanaka",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3/017",
+  "localId": "017",
+  "name": "ダルマッカ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 108,
+      "total": 141
+    },
+    "id": "SV3",
+    "name": "黒炎の支配者"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    554
+  ],
+  "hp": 80,
+  "types": [
+    "Fire"
+  ],
+  "description": "寝ているときは 押しても 引いても けっして 倒れない。 縁起ものの モチーフとして 人気が 高い。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ずつき",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Fire",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ふいをつく",
+      "effect": "コインを1回投げウラなら、このワザは失敗。",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.644Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 723935,
+      "avg": 0.02,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.02,
+      "avg7": 0.03,
+      "avg30": 0.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

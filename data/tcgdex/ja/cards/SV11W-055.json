@@ -1,0 +1,96 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-055",
+  "illustrator": "osare",
+  "localId": "055",
+  "name": "ズルズキン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": true,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "pokeball",
+      "variantId": "3739bbtj3i910y5ynn9xc6ryf"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "masterball",
+      "variantId": "2asus05yghmpd1ud1sdmlq3as4e"
+    }
+  ],
+  "dexId": [
+    560
+  ],
+  "hp": 120,
+  "types": [
+    "Darkness"
+  ],
+  "evolveFrom": "ズルッグ",
+  "description": "縄張りに 入ってきた 相手を 集団で たたきのめす。 口から 酸性の 体液を 飛ばす。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Darkness"
+      ],
+      "name": "ごろつきアタック",
+      "effect": "自分の場のポケモンの数ぶんコインを投げ、オモテの数×60ダメージ。",
+      "damage": "60x"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "x2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.240Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829058,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.02,
+      "avg7": 0.03,
+      "avg30": 0.04,
+      "avg-holo": 0.49,
+      "low-holo": 0.04,
+      "trend-holo": 0.65,
+      "avg1-holo": 0.04,
+      "avg7-holo": 0.66,
+      "avg30-holo": 0.56
+    },
+    "tcgplayer": null
+  }
+}

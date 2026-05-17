@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "PCG2-041",
+  "localId": "041",
+  "name": "Dusclops",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 82,
+      "total": 82
+    },
+    "id": "PCG2",
+    "name": "蒼空の激突"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    356
+  ],
+  "hp": 70,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "サイキック除去",
+      "effect": "2つのコインをフリップします。両方がヘッドである場合、防御ポケモンに取り付けられたすべてのエネルギーを捨ててください。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "強力な手",
+      "effect": "あなたの手にカードの数を数えます。その多くのダメージカウンターを防御ポケモンに置きます。この方法で7つ以上のダメージカウンターを配置することはできません。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.015Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

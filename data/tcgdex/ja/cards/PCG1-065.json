@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "PCG1-065",
+  "localId": "065",
+  "name": "クリーフ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 82,
+      "total": 82
+    },
+    "id": "PCG1",
+    "name": "伝説の飛翔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    },
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    }
+  ],
+  "dexId": [
+    35
+  ],
+  "hp": 50,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ジェスチャー",
+      "effect": "対戦相手のベンチポケモンを1つ選択し、防御ポケモンに切り替えます。  対戦相手は、防御するポケモンを選択して切り替えます。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ムーンキック",
+      "damage": 20
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.015Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

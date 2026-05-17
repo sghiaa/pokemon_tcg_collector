@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG5-032",
+  "localId": "032",
+  "name": "ミスティのゴルダック",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "PMCG5",
+    "name": "リーダーズスタジアム"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    55
+  ],
+  "hp": 70,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "電子ビーム",
+      "effect": "コインをひっくり返します。尾の場合、MistyのGolduckに取り付けられたすべてのエネルギーカードを捨ててください。",
+      "damage": 40
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "スーパー除去",
+      "effect": "コインをひっくり返します。ヘッドの場合は、エネルギーカードを備えた相手のポケモンのそれぞれに1枚のエネルギーカードを選択し、それらのエネルギーカードを破棄します。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

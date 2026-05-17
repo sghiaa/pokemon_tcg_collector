@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "E4-064",
+  "localId": "064",
+  "name": "同上",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 88,
+      "total": 91
+    },
+    "id": "E4",
+    "name": "裂けた大地"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    132
+  ],
+  "hp": 50,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "プリズムボディ",
+      "effect": "Dittoに添付された各基本エネルギーカードは、あらゆる種類のエネルギーを提供しますが、一度に1つのエネルギーしか提供しません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "コピー",
+      "effect": "防御ポケモンの攻撃の1つを選択します。その攻撃をコピーします。この攻撃は、その攻撃を使用するのに必要なエネルギーがない場合、何もしません。 （その攻撃を使用するために必要な他のことをまだしなければなりません。）"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.664Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

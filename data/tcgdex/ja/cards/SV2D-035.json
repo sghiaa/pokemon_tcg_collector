@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV2D-035",
+  "illustrator": "takuyoa",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2D/035",
+  "localId": "035",
+  "name": "デカヌチャンex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2D",
+    "name": "クレイバースト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 300,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Stage2",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ビッグハンマー",
+      "effect": "自分の手札の枚数×30ダメージ。",
+      "damage": "30×"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ふんさいプレス",
+      "effect": "このワザのダメージは、相手のバトルポケモンにかかっている効果を計算しない。",
+      "damage": 140
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.255Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

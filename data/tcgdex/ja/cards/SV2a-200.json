@@ -1,0 +1,88 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-200",
+  "illustrator": "Yoriyuki Ikegami",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/200",
+  "localId": "200",
+  "name": "フシギバナex",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 340,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage2",
+  "suffix": "EX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "やすらぎのはな",
+      "effect": "このポケモンがバトル場にいるなら、自分の番に1回使える。自分のポケモン1匹のHPを「60」回復する。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Colorless"
+      ],
+      "name": "もうどくウィップ",
+      "effect": "相手のバトルポケモンをどくとこんらんにする。",
+      "damage": 150
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719445,
+      "avg": 0.56,
+      "low": 0.1,
+      "trend": 1.22,
+      "avg1": 2.99,
+      "avg7": 0.94,
+      "avg30": 0.73,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

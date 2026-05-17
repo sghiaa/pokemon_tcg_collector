@@ -1,0 +1,41 @@
+{
+  "category": "Energy",
+  "id": "SV5a-096",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5a/096",
+  "localId": "096",
+  "name": "ルミナスエネルギー",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 96
+    },
+    "id": "SV5a",
+    "name": "クリムゾンヘイズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "このカードは、ポケモンについているかぎり、すべてのタイプのエネルギー1個ぶんとしてはたらく。\n\nこのカードをつけているポケモンに、このカード以外の特殊エネルギーがついているなら、エネルギー1個ぶんとしてはたらく。",
+  "energyType": "Special",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.022Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

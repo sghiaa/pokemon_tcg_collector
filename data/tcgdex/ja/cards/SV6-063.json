@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-063",
+  "illustrator": "Kazumasa Yasukuni",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/063",
+  "localId": "063",
+  "name": "キラフロル",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    970
+  ],
+  "hp": 130,
+  "types": [
+    "Fighting"
+  ],
+  "description": "毒エネルギーが 結晶化した 花びらは テラスタルの 宝石に 似ていると 最近 判明した。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "しんけいどく",
+      "effect": "コインを1回投げオモテなら、相手のバトルポケモンをどくとマヒにする。"
+    },
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "ベノムショック",
+      "effect": "相手のバトルポケモンがどくなら、100ダメージ追加。",
+      "damage": "30+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "SVLS-009",
+  "illustrator": "Yukihiro Tada",
+  "image": "https://assets.tcgdex.net/ja/SV/SVLS/009",
+  "localId": "009",
+  "name": "ホーホー",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 22,
+      "total": 22
+    },
+    "id": "SVLS",
+    "name": "スターターセット テラスタイプ：ステラ ソウブレイズex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    163
+  ],
+  "hp": 70,
+  "types": [
+    "Colorless"
+  ],
+  "description": "正確に 時を 告げることから 世界の ことわりを わきまえた 知恵の神様 とする 国もある。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "さんどづき",
+      "effect": "コインを3回投げ、オモテの数×10ダメージ。",
+      "damage": "10×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:45.198Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

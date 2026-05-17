@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "SV5a-008",
+  "illustrator": "MINAMINAMI Take",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5a/008",
+  "localId": "008",
+  "name": "チャデス",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 96
+    },
+    "id": "SV5a",
+    "name": "クリムゾンヘイズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    1012
+  ],
+  "hp": 30,
+  "types": [
+    "Grass"
+  ],
+  "description": "ヤバチャの リージョンフォームに 見えるが まったく 関係のない ポケモンと 最近 判明した。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "くらがくれ",
+      "effect": "このポケモンは、ベンチにいるかぎり、相手のポケモンからワザのダメージや効果を受けない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "ひっかける",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.019Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

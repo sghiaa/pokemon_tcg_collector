@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "E4-043",
+  "localId": "043",
+  "name": "アラカザム",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 88,
+      "total": 91
+    },
+    "id": "E4",
+    "name": "裂けた大地"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    65
+  ],
+  "hp": 100,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "エネルギージャンプ",
+      "effect": "ターン中（攻撃の前）に、エネルギーカードをポケモンの1匹からポケモンの別のものに移動できます。アラカザムが特別な状態の影響を受けている場合、この力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "サイキック",
+      "effect": "この攻撃は、防御ポケモンに取り付けられた各エネルギーカードに対して30のダメージと10のダメージをさらに10件以上与えます。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.664Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

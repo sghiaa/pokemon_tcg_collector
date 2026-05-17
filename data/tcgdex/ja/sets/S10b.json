@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 71,
+    "reverse": 0,
+    "total": 71
+  },
+  "cards": [],
+  "id": "S10b",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "Pokémon GO",
+  "releaseDate": "2022-06-17",
+  "serie": {
+    "id": "S",
+    "name": "剣と盾"
+  }
+}

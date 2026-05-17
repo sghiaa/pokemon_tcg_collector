@@ -1,0 +1,93 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-002",
+  "illustrator": "Yuu Nishida",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/002",
+  "localId": "002",
+  "name": "フシギソウ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    2
+  ],
+  "hp": 100,
+  "types": [
+    "Grass"
+  ],
+  "description": "太陽の 光を 浴びるほど 体に 力が わいて 背中の つぼみが 育っていく。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "やどりぎのタネ",
+      "effect": "このポケモンのHPを「20」回復する。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Colorless"
+      ],
+      "name": "つるのムチ",
+      "damage": 80
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719444,
+      "avg": 1.37,
+      "low": 0.02,
+      "trend": 0.63,
+      "avg1": 0.03,
+      "avg7": 0.07,
+      "avg30": 1.03,
+      "avg-holo": 4.05,
+      "low-holo": 0.05,
+      "trend-holo": 4.1,
+      "avg1-holo": 1.52,
+      "avg7-holo": 3.93,
+      "avg30-holo": 2.97
+    },
+    "tcgplayer": null
+  }
+}

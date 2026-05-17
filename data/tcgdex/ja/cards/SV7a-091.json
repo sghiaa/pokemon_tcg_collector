@@ -1,0 +1,42 @@
+{
+  "category": "Trainer",
+  "id": "SV7a-091",
+  "illustrator": "Nobusawa/Mochipuyo",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7a/091",
+  "localId": "091",
+  "name": "ルチアのアピール",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 64,
+      "total": 94
+    },
+    "id": "SV7a",
+    "name": "楽園ドラゴーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "相手のベンチのたねポケモンを1匹選び、バトルポケモンと入れ替える。その後、新しく出てきたポケモンをこんらんにする。",
+  "trainerType": "Supporter",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.882Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

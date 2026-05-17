@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-006",
+  "localId": "006",
+  "name": "軽い毒",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    49
+  ],
+  "hp": 80,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "神秘的な翼",
+      "effect": "対戦相手は、廃棄された山からベビーポケモン、基本的なポケモン、または進化カードを選択して、手に入れてください。いずれにせよ、あなたは同じことをするかもしれません。"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "同期します",
+      "effect": "軽いボノモトと防御ポケモンに異なる数のエネルギーカードが付いている場合、この攻撃は何もしません。",
+      "damage": 40
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.830Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

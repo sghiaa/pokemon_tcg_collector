@@ -1,0 +1,96 @@
+{
+  "category": "Pokemon",
+  "id": "M3-039",
+  "illustrator": "Souichirou Gunjima",
+  "localId": "039",
+  "name": "カバルドン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 117
+    },
+    "id": "M3",
+    "name": "ムニキスゼロ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    450
+  ],
+  "hp": 150,
+  "types": [
+    "Fighting"
+  ],
+  "evolveFrom": "ヒポポタス",
+  "description": "体内に 溜めた 砂を 体の 穴から 噴き上げて 巨大な 竜巻を 作り 攻撃する。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "たつまきふんしゃ",
+      "effect": "この番に、手札から「タラゴン」を出して使っていたなら、相手の山札を上から3枚トラッシュする。",
+      "damage": 80
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ヘビーインパクト",
+      "damage": 130
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 4,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.975Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 867961,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.02,
+      "avg7": 0.03,
+      "avg30": 0.03,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

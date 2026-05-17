@@ -1,0 +1,41 @@
+{
+  "category": "Trainer",
+  "id": "S9-124",
+  "illustrator": "kirisAki",
+  "image": "https://assets.tcgdex.net/ja/S/S9/124",
+  "localId": "124",
+  "name": "ハマナのバックアップ",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 127
+    },
+    "id": "S9",
+    "name": "スターバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "自分のトラッシュから「ポケモン」と「ポケモンのどうぐ」と「スタジアム」と「エネルギー」を、それぞれ1枚まで選び、相手に見せて、山札にもどして切る。",
+  "trainerType": "Supporter",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.289Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

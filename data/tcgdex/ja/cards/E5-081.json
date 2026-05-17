@@ -1,0 +1,47 @@
+{
+  "category": "Trainer",
+  "id": "E5-081",
+  "localId": "081",
+  "name": "奇跡の球体a",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 88,
+      "total": 91
+    },
+    "id": "E5",
+    "name": "神秘なる山"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st Edition"
+      ],
+      "variantId": "2fnyg4g532wu1466u4mbwpu2o1e"
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.664Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

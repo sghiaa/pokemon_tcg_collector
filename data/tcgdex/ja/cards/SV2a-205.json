@@ -1,0 +1,93 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-205",
+  "illustrator": "Natsumi Yoshida",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/205",
+  "localId": "205",
+  "name": "ミュウex",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 180,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Basic",
+  "suffix": "EX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "リスタート",
+      "effect": "自分の番に1回使える。自分の手札が3枚になるように、山札を引く。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ゲノムハック",
+      "effect": "相手のバトルポケモンが持っているワザを1つ選び、このワザとして使う。"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 0,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719604,
+      "avg": 0.88,
+      "low": 0.15,
+      "trend": 0.68,
+      "avg1": 0.75,
+      "avg7": 0.78,
+      "avg30": 0.83,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

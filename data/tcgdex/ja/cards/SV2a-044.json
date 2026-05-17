@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-044",
+  "illustrator": "Sekio",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/044",
+  "localId": "044",
+  "name": "クサイハナ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    44
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "description": "よだれのように 見える 甘い蜜。 とても ねばねば しており 触れると いつまでも まとわりつく。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "さんぶざきエナジー",
+      "effect": "自分の番に、このカードを手札から出して進化させたとき、1回使える。自分の山札を上から3枚見て、その中から基本エネルギーを好きなだけ選び、自分のポケモンに好きなようにつける。残りのカードは山札にもどして切る。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "よだれ",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719486,
+      "avg": 0.11,
+      "low": 0.02,
+      "trend": 0.21,
+      "avg1": 0.07,
+      "avg7": 0.33,
+      "avg30": 0.15,
+      "avg-holo": 1.28,
+      "low-holo": 0.04,
+      "trend-holo": 1.86,
+      "avg1-holo": 0.2,
+      "avg7-holo": 1.82,
+      "avg30-holo": 1.46
+    },
+    "tcgplayer": null
+  }
+}

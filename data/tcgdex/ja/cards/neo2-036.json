@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "neo2-036",
+  "localId": "036",
+  "name": "Pupitar",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 56,
+      "total": 57
+    },
+    "id": "neo2",
+    "name": "遺跡をこえて...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo2/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    247
+  ],
+  "hp": 70,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "頭蓋骨バッシュ",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting"
+      ],
+      "name": "ダストデビル",
+      "effect": "プレイ中の各戦闘ポケモンに10ダメージを与えます。衰弱と抵抗を適用しないでください。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "neo1-025",
+  "localId": "025",
+  "name": "マリル",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "neo1",
+    "name": "金、銀、新世界へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo1/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    183
+  ],
+  "hp": 40,
+  "types": [
+    "Water"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "防衛カール",
+      "effect": "コインをひっくり返します。頭の場合は、対戦相手の次のターン中にマリルにすべてのダメージを与えないようにします。 （攻撃の他の影響はまだ発生しています。）"
+    },
+    {
+      "cost": [
+        "Water",
+        "Water"
+      ],
+      "name": "バブル爆弾",
+      "effect": "コインをひっくり返します。頭の場合、防御ポケモンは麻痺しています。テールの場合、マリルはそれ自体に10ダメージを与えます。",
+      "damage": 30
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

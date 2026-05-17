@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "SV10-044",
+  "illustrator": "Shin Nagasawa",
+  "image": "https://assets.tcgdex.net/ja/SV/SV10/044",
+  "localId": "044",
+  "name": "ロケット団のイオルブ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "SV10",
+    "name": "ロケット団の栄光"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    826
+  ],
+  "hp": 130,
+  "types": [
+    "Psychic"
+  ],
+  "description": "サイコパワーを 放ち 周囲を 調べている。 観測範囲は 周囲 １０キロにも 達するぞ。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ロケットブレイン",
+      "effect": "自分の番に何回でも使える。自分の場の「ロケット団のポケモン」にのっているダメカンを1個選び、自分の別のポケモンにのせ替える。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "サイコキネシス",
+      "effect": "相手のバトルポケモンについているエネルギーの数×40ダメージ追加。",
+      "damage": "40＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.196Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

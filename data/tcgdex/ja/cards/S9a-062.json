@@ -1,0 +1,43 @@
+{
+  "category": "Trainer",
+  "id": "S9a-062",
+  "illustrator": "ORBITALLINK Inc.",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/062",
+  "localId": "062",
+  "name": "あまいミツ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "自分のポケモンを1匹選ぶ。ウラが出るまでコインを投げ、オモテの数×40ダメージぶん、そのポケモンのHPを回復する。",
+  "trainerType": "Item",
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.821Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

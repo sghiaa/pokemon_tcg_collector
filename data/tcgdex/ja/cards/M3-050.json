@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "M3-050",
+  "illustrator": "Aya Kusube",
+  "localId": "050",
+  "name": "スコルピ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 117
+    },
+    "id": "M3",
+    "name": "ムニキスゼロ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    451
+  ],
+  "hp": 80,
+  "types": [
+    "Darkness"
+  ],
+  "description": "砂に 体を 埋め じっと  獲物を 待ち続けている。  ヤクデと 祖先が 近い。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Darkness"
+      ],
+      "name": "どくづき",
+      "effect": "相手のバトルポケモンをどくにする。",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.975Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 867972,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.03,
+      "avg30": 0.03,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

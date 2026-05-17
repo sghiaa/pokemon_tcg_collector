@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "SV4M-067",
+  "illustrator": "Tetsu Kayama",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4M/067",
+  "localId": "067",
+  "name": "レドームシ",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 95
+    },
+    "id": "SV4M",
+    "name": "未来の一閃"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    825
+  ],
+  "hp": 80,
+  "types": [
+    "Grass"
+  ],
+  "description": "殻の 中で 成長中。 サイコパワーで 外の 様子を うかがい 進化に 備えている。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "まもる",
+      "effect": "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージや効果を受けない。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "しねんのずつき",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.948Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

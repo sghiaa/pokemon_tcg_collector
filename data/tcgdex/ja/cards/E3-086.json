@@ -1,0 +1,39 @@
+{
+  "category": "Trainer",
+  "id": "E3-086",
+  "localId": "086",
+  "name": "エネルギーを高めます",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 87,
+      "total": 90
+    },
+    "id": "E3",
+    "name": "海からの風"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.588Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

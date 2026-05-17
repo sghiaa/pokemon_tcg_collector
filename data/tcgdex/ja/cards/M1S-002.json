@@ -1,0 +1,79 @@
+{
+  "category": "Pokemon",
+  "id": "M1S-002",
+  "illustrator": "REND",
+  "localId": "002",
+  "name": "モジャンボ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1S",
+    "name": "メガシンフォニア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    465
+  ],
+  "hp": 150,
+  "types": [
+    "Grass"
+  ],
+  "evolveFrom": "モンジャラ",
+  "description": "暖かい土地で暮らすものほど、ツルの伸びが早い。伸びると自ら切って短くする。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "すいとる",
+      "effect": "このポケモンのHPを「30」回復する。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ムキムキウィップ",
+      "effect": "このワザを使うためのエネルギーより、2個多くのエネルギーがついているなら、140ダメージ追加。",
+      "damage": "120+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.750Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-054",
+  "illustrator": "PLANETA Mochizuki",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/054",
+  "localId": "054",
+  "name": "テツノカイナex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 230,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Basic",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "アームプレス",
+      "damage": 160
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ごっつあんプリファイ",
+      "effect": "このワザのダメージで、相手のポケモンがきぜつしたなら、サイドを1枚多くとる。",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.004Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

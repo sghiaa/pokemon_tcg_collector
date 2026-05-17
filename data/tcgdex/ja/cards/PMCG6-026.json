@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-026",
+  "localId": "026",
+  "name": "BlaineのVulpix",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    37
+  ],
+  "hp": 40,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "name": "自然の癒し",
+      "effect": "ターン中に（攻撃の前）</em> </em>、BlaineのVulpixから1つのダメージカウンターを削除できます。 BlaineのVulpixが眠っている、混乱し、麻痺している場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "テールファン",
+      "effect": "コインをひっくり返します。頭の場合、防御ポケモンは混乱しています。",
+      "damage": 20
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

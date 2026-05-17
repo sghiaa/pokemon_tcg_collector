@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-044",
+  "localId": "044",
+  "name": "暗いフラフィ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    180
+  ],
+  "hp": 60,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "高電圧",
+      "effect": "コインをひっくり返します。頭の場合、対戦相手は次のターン中にトレーナーカードをプレイできません。",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "スタンウェーブ",
+      "effect": "防衛ポケモンにポケモンのパワーがある場合、そのパワーは次のターンの終わりまで機能しなくなります。",
+      "damage": 30
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

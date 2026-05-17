@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "PCG9-035",
+  "localId": "035",
+  "name": "トラピンチ（デルタ種）",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 68,
+      "total": 68
+    },
+    "id": "PCG9",
+    "name": "さいはての攻防"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    328
+  ],
+  "hp": 40,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "クイックバインド",
+      "effect": "対戦相手のポケモンを1つ選択します。この攻撃は、そのポケモンに10ダメージを与えます。この攻撃の損傷は、脱力感、抵抗、ポケの提唱、ポケボディ、またはそのポケモンに対するその他の影響の影響を受けません。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.954Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

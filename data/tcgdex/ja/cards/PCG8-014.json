@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "PCG8-014",
+  "localId": "014",
+  "name": "ルディコロ（デルタ種）",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 75,
+      "total": 75
+    },
+    "id": "PCG8",
+    "name": "きせきの結晶"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    272
+  ],
+  "hp": 100,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "熱心",
+      "effect": "対戦相手がPokã©Mon-Exをプレイしている場合、Ludicoloのそれぞれの攻撃は、Pokã©Monに30件のダメージを与えます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "ノックオフ",
+      "effect": "対戦相手の手から1枚のカードを探して廃棄せずに選択してください。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Fire",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ファイアパンチ",
+      "damage": 60
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:49.494Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

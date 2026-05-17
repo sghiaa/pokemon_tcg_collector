@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "SV8-063",
+  "illustrator": "Uta",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8/063",
+  "localId": "063",
+  "name": "パルデア ケンタロス",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "SV8",
+    "name": "超電ブレイカー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    128
+  ],
+  "hp": 130,
+  "types": [
+    "Fighting"
+  ],
+  "description": "ぶ厚く 力強い 筋肉と 気性の 荒さが 特徴。 コンバット種と 呼ばれる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "けとばす",
+      "damage": 40
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ブロックスタンプ",
+      "effect": "次の相手の番、このワザを受けたたねポケモンは、ワザが使えない。",
+      "damage": 90
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.568Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

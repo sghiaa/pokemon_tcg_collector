@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "E1-125",
+  "localId": "125",
+  "name": "Clefable",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 128,
+      "total": 128
+    },
+    "id": "E1",
+    "name": "基本拡張パック"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    36
+  ],
+  "hp": 70,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "月光",
+      "effect": "ターン中（攻撃の前に）一度、あなたの手からカードをデッキに戻すことができます。そうした場合は、デッキを検索して、基本的なエネルギーカードを検索し、相手に見せて、手に入れてください。その後、デッキをシャッフルします。 Clefableが特別な状態の影響を受ける場合、この電力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "doubleslap",
+      "effect": "2つのコインをフリップします。この攻撃は、ヘッド数の20倍のダメージを与えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.326Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

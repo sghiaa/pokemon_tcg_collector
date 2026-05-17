@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "PCG4-072",
+  "localId": "072",
+  "name": "sudowoodo",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "PCG4",
+    "name": "金の空、銀の海"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    185
+  ],
+  "hp": 60,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "コピー",
+      "effect": "防御ポケモンの攻撃の1つを選択します。その攻撃をコピーします。 Sudowoodoにその攻撃を使用するのに必要なエネルギーがない場合、この攻撃は何もしません。 （あなたはまだその攻撃に必要な他のことをしなければなりません。）Sudowoodoはその攻撃を実行します。"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "空手チョップ",
+      "effect": "Sudowoodoのダメージカウンターごとに50のダメージを引いた10のダメージを引いてください。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.569Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

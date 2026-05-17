@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 78,
+    "reverse": 0,
+    "total": 78
+  },
+  "cards": [],
+  "id": "XY10",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "めざめる超王",
+  "releaseDate": "2016-03-18",
+  "serie": {
+    "id": "XYb",
+    "name": "XY BREAK"
+  }
+}

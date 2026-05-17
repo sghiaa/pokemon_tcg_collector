@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "neo2-043",
+  "localId": "043",
+  "name": "マグナイト",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 56,
+      "total": 57
+    },
+    "id": "neo2",
+    "name": "遺跡をこえて...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo2/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    81
+  ],
+  "hp": 40,
+  "types": [
+    "Metal"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ロックオン",
+      "effect": "次のターン中に、マグネミテの電気ボルト攻撃を防御ポケモンに使用して頭が頭であるかのように尾を繰り返した尾を治療します。 （どちらかのポケモンがこの効果を終了するか、ベンチまたは進化します。）"
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "電気ボルト",
+      "effect": "2つのコインをフリップします。両方がヘッドである場合、防御するポケモンは現在麻痺しています。どちらかが尾の場合、この攻撃は何もしません（損傷さえありません）。",
+      "damage": 50
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

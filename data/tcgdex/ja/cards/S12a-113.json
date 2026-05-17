@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-113",
+  "illustrator": "Kouki Saitou",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/113",
+  "localId": "113",
+  "name": "ヒスイ ヌメイル",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    705
+  ],
+  "hp": 90,
+  "types": [
+    "Dragon"
+  ],
+  "description": "陰気な 性質。 ヒスイの地の 水に 含有する 鉄が 皮膚の粘液に 作用し 金属の殻へ 変容させたと 考察す。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "name": "こうちょく",
+      "effect": "次の相手の番、このポケモンが受けるワザのダメージは「-50」される。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Metal"
+      ],
+      "name": "ひっぱたく",
+      "damage": 40
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

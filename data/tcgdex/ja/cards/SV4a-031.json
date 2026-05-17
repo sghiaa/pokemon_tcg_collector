@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-031",
+  "illustrator": "Hitoshi Ariga",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/031",
+  "localId": "031",
+  "name": "アチゲータ",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    910
+  ],
+  "hp": 110,
+  "types": [
+    "Fire"
+  ],
+  "description": "炎エネルギーと 有り余る 生命力が 交じり 頭上に タマゴ型の 火玉が 現れた。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "ひをはく",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire"
+      ],
+      "name": "ハイパーボイス",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.480Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

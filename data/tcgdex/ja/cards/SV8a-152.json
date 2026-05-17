@@ -1,0 +1,43 @@
+{
+  "category": "Trainer",
+  "id": "SV8a-152",
+  "illustrator": "Toyste Beach",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/152",
+  "localId": "152",
+  "name": "きらめく結晶",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "このカードをつけている「テラスタル」のポケモンがワザを使うとき、そのワザを使うためのエネルギーは、1個ぶん少なくなる。（少なくなるのは、どのタイプのエネルギーでもよい。）",
+  "trainerType": "Tool",
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

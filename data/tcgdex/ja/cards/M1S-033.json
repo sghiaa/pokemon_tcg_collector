@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "M1S-033",
+  "illustrator": "tono",
+  "localId": "033",
+  "name": "パチリス",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1S",
+    "name": "メガシンフォニア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    417
+  ],
+  "hp": 70,
+  "types": [
+    "Lightning"
+  ],
+  "description": "ほっぺに電気袋を持つポケモンの仲間。尻尾から溜まった電気を放出する。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "しびれるまえば",
+      "effect": "次の相手の番、このワザを受けたポケモンに、相手が手札からエネルギーをつけるたび、そのポケモンにダメカンを8個のせる。",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.752Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "SV10-050",
+  "illustrator": "Ryuta Fuse",
+  "image": "https://assets.tcgdex.net/ja/SV/SV10/050",
+  "localId": "050",
+  "name": "ロケット団のバンギラス",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "SV10",
+    "name": "ロケット団の栄光"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    248
+  ],
+  "hp": 180,
+  "types": [
+    "Fighting"
+  ],
+  "description": "あたりの 地形を 変えるぐらい 朝飯前の 力持ち。 まわりを 気にしない ふてぶてしさ。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "すなおこし",
+      "effect": "このポケモンがバトル場にいるかぎり、ポケモンチェックのたび、相手のたねポケモン全員に、それぞれダメカンを2個のせる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ぶちぬきタックル",
+      "effect": "相手のバトルポケモンについているエネルギーを1個選び、トラッシュする。",
+      "damage": 180
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.196Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

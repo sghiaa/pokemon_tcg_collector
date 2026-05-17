@@ -1,0 +1,41 @@
+{
+  "category": "Trainer",
+  "id": "SV1S-098",
+  "illustrator": "nagimiso",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1S/098",
+  "localId": "098",
+  "name": "スター団のしたっぱ",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1S",
+    "name": "スカーレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "相手のバトルポケモンについているエネルギーを1個選び、相手の山札の上にもどす。",
+  "trainerType": "Supporter",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.655Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

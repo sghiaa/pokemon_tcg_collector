@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV9a-041",
+  "illustrator": "OKACHEKE",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9a/041",
+  "localId": "041",
+  "name": "ヒビキのウソッキー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "SV9a",
+    "name": "熱風のアリーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    185
+  ],
+  "hp": 110,
+  "types": [
+    "Fighting"
+  ],
+  "description": "いつも 木のふりを している。 体の つくりは 植物より 石や 岩などに 近いようだ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "かこいこむ",
+      "effect": "次の相手の番、このワザを受けたポケモンは、にげられない。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "まねてみる",
+      "effect": "コインを1回投げオモテなら、相手のバトルポケモンが持つワザを1つ選び、このワザとして使う。"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.752Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "PCG1-023",
+  "localId": "023",
+  "name": "Rapidash",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 82,
+      "total": 82
+    },
+    "id": "PCG1",
+    "name": "伝説の飛翔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    78
+  ],
+  "hp": 80,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "燃えるようなオーラ",
+      "effect": "RapidashがアクティブなPokã©Monである限り、ターンの間に燃やされたポカモンに2つではなく4つのダメージカウンターを入れます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "炎を焼きます",
+      "effect": "防御ポケモンは現在燃やされています。",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Fire",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "リアキック",
+      "damage": 40
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.015Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

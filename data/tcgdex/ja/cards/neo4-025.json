@@ -1,0 +1,62 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-025",
+  "localId": "025",
+  "name": "輝くチャリザード",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    6
+  ],
+  "hp": 100,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Fire",
+        "Lightning",
+        "Lightning"
+      ],
+      "name": "ホワイトホットの炎",
+      "effect": "輝くチャリザードに取り付けられた1つの消防エネルギーカードと1枚の稲妻エネルギーカードを捨てるか、この攻撃は何もしません。コインをひっくり返します。尾の場合、輝くカリザードはそれ自体に30のダメージを与えます。",
+      "damage": 100
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.830Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

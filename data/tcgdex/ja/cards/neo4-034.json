@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-034",
+  "localId": "034",
+  "name": "軽いvaporeon",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    134
+  ],
+  "hp": 80,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "洗い流します",
+      "effect": "ベンチ付きポケモンがある場合は、コインをひっくり返します。ヘッドの場合は、ベンチ付きポケモンの1つからすべてのダメージカウンターを取り外し、それに取り付けられたすべてのエネルギーカードを破棄します。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Colorless"
+      ],
+      "name": "催眠術",
+      "effect": "防御ポケモンは今眠っています。ダメージカウンターを使用して、各ベンチポケモン（あなたと相手）から1つのダメージカウンターを取り外します。",
+      "damage": 30
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

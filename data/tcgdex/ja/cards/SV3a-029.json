@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV3a-029",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3a/029",
+  "localId": "029",
+  "name": "フーパex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 62,
+      "total": 92
+    },
+    "id": "SV3a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 220,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Basic",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Darkness"
+      ],
+      "name": "エナジークラッシュ",
+      "effect": "相手のポケモン全員についているエネルギーの数×50ダメージ。",
+      "damage": "50×"
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Darkness",
+        "Darkness"
+      ],
+      "name": "バンデットフィスト",
+      "effect": "次の自分の番、このポケモンは「バンデットフィスト」が使えない。",
+      "damage": 200
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.752Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 734268,
+      "avg": 0.27,
+      "low": 0.05,
+      "trend": 0.21,
+      "avg1": 0.02,
+      "avg7": 0.23,
+      "avg30": 0.27,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "category": "Trainer",
+  "id": "S12a-140",
+  "illustrator": "Studio Bora Inc.",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/140",
+  "localId": "140",
+  "name": "ヒスイのヘビーボール",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "ウラになっている自分のサイドのオモテをすべて見る。その中からたねポケモンを1枚選び、相手に見せて、この「ヒスイのヘビーボール」と入れ替えて、手札に加える。見たサイドや入れ替えたカードはすべてウラにして切り、サイドとして置く。",
+  "trainerType": "Item",
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

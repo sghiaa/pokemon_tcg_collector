@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-059",
+  "localId": "059",
+  "name": "Q",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    201
+  ],
+  "hp": 40,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "Quicken [Quicken]",
+      "effect": "ターン中に（攻撃の前に）</em> </em>、コインをひっくり返すことができます。頭の場合は、被害を含む攻撃のすべての影響を防ぎ、相手の次のターン中に名前が付けられていないPokmonのいずれかに対して行われます。プレイ中に複数の[Q]を使用している場合は、ターンごとに1 [Quicken]のみを使用します。 [Q]が眠っていない、混乱し、麻痺している場合でも、このパワーを使用できます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "隠された力",
+      "damage": 10
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

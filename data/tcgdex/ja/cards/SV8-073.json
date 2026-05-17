@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "SV8-073",
+  "illustrator": "Yukiko Baba",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8/073",
+  "localId": "073",
+  "name": "シルシュルー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "SV8",
+    "name": "超電ブレイカー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    944
+  ],
+  "hp": 60,
+  "types": [
+    "Darkness"
+  ],
+  "description": "縄張りに 敵が 近づかないよう 刺激臭がする 毒液で 巣の まわりに 図形を 描く。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "しるをとばす",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.568Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

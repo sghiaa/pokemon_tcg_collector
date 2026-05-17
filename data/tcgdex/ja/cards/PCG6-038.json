@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "PCG6-038",
+  "localId": "038",
+  "name": "ジョルテオン（デルタ種）",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG6",
+    "name": "ホロンの研究塔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    135
+  ],
+  "hp": 70,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "デルタ検索",
+      "effect": "デッキを検索してホロンエネルギーカードを調べ、ジョルテオンに添付してください。その後、デッキをシャッフルします。",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Metal",
+        "Colorless"
+      ],
+      "name": "スパークを返します",
+      "effect": "Jolteonに取り付けられたエネルギーカードを手に返すことができます。もしそうなら、この攻撃は、相手のベンチ付きポケモンの1つに20のダメージを与えます。 （ベンチポケモンに衰弱と抵抗を適用しないでください。）",
+      "damage": 50
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.315Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

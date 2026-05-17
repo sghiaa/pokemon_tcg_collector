@@ -1,0 +1,96 @@
+{
+  "category": "Pokemon",
+  "id": "SV3-116",
+  "illustrator": "Oku",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3/116",
+  "localId": "116",
+  "name": "ハッサム",
+  "set": {
+    "cardCount": {
+      "official": 108,
+      "total": 141
+    },
+    "id": "SV3",
+    "name": "黒炎の支配者"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    212
+  ],
+  "hp": 140,
+  "types": [
+    "Metal"
+  ],
+  "description": "鋼鉄を 含んでいる ハサミで 捕らえたものは どんなに 硬くても コナゴナに 砕く。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Metal"
+      ],
+      "name": "パニッシュシザー",
+      "effect": "相手の場の特性を持つポケモンの数×50ダメージ追加。",
+      "damage": "10+"
+    },
+    {
+      "cost": [
+        "Metal",
+        "Metal"
+      ],
+      "name": "いあいぎり",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.645Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 724029,
+      "avg": 0.11,
+      "low": 0.02,
+      "trend": 0.16,
+      "avg1": 0.11,
+      "avg7": 0.14,
+      "avg30": 0.14,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

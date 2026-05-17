@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "E5-069",
+  "localId": "069",
+  "name": "猟犬",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 88,
+      "total": 91
+    },
+    "id": "E5",
+    "name": "神秘なる山"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st Edition"
+      ],
+      "variantId": "2fnyg4g532wu1466u4mbwpu2o1e"
+    }
+  ],
+  "dexId": [
+    229
+  ],
+  "hp": 70,
+  "types": [
+    "Darkness"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "待ち伏せ",
+      "effect": "コインをひっくり返します。頭の場合、この攻撃は10ダメージに加えて20ダメージを与えます。"
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "孤独な牙",
+      "effect": "この攻撃は、30のダメージに加えて、対戦相手のベンチポケモンの数を20回以上ダメージし、ベンチポケモンの数を差し引いています。 （たとえば、相手が3つのベンチポケモンを持っていて、1つのベンチがある場合、この攻撃は30のダメージと40ダメージを与えます。）"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.664Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

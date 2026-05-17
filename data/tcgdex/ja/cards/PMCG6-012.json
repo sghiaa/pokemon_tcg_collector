@@ -1,0 +1,68 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-012",
+  "localId": "012",
+  "name": "ジョバンニのニドリーナ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    30
+  ],
+  "hp": 80,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "ポイズンスティングタックル",
+      "effect": "GiovanniのNidorinaはそれ自体に20のダメージを与えます。コインをひっくり返します。頭の場合、防御ポケモンは現在毒されています。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ボディスラム",
+      "effect": "コインをひっくり返します。頭の場合、防御ポケモンは麻痺しています。",
+      "damage": 20
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

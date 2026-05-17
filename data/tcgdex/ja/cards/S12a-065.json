@@ -1,0 +1,79 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-065",
+  "illustrator": "kawayoo",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/065",
+  "localId": "065",
+  "name": "ブリムオンV",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 200,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Basic",
+  "suffix": "V",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "ホロスコープ",
+      "effect": "自分の山札を上から3枚見て、その中からエネルギーを好きなだけ選び、このポケモンにつける。残りのカードは好きな順番に入れ替えて、山札の上にもどす。"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "テレポートブレイク",
+      "effect": "このポケモンをベンチポケモンと入れ替える。",
+      "damage": 80
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

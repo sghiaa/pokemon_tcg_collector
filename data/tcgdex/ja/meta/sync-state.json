@@ -1,0 +1,20 @@
+{
+  "syncedAt": "2026-05-17T04:22:14.386Z",
+  "syncStartedAt": "2026-05-17T04:06:02.606Z",
+  "language": "ja",
+  "withCards": true,
+  "requestCount": 6248,
+  "excludedSets": 0,
+  "failedSets": 5,
+  "setsCached": 157,
+  "cardsCached": 6143,
+  "cardsAttemptedThisRun": 6143,
+  "options": {
+    "force": false,
+    "setStaleDays": 14,
+    "cardStaleDays": 30,
+    "pokedexStaleDays": 30,
+    "requestDelayMs": 120
+  },
+  "previousSyncedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 60,
+    "reverse": 0,
+    "total": 60
+  },
+  "cards": [],
+  "id": "SM1S",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "コレクションサン",
+  "releaseDate": "2016-12-09",
+  "serie": {
+    "id": "SM",
+    "name": "サン＆ムーン"
+  }
+}

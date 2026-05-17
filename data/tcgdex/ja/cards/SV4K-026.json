@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV4K-026",
+  "illustrator": "Oswaldo KATO",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4K/026",
+  "localId": "026",
+  "name": "ミガルーサ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 95
+    },
+    "id": "SV4K",
+    "name": "古代の咆哮"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    976
+  ],
+  "hp": 120,
+  "types": [
+    "Water"
+  ],
+  "description": "無駄な 肉を 捨て去ると 心が 研ぎ澄まされ サイコパワーが 上がる。 贅肉は 淡白だが 美味しい。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "みをきるおもい",
+      "effect": "このポケモンが、バトル場で相手のポケモンからワザのダメージを受けてきぜつしたとき、このポケモンについているエネルギーを2枚まで選び、ベンチポケモン1匹につけ替える。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ハイドロポンプ",
+      "effect": "このポケモンについているエネルギーの数×20ダメージ追加。",
+      "damage": "60+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.947Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "category": "Trainer",
+  "id": "SV4a-173",
+  "illustrator": "hncl",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/173",
+  "localId": "173",
+  "name": "サカキのカリスマ",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "相手のバトルポケモンについているエネルギーを1個選び、相手の手札にもどす。その後、自分の手札からエネルギーを1枚選び、バトルポケモンにつける。",
+  "trainerType": "Supporter",
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.480Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

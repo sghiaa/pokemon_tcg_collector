@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "E5-061",
+  "localId": "061",
+  "name": "Farfetch'd",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 88,
+      "total": 91
+    },
+    "id": "E5",
+    "name": "神秘なる山"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st Edition"
+      ],
+      "variantId": "2fnyg4g532wu1466u4mbwpu2o1e"
+    }
+  ],
+  "dexId": [
+    83
+  ],
+  "hp": 50,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "旋風",
+      "effect": "対戦相手は、ディフェンディングポケモンを1匹のベンチポケモンで切り替えます。"
+    },
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ネギのラッシュ",
+      "effect": "尾がなくなるまでコインをひっくり返します。この攻撃は、ヘッド数の10倍のダメージを与えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.664Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

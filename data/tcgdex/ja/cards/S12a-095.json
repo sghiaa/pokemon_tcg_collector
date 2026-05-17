@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-095",
+  "illustrator": "Saya Tsuruta",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/095",
+  "localId": "095",
+  "name": "レアコイル",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    82
+  ],
+  "hp": 90,
+  "types": [
+    "Metal"
+  ],
+  "description": "３匹の コイルが 連結した。 強力な 電波を 放ち まわりの 様子を 観測する。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Metal",
+        "Colorless"
+      ],
+      "name": "はねかえす",
+      "effect": "相手のバトルポケモンをベンチポケモンと入れ替える。［バトル場に出すポケモンは相手が選ぶ。］",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "－30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687657,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.04,
+      "avg30": 0.04,
+      "avg-holo": 0.65,
+      "low-holo": 0.1,
+      "trend-holo": 0.42,
+      "avg1-holo": 0.5,
+      "avg7-holo": 0.52,
+      "avg30-holo": 0.54
+    },
+    "tcgplayer": null
+  }
+}

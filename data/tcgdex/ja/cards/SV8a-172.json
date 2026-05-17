@@ -1,0 +1,44 @@
+{
+  "category": "Trainer",
+  "id": "SV8a-172",
+  "illustrator": "Hideki Ishikawa",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/172",
+  "localId": "172",
+  "name": "探検家の先導",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "自分の山札を上から6枚見て、その中からカードを2枚選び、手札に加える。残りのカードはトラッシュする。",
+  "trainerType": "Supporter",
+  "energyType": "Normal",
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": true
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

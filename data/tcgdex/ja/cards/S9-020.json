@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "S9-020",
+  "illustrator": "KEIICHIRO ITO",
+  "image": "https://assets.tcgdex.net/ja/S/S9/020",
+  "localId": "020",
+  "name": "モウカザル",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 127
+    },
+    "id": "S9",
+    "name": "スターバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    391
+  ],
+  "hp": 80,
+  "types": [
+    "Fire"
+  ],
+  "description": "天井や 壁を 利用して 空中殺法を 繰り出す。 尻尾の 炎も 武器の ひとつ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "ほのお",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "かえんほうしゃ",
+      "effect": "このポケモンについているエネルギーを1個選び、トラッシュする。",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.288Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 605871,
+      "avg": 0.05,
+      "low": 0.02,
+      "trend": 0.05,
+      "avg1": 0.05,
+      "avg7": 0.04,
+      "avg30": 0.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

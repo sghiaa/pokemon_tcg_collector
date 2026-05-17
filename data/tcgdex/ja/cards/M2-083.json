@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "M2-083",
+  "illustrator": "Teeziro",
+  "localId": "083",
+  "name": "カルボウ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 116
+    },
+    "id": "M2",
+    "name": "インフェルノX"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    935
+  ],
+  "hp": 70,
+  "types": [
+    "Fire"
+  ],
+  "description": "焼けた 木炭に 命が 宿り ポケモンになった。 燃える 闘志で 強敵にも 戦いを 挑む。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "ちからをあつめる",
+      "effect": "自分の山札から基本エネルギーを2枚まで選び、相手に見せて、手札に加える。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "チョップ",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.936Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 850591,
+      "avg": 1.31,
+      "low": 0.5,
+      "trend": 1.28,
+      "avg1": 1.58,
+      "avg7": 1.25,
+      "avg30": 1.3,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "web1-043",
+  "localId": "043",
+  "name": "モルトレス",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 48,
+      "total": 48
+    },
+    "id": "web1",
+    "name": "ポケモンカード★web"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    146
+  ],
+  "hp": 70,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Fire"
+      ],
+      "name": "ハイパーフレーム",
+      "effect": "コインをひっくり返します。頭の場合は、モルトレスに取り付けられた1つの消防エネルギーカードを捨てます。尾の場合、モルトレスに取り付けられたすべてのエネルギーカードを捨ててください。エネルギーカードを破棄できない場合、この攻撃は何もしません。",
+      "damage": 60
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.295Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

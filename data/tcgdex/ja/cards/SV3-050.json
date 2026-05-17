@@ -1,0 +1,96 @@
+{
+  "category": "Pokemon",
+  "id": "SV3-050",
+  "illustrator": "Shigenori Negishi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3/050",
+  "localId": "050",
+  "name": "ネンドール",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 108,
+      "total": 141
+    },
+    "id": "SV3",
+    "name": "黒炎の支配者"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    344
+  ],
+  "hp": 120,
+  "types": [
+    "Psychic"
+  ],
+  "description": "古代人の 泥人形から 生まれたらしい。 念力を 使い 空中に 浮いて 移動する。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "ドッカンドール",
+      "effect": "相手のバトルポケモンの残りHPが「10」になるように、ダメカンをのせる。その後、このポケモンに120ダメージ。"
+    },
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "サイコトリップ",
+      "effect": "相手のバトルポケモンをこんらんにする。",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.645Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 723991,
+      "avg": 0.11,
+      "low": 0.02,
+      "trend": 0.1,
+      "avg1": 0.02,
+      "avg7": 0.1,
+      "avg30": 0.11,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

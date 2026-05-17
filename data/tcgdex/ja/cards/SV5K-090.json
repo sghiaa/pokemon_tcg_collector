@@ -1,0 +1,42 @@
+{
+  "category": "Trainer",
+  "id": "SV5K-090",
+  "illustrator": "Hideki Ishikawa",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5K/090",
+  "localId": "090",
+  "name": "探検家の先導",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 71
+    },
+    "id": "SV5K",
+    "name": "ワイルドフォース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "自分の山札を上から6枚見て、その中からカードを2枚選び、手札に加える。残りのカードはトラッシュする。",
+  "trainerType": "Supporter",
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.458Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

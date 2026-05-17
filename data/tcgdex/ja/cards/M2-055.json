@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "M2-055",
+  "illustrator": "Ryuta Fuse",
+  "localId": "055",
+  "name": "ワルビアル",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 116
+    },
+    "id": "M2",
+    "name": "インフェルノX"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    553
+  ],
+  "hp": 170,
+  "types": [
+    "Darkness"
+  ],
+  "evolveFrom": "ワルビル",
+  "description": "強力な あごで 噛みつくと そのまま 思い切り 体を ひねり 獲物を 切断する。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "リベンジファング",
+      "effect": "前の相手の番に、ワザのダメージで、自分のポケモンがきぜつしていたなら、160ダメージ追加。",
+      "damage": "60+"
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ぶちかます",
+      "damage": 160
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.935Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 850562,
+      "avg": 0.02,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.02,
+      "avg7": 0.02,
+      "avg30": 0.02,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

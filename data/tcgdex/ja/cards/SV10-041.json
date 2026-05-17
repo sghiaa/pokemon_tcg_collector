@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV10-041",
+  "illustrator": "Mina Nakai",
+  "image": "https://assets.tcgdex.net/ja/SV/SV10/041",
+  "localId": "041",
+  "name": "ロケット団のリーシャン",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "SV10",
+    "name": "ロケット団の栄光"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    433
+  ],
+  "hp": 30,
+  "types": [
+    "Psychic"
+  ],
+  "description": "飛び跳ねると 口の中にある 玉が あちこちに 反射して 鈴のような 音色と なる。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability"
+    }
+  ],
+  "attacks": [
+    {
+      "name": "リンリンさわぐ",
+      "effect": "相手の手札からオモテを見ないで1枚選び、トラッシュする。"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 0,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.196Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "category": "Pokemon",
+  "id": "neo2-031",
+  "localId": "031",
+  "name": "ウォブバフェット",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 56,
+      "total": 57
+    },
+    "id": "neo2",
+    "name": "遺跡をこえて...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo2/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    202
+  ],
+  "hp": 90,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "カウンタ",
+      "effect": "攻撃が対戦相手の次のターン中にウォブバッフェットに損害を与えた場合（ウォブバフェットがノックアウトされたとしても）、コインをひっくり返します。頭の場合、ウォブバッフェはディフェンディングポケモンを攻撃して等量のダメージを与えます。"
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

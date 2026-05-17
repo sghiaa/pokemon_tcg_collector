@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "SV2P-017",
+  "illustrator": "En Morikura",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2P/017",
+  "localId": "017",
+  "name": "マリルリ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2P",
+    "name": "スノーハザード"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    184
+  ],
+  "hp": 120,
+  "types": [
+    "Water"
+  ],
+  "description": "長い 耳は 優れた センサー。 水の中の 音を 聞き分けて なにが 動いているのか わかる。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "バブルドレイン",
+      "effect": "このポケモンのHPを「30」回復する。",
+      "damage": 50
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "たたきつける",
+      "effect": "コインを2回投げ、オモテの数×100ダメージ。",
+      "damage": "100×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.255Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 705250,
+      "avg": 0.17,
+      "low": 0.02,
+      "trend": 0.08,
+      "avg1": 0.29,
+      "avg7": 0.08,
+      "avg30": 0.06,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

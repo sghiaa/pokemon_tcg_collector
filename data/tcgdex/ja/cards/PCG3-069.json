@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "PCG3-069",
+  "localId": "069",
+  "name": "Rocket's Suicune Ex",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 84,
+      "total": 85
+    },
+    "id": "PCG3",
+    "name": "ロケット団の逆襲"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    245
+  ],
+  "hp": 100,
+  "types": [
+    "Darkness"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "暗くて明確です",
+      "effect": "RocketのSuicune Exが暗闇のエネルギーを持っている限り、RocketのSuicune Exは特別な条件の影響を受けることはできません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "氷の風",
+      "effect": "防御ポケモンは今眠っています。",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Colorless"
+      ],
+      "name": "ハイパースプラッシュ",
+      "effect": "防御ポケモンがステージ2の進化したポケモンである場合、この攻撃は50ダメージに加えて40ダメージを与えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.235Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

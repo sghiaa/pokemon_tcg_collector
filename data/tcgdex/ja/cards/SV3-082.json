@@ -1,0 +1,81 @@
+{
+  "category": "Pokemon",
+  "id": "SV3-082",
+  "illustrator": "Ryota Murayama",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3/082",
+  "localId": "082",
+  "name": "ドドゲザン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 108,
+      "total": 141
+    },
+    "id": "SV3",
+    "name": "黒炎の支配者"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    983
+  ],
+  "hp": 180,
+  "types": [
+    "Metal"
+  ],
+  "description": "ドドゲザンに 進化できるのは 大軍勢の 頂点に 立った １匹の キリキザンだけなのだ。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Metal"
+      ],
+      "name": "うちとる",
+      "effect": "相手のバトルポケモンにダメカンが4個以上のっているなら、そのポケモンをきぜつさせる。"
+    },
+    {
+      "cost": [
+        "Metal",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "だいせつだん",
+      "damage": 140
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.645Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

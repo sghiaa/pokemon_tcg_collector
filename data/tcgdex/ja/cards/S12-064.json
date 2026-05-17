@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "S12-064",
+  "illustrator": "Teeziro",
+  "image": "https://assets.tcgdex.net/ja/S/S12/064",
+  "localId": "064",
+  "name": "ガラル ニャイキング",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    863
+  ],
+  "hp": 120,
+  "types": [
+    "Metal"
+  ],
+  "description": "頭の 体毛が 硬質化して 鉄の ヘルメットのように なった。 とても 好戦的な 性質。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Metal",
+        "Colorless"
+      ],
+      "name": "するどいツメ",
+      "effect": "コインを1回投げオモテなら、60ダメージ追加。",
+      "damage": "30＋"
+    },
+    {
+      "cost": [
+        "Metal",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "きりさく",
+      "damage": 90
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "－30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

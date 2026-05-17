@@ -1,0 +1,96 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-079",
+  "illustrator": "OKACHEKE",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/079",
+  "localId": "079",
+  "name": "ヤドン",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    79
+  ],
+  "hp": 80,
+  "types": [
+    "Psychic"
+  ],
+  "description": "動きが のろく 間抜け。 叩かれても ５秒 たってから 痛さを 感じるほどだ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "かいすいよく",
+      "effect": "このポケモンのHPを「30」回復し、特殊状態もすべて回復する。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ずつき",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719521,
+      "avg": 0.19,
+      "low": 0.02,
+      "trend": 0.17,
+      "avg1": 0.08,
+      "avg7": 0.05,
+      "avg30": 0.17,
+      "avg-holo": 1.07,
+      "low-holo": 0.14,
+      "trend-holo": 0.65,
+      "avg1-holo": 0.95,
+      "avg7-holo": 1.24,
+      "avg30-holo": 1.98
+    },
+    "tcgplayer": null
+  }
+}

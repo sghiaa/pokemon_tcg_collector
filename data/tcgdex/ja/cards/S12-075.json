@@ -1,0 +1,85 @@
+{
+  "category": "Pokemon",
+  "id": "S12-075",
+  "illustrator": "Misa Tsutsui",
+  "image": "https://assets.tcgdex.net/ja/S/S12/075",
+  "localId": "075",
+  "name": "ジガルデ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    718
+  ],
+  "hp": 90,
+  "types": [
+    "Dragon"
+  ],
+  "description": "各地の ジガルデ・セルが １０％ 集まったとき 生まれる。 接近戦が 得意だぞ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "ちからのさけび",
+      "effect": "自分のトラッシュから基本エネルギーを1枚選び、ベンチポケモンにつける。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Grass",
+        "Fighting"
+      ],
+      "name": "スピードアタック",
+      "damage": 70
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 680214,
+      "avg": 0.06,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.02,
+      "avg7": 0.05,
+      "avg30": 0.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

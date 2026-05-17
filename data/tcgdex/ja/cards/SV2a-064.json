@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-064",
+  "illustrator": "Mitsuhiro Arita",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/064",
+  "localId": "064",
+  "name": "ユンゲラー",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    64
+  ],
+  "hp": 80,
+  "types": [
+    "Psychic"
+  ],
+  "description": "念力の 威力は 絶大。 進化に 備えて 額の 星に サイコパワーを 蓄えている。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "テレポートアタック",
+      "effect": "このポケモンをベンチポケモンと入れ替える。",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719506,
+      "avg": 0.1,
+      "low": 0.02,
+      "trend": 0.19,
+      "avg1": 0.02,
+      "avg7": 0.25,
+      "avg30": 0.09,
+      "avg-holo": 1.23,
+      "low-holo": 0.02,
+      "trend-holo": 1.71,
+      "avg1-holo": 0.15,
+      "avg7-holo": 1.28,
+      "avg30-holo": 1.23
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-322",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/322",
+  "localId": "322",
+  "name": "リククラゲex",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 270,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "まもりのきんし",
+      "effect": "このポケモンがいるかぎり、エネルギーがついている自分のポケモン全員は、相手のポケモンが使うワザの効果を受けない。（すでに受けている効果は、なくならない。）"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Grass"
+      ],
+      "name": "コロニーラッシュ",
+      "effect": "自分のベンチのエネルギーがついているポケモンの数×40ダメージ追加。",
+      "damage": "80+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.481Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

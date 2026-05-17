@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV5K-004",
+  "illustrator": "Uninori",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5K/004",
+  "localId": "004",
+  "name": "ハヤシガメ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 71
+    },
+    "id": "SV5K",
+    "name": "ワイルドフォース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    388
+  ],
+  "hp": 120,
+  "types": [
+    "Grass"
+  ],
+  "description": "森の 中の 水辺で 暮らす。 昼間は 森の 外に 出て 甲羅の 木に 光を 当てる。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "いあいぎり",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "こうらでぶつかる",
+      "effect": "次の相手の番、このポケモンが受けるワザのダメージは「-20」される。",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.457Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 752746,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.06,
+      "avg1": 0.05,
+      "avg7": 0.03,
+      "avg30": 0.04,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

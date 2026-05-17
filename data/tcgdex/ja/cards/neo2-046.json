@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "neo2-046",
+  "localId": "046",
+  "name": "セントレット",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 56,
+      "total": 57
+    },
+    "id": "neo2",
+    "name": "遺跡をこえて...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo2/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    161
+  ],
+  "hp": 50,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "スカウト",
+      "effect": "相手の手を見てください。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "取り組む",
+      "damage": 20
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

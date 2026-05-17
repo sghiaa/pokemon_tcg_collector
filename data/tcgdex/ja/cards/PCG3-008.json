@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "PCG3-008",
+  "localId": "008",
+  "name": "スキプルーム",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 84,
+      "total": 85
+    },
+    "id": "PCG3",
+    "name": "ロケット団の逆襲"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    },
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    }
+  ],
+  "dexId": [
+    188
+  ],
+  "hp": 60,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "バッファ",
+      "effect": "スカイプルームが相手の攻撃によってノックアウトされる場合は、コインをひっくり返します。ヘッドの場合、スキプルームはノックアウトされず、残りのHPは代わりに10になります。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ミラクルパウダー",
+      "effect": "コインをひっくり返します。頭の場合は、1つの特別な条件を選択します。防御ポケモンは現在、その特別な状態の影響を受けています。",
+      "damage": 10
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.234Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

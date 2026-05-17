@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-025",
+  "localId": "025",
+  "name": "ブレインのチャーチャンダー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    4
+  ],
+  "hp": 50,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "Kindle",
+      "effect": "この攻撃を使用するために、ブレインのチャーマンダーに取り付けられた1つのエネルギーカードを捨ててください。防御するポケモンにエネルギーカードが接続されている場合は、それらの1つを選択して破棄します。",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スラッシュ",
+      "damage": 20
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "SV1V-047",
+  "illustrator": "Shin Nagasawa",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1V/047",
+  "localId": "047",
+  "name": "ボチ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1V",
+    "name": "バイオレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    971
+  ],
+  "hp": 80,
+  "types": [
+    "Psychic"
+  ],
+  "description": "人懐っこくて 寂しがり。 ちょっと かまっただけでも いつまでも 後を ついてくるぞ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "よみさんぽ",
+      "effect": "相手の手札を見て、その中からサポートを1枚選び、相手の山札の下にもどす。"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "するどいキバ",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.654Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

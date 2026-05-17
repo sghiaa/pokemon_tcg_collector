@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "neo2-035",
+  "localId": "035",
+  "name": "Omastar",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 56,
+      "total": 57
+    },
+    "id": "neo2",
+    "name": "遺跡をこえて...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo2/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    139
+  ],
+  "hp": 80,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "絞る",
+      "effect": "コインをひっくり返します。頭の場合、この攻撃は10ダメージに加えて20ダメージを与え、防御ポケモンが麻痺しています。尾の場合、この攻撃は10ダメージを与えます。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Water"
+      ],
+      "name": "スパイク弾幕",
+      "effect": "Omastarに付着した水エネルギーの数に等しい多数のコインをひっくり返します。この攻撃は20のダメージに加えて、各ヘッドに対して20のダメージをさらに発生させます。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

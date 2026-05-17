@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "PCG7-042",
+  "localId": "042",
+  "name": "ライチュ（デルタ種）",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 52,
+      "total": 52
+    },
+    "id": "PCG7",
+    "name": "ホロンの幻影"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    26
+  ],
+  "hp": 70,
+  "types": [
+    "Metal"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "zzzap",
+      "effect": "ポケパワーやポケボディ（あなたと対戦相手の両方）がある各ポケモンに20のダメージを与えます。衰弱や抵抗を適用しないでください。"
+    },
+    {
+      "cost": [
+        "Metal",
+        "Metal",
+        "Colorless"
+      ],
+      "name": "メタリックサンダー",
+      "effect": "Raichuに取り付けられた2つの金属エネルギーを捨てることができます。そうすれば、この攻撃の基本ダメージは50ではなく90です。",
+      "damage": 50
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.698Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

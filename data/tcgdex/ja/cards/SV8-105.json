@@ -1,0 +1,43 @@
+{
+  "category": "Trainer",
+  "id": "SV8-105",
+  "illustrator": "imoniii",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8/105",
+  "localId": "105",
+  "name": "エキサイトスタジアム",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "SV8",
+    "name": "超電ブレイカー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "おたがいの場のたねポケモン全員の最大HPは、それぞれ「＋30」される。",
+  "trainerType": "Stadium",
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.568Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

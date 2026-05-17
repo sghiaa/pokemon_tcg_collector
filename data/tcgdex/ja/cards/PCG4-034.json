@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "PCG4-034",
+  "localId": "034",
+  "name": "ジョルテオン",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "PCG4",
+    "name": "金の空、銀の海"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    135
+  ],
+  "hp": 70,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "電流を引き付けます",
+      "effect": "コインをひっくり返します。頭の場合は、デッキを稲妻エネルギーカードに検索し、ポケモン1枚に取り付けます。その後、デッキをシャッフルします。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "マルチパルス",
+      "effect": "Jolteonに3つ以上の異なるタイプの基本エネルギーカードが付属している場合、この攻撃は40ダメージに20ダメージを与え、防御ポケモンが混乱しています。"
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.569Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

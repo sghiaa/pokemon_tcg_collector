@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-083",
+  "illustrator": "Kariya",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/083",
+  "localId": "083",
+  "name": "モグリュー",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    529
+  ],
+  "hp": 70,
+  "types": [
+    "Fighting"
+  ],
+  "description": "両手の ツメを 重ね合わせ 体を 高速回転 させると 獲物 めがけて 突っ込むのだ。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ほりまくり",
+      "effect": "自分の番に、このカードを手札からベンチに出したとき、1回使える。自分の山札から「基本エネルギー」を3枚まで選び、トラッシュする。そして山札を切る。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "すなしぶき",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

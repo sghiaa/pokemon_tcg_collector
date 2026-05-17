@@ -1,0 +1,68 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-118",
+  "illustrator": "Scav",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/118",
+  "localId": "118",
+  "name": "ドラメシヤ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    885
+  ],
+  "hp": 70,
+  "types": [
+    "Dragon"
+  ],
+  "description": "食べもしないのに ウデッポウに 食らいつくのは 生きていたころの 行動の 名残りと 言われている。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "ちょっとうらむ",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Fire",
+        "Psychic"
+      ],
+      "name": "かみつく",
+      "damage": 40
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

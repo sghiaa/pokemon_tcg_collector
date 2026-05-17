@@ -1,0 +1,78 @@
+{
+  "category": "Pokemon",
+  "id": "S12-070",
+  "illustrator": "kurumitsu",
+  "image": "https://assets.tcgdex.net/ja/S/S12/070",
+  "localId": "070",
+  "name": "ミニリュウ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    147
+  ],
+  "hp": 70,
+  "types": [
+    "Dragon"
+  ],
+  "description": "滝つぼなど 流れの 激しい 水辺で 暮らしている。 脱皮を 繰り返して 大きく 育つ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "たたきつける",
+      "effect": "コインを2回投げ、オモテの数×30ダメージ。",
+      "damage": "30×"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 680209,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.1,
+      "avg7": 0.04,
+      "avg30": 0.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

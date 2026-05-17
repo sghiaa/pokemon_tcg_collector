@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "M3-049",
+  "illustrator": "Masako Tomii",
+  "localId": "049",
+  "name": "ゲンガー",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 117
+    },
+    "id": "M3",
+    "name": "ムニキスゼロ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    94
+  ],
+  "hp": 130,
+  "types": [
+    "Darkness"
+  ],
+  "evolveFrom": "メガゲンガーex",
+  "description": "物陰に 姿を 隠す。 ゲンガーの 潜んでいる 部屋は 温度が ５度 下がると いわれる。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "むげんのかげ",
+      "effect": "このポケモンが、相手のポケモンからワザのダメージを受けてきぜつしたとき、トラッシュせず、手札にもどす。（ポケモン以外のカードは、すべてトラッシュする。）"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "マインドジャック",
+      "effect": "相手のベンチポケモンの数×30ダメージ追加。",
+      "damage": "10+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.975Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 867971,
+      "avg": 0.16,
+      "low": 0.02,
+      "trend": 0.24,
+      "avg1": 0.25,
+      "avg7": 0.29,
+      "avg30": 0.16,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

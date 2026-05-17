@@ -1,0 +1,63 @@
+{
+  "category": "Pokemon",
+  "id": "neo3-033",
+  "localId": "033",
+  "name": "yなしy",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 57,
+      "total": 57
+    },
+    "id": "neo3",
+    "name": "めざめる伝説",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo3/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    201
+  ],
+  "hp": 40,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "name": "収量[収量]",
+      "effect": "ターン中に（攻撃の前に）</em> </em>、コインをひっくり返すことができます。頭の場合は、デッキを検索してサイキックエネルギーカードを探して、名前が付けられていないポケモンの1枚にそれを取り付けます。その後、デッキをシャッフルします。この力は、眠っていない、眠っていても混乱している、または麻痺している場合でも使用できます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "隠された力",
+      "damage": 10
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

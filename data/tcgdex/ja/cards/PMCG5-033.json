@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG5-033",
+  "localId": "033",
+  "name": "ミスティのテンタクルエル",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "PMCG5",
+    "name": "リーダーズスタジアム"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    73
+  ],
+  "hp": 70,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "逃げる",
+      "effect": "攻撃があなたのアクティブなPokmonである間にMistyのTentacruelにダメージを与えた場合、あなたはそれをあなたのベンチ付きPokmonで1つに切り替えることができます。 MistyのTentacruelがすでに眠っている、混乱し、麻痺している場合、この力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "クラゲの毒",
+      "effect": "コインをひっくり返します。頭の場合、防御ポケモンは現在毒されています。尾の場合、防御ポケモンは混乱しています。",
+      "damage": 30
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

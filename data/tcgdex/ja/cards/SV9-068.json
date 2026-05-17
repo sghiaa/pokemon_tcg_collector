@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "SV9-068",
+  "illustrator": "GIDORA",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9/068",
+  "localId": "068",
+  "name": "ホップのアーマーガア",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 132
+    },
+    "id": "SV9",
+    "name": "バトルパートナーズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    823
+  ],
+  "hp": 170,
+  "types": [
+    "Metal"
+  ],
+  "description": "羽の 一部が 鋼に 変化。 重たい 翼を ものともせずに 大空を ゆうゆうと 飛びまわる。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "つきぬける",
+      "effect": "相手のベンチポケモン1匹にも、50ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
+      "damage": 50
+    },
+    {
+      "cost": [
+        "Metal",
+        "Metal",
+        "Colorless"
+      ],
+      "name": "はがねのつばさ",
+      "effect": "次の相手の番、このポケモンが受けるワザのダメージは「-60」される。",
+      "damage": 150
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.439Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

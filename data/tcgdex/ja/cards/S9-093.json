@@ -1,0 +1,43 @@
+{
+  "category": "Trainer",
+  "id": "S9-093",
+  "illustrator": "Megumi Mizutani",
+  "image": "https://assets.tcgdex.net/ja/S/S9/093",
+  "localId": "093",
+  "name": "シロナの覇気",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 127
+    },
+    "id": "S9",
+    "name": "スターバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "自分の手札が5枚になるように、山札を引く。前の相手の番に、自分のポケモンがきぜつしていたなら、8枚になるように引く。",
+  "trainerType": "Supporter",
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.288Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

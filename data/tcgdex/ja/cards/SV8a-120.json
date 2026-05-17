@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-120",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/120",
+  "localId": "120",
+  "name": "ドラパルトex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 320,
+  "types": [
+    "Dragon"
+  ],
+  "stage": "Stage2",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ジェットヘッド",
+      "damage": 70
+    },
+    {
+      "cost": [
+        "Fire",
+        "Psychic"
+      ],
+      "name": "ファントムダイブ",
+      "effect": "ダメカン6個を、相手のベンチポケモンに好きなようにのせる。",
+      "damage": 200
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-011",
+  "localId": "011",
+  "name": "コガのカクナ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    14
+  ],
+  "hp": 60,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "出現します",
+      "effect": "ターン中に（攻撃の前に）</em> </em>、コインをひっくり返すことができます。頭の場合は、コガのビードリルという名前の進化カードを探して、コガのカクナに置いてください。 （これは進化するコガのカクナとしてカウントされます。）その後、デッキをシャッフルします。 KogaのKakunaが眠っている、混乱し、麻痺している場合、この力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "有毒な分泌",
+      "effect": "コインをひっくり返します。頭の場合、防御ポケモンは現在毒されています。各プレイヤーのターン後（すでに毒されていたとしても）、20回ではなく20回の毒ダメージがかかります。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "SV7a-026",
+  "illustrator": "Teeziro",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7a/026",
+  "localId": "026",
+  "name": "ビブラーバ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 64,
+      "total": 94
+    },
+    "id": "SV7a",
+    "name": "楽園ドラゴーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    329
+  ],
+  "hp": 90,
+  "types": [
+    "Fighting"
+  ],
+  "description": "翅を 激しく 振動させて 超音波を 発生。 気絶した 獲物を 消化液で 溶かす。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "いやなおと",
+      "effect": "次の自分の番、このワザを受けたポケモンが受けるワザのダメージは「+50」される。"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "カッターウインド",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.881Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 787586,
+      "avg": 0.05,
+      "low": 0.02,
+      "trend": 0.06,
+      "avg1": 0.04,
+      "avg7": 0.05,
+      "avg30": 0.04,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

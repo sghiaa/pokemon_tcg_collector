@@ -1,0 +1,81 @@
+{
+  "category": "Pokemon",
+  "id": "SV3a-032",
+  "illustrator": "Anesaki Dynamic",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3a/032",
+  "localId": "032",
+  "name": "カラミンゴ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 62,
+      "total": 92
+    },
+    "id": "SV3a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    973
+  ],
+  "hp": 110,
+  "types": [
+    "Fighting"
+  ],
+  "description": "お腹に 溜めた エネルギーが くちばしから 漏れないように 首を 根元で 結んでいるらしい。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "つつく",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "コンバットビーク",
+      "effect": "相手のベンチポケモンの数×20ダメージ追加。",
+      "damage": "20+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.752Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

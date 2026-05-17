@@ -1,0 +1,103 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-027",
+  "illustrator": "Tika Matsuno",
+  "localId": "027",
+  "name": "ママンボウ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": true,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "pokeball",
+      "variantId": "3739bbtj3i910y5ynn9xc6ryf"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "masterball",
+      "variantId": "2asus05yghmpd1ud1sdmlq3as4e"
+    }
+  ],
+  "dexId": [
+    594
+  ],
+  "hp": 110,
+  "types": [
+    "Water"
+  ],
+  "description": "ママンボウの 体を おおう 特殊な 粘膜には 傷を 治す 効果が ある。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "やさしいヒレ",
+      "effect": "このポケモンがバトル場にいるなら、自分の番に1回使える。自分のトラッシュから、HPが「70」以下のたねポケモンを1枚選び、ベンチに出す。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "たきのぼり",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.240Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 828476,
+      "avg": 0.06,
+      "low": 0.02,
+      "trend": 0.08,
+      "avg1": 0.02,
+      "avg7": 0.04,
+      "avg30": 0.06,
+      "avg-holo": 0.2,
+      "low-holo": 0.02,
+      "trend-holo": 0.04,
+      "avg1-holo": 0.5,
+      "avg7-holo": 0.24,
+      "avg30-holo": 0.3
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "neo1-011",
+  "localId": "011",
+  "name": "アリアドス",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "neo1",
+    "name": "金、銀、新世界へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo1/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    168
+  ],
+  "hp": 60,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "スパイダーウェブ",
+      "effect": "コインをひっくり返します。頭の場合、防衛ポケモンは退却できません。 （ポケモンがこの効果を終了するというベンチまたは進化。）"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Grass"
+      ],
+      "name": "毒の噛み込み",
+      "effect": "この攻撃が防御ポケモンを損傷すると、防御ポケモンが毒され、そのダメージの半分に等しいアリアドから多くのダメージカウンターを除去します（最も近い10に丸められます）。 Ariadosがそれよりも少ないダメージカウンターを持っている場合、それらすべてを削除します。",
+      "damage": 20
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

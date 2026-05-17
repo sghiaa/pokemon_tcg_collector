@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-106",
+  "illustrator": "Yoriyuki Ikegami",
+  "localId": "106",
+  "name": "ヒヤッキー",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    516
+  ],
+  "hp": 100,
+  "types": [
+    "Water"
+  ],
+  "evolveFrom": "ヒヤップ",
+  "description": "頭の ふさに 水を ためる。 貯水量が 減ると 尻尾で 水を 吸い上げて 補給する。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ひっぱたく",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829349,
+      "avg": 3.5,
+      "low": 2.85,
+      "trend": 3.69,
+      "avg1": 4.16,
+      "avg7": 3.74,
+      "avg30": 3.49,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

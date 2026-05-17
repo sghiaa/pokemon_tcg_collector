@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "E2-056",
+  "localId": "056",
+  "name": "ヒットモントップ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 92,
+      "total": 92
+    },
+    "id": "E2",
+    "name": "地図にない町"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    237
+  ],
+  "hp": 60,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ダブルキック",
+      "effect": "2つのコインをフリップします。この攻撃は、ヘッド数の20倍のダメージを与えます。"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "トリプルスピン",
+      "effect": "3コインをフリップします。この攻撃は、ヘッド数の20倍のダメージを与えます。 2つ以上のヘッドを手に入れた場合は、ベンチ付きポケモンを1つ持ってHitMontopを切り替えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

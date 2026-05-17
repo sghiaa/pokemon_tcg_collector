@@ -1,0 +1,81 @@
+{
+  "category": "Pokemon",
+  "id": "PCG7-010",
+  "localId": "010",
+  "name": "ラティアス（デルタ種）",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 52,
+      "total": 52
+    },
+    "id": "PCG7",
+    "name": "ホロンの幻影"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    380
+  ],
+  "hp": 70,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "デュアルオーラ",
+      "effect": "LatiosまたはLatios Exがプレイしている限り、各プレイヤーの進化したPokã©Mon（Pokã©Mon-Exを除く）はPokã©Bodiesを使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "スピアヘッド",
+      "effect": "カードを描きます。"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ドラゴンクロー",
+      "damage": 40
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.698Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

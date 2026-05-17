@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV5a-007",
+  "illustrator": "Mitsuhiro Arita",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5a/007",
+  "localId": "007",
+  "name": "テツノイサハ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 96
+    },
+    "id": "SV5a",
+    "name": "クリムゾンヘイズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    1010
+  ],
+  "hp": 120,
+  "types": [
+    "Grass"
+  ],
+  "description": "わずかな 目撃談によると 光り輝く 剣で 大木や 大岩を なます切りにしたという。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "リカバーネット",
+      "effect": "自分のトラッシュからポケモンを2枚まで選び、相手に見せて、手札に加える。"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "アベンジエッジ",
+      "effect": "前の相手の番に、ワザのダメージで、自分のポケモンがきぜつしていたなら、60ダメージ追加。",
+      "damage": "100+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.019Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

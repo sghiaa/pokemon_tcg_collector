@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "SV3a-014",
+  "illustrator": "Sekio",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3a/014",
+  "localId": "014",
+  "name": "プラスル",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 62,
+      "total": 92
+    },
+    "id": "SV3a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    311
+  ],
+  "hp": 70,
+  "types": [
+    "Lightning"
+  ],
+  "description": "電柱から 電気を 吸い取る。 体に ためた 電気を ショートさせて 音を 出す。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ダメージプラス",
+      "effect": "相手のバトルポケモンにのっているダメカンの数×10ダメージ追加。",
+      "damage": "10+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.751Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 734253,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.02,
+      "avg7": 0.03,
+      "avg30": 0.06,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

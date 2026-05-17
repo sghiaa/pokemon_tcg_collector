@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV1V-063",
+  "illustrator": "Kagemaru Himeno",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1V/063",
+  "localId": "063",
+  "name": "イエッサン",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1V",
+    "name": "バイオレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    876
+  ],
+  "hp": 90,
+  "types": [
+    "Colorless"
+  ],
+  "description": "喜びや 感謝など ハッピーな 気持ちを 求め 人や ポケモンを かいがいしく 世話して まわる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "そだてじょうず",
+      "effect": "自分の場のポケモン1匹から進化するカードを、自分の山札から1枚選び、そのポケモンにのせて進化させる。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "さいみんはどう",
+      "effect": "相手のバトルポケモンをねむりにする。",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.655Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

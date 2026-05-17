@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "PCG6-040",
+  "localId": "040",
+  "name": "メタグロス（デルタ種）",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG6",
+    "name": "ホロンの研究塔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    376
+  ],
+  "hp": 100,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "デルタコントロール",
+      "effect": "ターン中（攻撃の前に）一度（攻撃の前）、デッキのトップ4カードを見て、そのうち1枚を選択して、手に入れてください。デッキの底に他の3枚のカードをあらゆる順序で置きます。 Metagrossが特別な状態の影響を受ける場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Metal"
+      ],
+      "name": "押しつぶして燃やします",
+      "effect": "プレイ中のポケモンに添付されているだけのエネルギーカードを捨てることができます。そうした場合、この攻撃は30のダメージと、廃棄したエネルギーカードごとに20のダメージをさらに20件以上与えます。"
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.315Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

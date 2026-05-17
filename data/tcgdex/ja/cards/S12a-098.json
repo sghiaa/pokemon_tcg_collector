@@ -1,0 +1,88 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-098",
+  "illustrator": "Mizue",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/098",
+  "localId": "098",
+  "name": "ドーミラー",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    436
+  ],
+  "hp": 60,
+  "types": [
+    "Metal"
+  ],
+  "description": "磨けば 光り 真実を 映しだすとも いわれるが ドーミラーは とても 嫌がる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Metal",
+        "Colorless"
+      ],
+      "name": "ぶつかる",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "－30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "E",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687660,
+      "avg": 0.02,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.02,
+      "avg30": 0.03,
+      "avg-holo": 0.54,
+      "low-holo": 0.18,
+      "trend-holo": 0.59,
+      "avg1-holo": 0.5,
+      "avg7-holo": 0.57,
+      "avg30-holo": 0.6
+    },
+    "tcgplayer": null
+  }
+}

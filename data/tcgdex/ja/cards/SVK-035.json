@@ -1,0 +1,42 @@
+{
+  "category": "Trainer",
+  "id": "SVK-035",
+  "illustrator": "kirisAki",
+  "image": "https://assets.tcgdex.net/ja/SV/SVK/035",
+  "localId": "035",
+  "name": "博士の研究",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 44,
+      "total": 44
+    },
+    "id": "SVK",
+    "name": "デッキビルドBOX ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "自分の手札をすべてトラッシュし、山札を7枚引く。",
+  "trainerType": "Supporter",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.050Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

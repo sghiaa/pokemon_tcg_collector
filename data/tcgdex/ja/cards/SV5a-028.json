@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "SV5a-028",
+  "illustrator": "Taiga Kayama",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5a/028",
+  "localId": "028",
+  "name": "エリキテル",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 96
+    },
+    "id": "SV5a",
+    "name": "クリムゾンヘイズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    694
+  ],
+  "hp": 60,
+  "types": [
+    "Lightning"
+  ],
+  "description": "頭の ひだを 広げ 太陽の 光で 発電すると パワフルな 電気技を 出せるようになる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "もってくる",
+      "effect": "自分の山札を1枚引く。"
+    },
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "バチバチ",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.020Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 761488,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.06,
+      "avg1": 0.28,
+      "avg7": 0.06,
+      "avg30": 0.03,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

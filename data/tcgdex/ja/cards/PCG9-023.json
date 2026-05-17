@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "PCG9-023",
+  "localId": "023",
+  "name": "Latios Ex（デルタ種）",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 68,
+      "total": 68
+    },
+    "id": "PCG9",
+    "name": "さいはての攻防"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    381
+  ],
+  "hp": 100,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "リンクウィング",
+      "effect": "あなたのラティアス、ラティアスEx、ラティオス、およびラティオスExのそれぞれのリトリートコストは0です。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "アイスバリア",
+      "effect": "対戦相手の次のターン中に、対戦相手のポケモンエクスがラティオスExに与えたダメージを含む攻撃のすべての影響を防ぎます。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ハイドロスプラッシュ",
+      "damage": 60
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.954Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

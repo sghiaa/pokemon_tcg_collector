@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "M1S-089",
+  "illustrator": "GOTO minori",
+  "localId": "089",
+  "name": "メガガルーラex",
+  "rarity": "Special illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1S",
+    "name": "メガシンフォニア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    115
+  ],
+  "hp": 300,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "suffix": "EX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "おつかいダッシュ",
+      "effect": "このポケモンがバトル場にいるなら、自分の番に1回使える。自分の山札を2枚引く。この特性は別の「おつかいダッシュ」を使った番は使えない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "マシンガンコンボ",
+      "effect": "ウラが出るまでコインを投げ、オモテの数×50ダメージ追加。",
+      "damage": "200+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.755Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV5a-018",
+  "illustrator": "Oku",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5a/018",
+  "localId": "018",
+  "name": "イーユイ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 96
+    },
+    "id": "SV5a",
+    "name": "クリムゾンヘイズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    1004
+  ],
+  "hp": 110,
+  "types": [
+    "Fire"
+  ],
+  "description": "多くの 争いの 火種となった 勾玉に 集まった 妬みが 炎を まとい ポケモンとなった。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ひきつける",
+      "effect": "自分の山札を2枚引く。"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "グラウンドメルト",
+      "effect": "場にスタジアムが出ているなら、60ダメージ追加。その後、そのスタジアムをトラッシュする。",
+      "damage": "60+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.020Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

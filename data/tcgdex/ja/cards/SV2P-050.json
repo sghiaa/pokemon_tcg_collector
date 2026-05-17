@@ -1,0 +1,96 @@
+{
+  "category": "Pokemon",
+  "id": "SV2P-050",
+  "illustrator": "Shinji Kanda",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2P/050",
+  "localId": "050",
+  "name": "ドーミラー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2P",
+    "name": "スノーハザード"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    436
+  ],
+  "hp": 70,
+  "types": [
+    "Metal"
+  ],
+  "description": "ドーミラーの 背中の 模様には 神秘的な 力が 宿ると 昔の 人たちは 信じていた。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Metal"
+      ],
+      "name": "ミラードロー",
+      "effect": "自分の手札が、相手の手札と同じ枚数になるように、山札を引く。"
+    },
+    {
+      "cost": [
+        "Metal",
+        "Metal"
+      ],
+      "name": "スピードひこう",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.255Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 705283,
+      "avg": 0.06,
+      "low": 0.02,
+      "trend": 0.12,
+      "avg1": 0.03,
+      "avg7": 0.13,
+      "avg30": 0.09,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

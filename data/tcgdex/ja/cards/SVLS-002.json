@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "SVLS-002",
+  "illustrator": "Kamome Shirahama",
+  "image": "https://assets.tcgdex.net/ja/SV/SVLS/002",
+  "localId": "002",
+  "name": "キュウコン",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 22,
+      "total": 22
+    },
+    "id": "SVLS",
+    "name": "スターターセット テラスタイプ：ステラ ソウブレイズex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    38
+  ],
+  "hp": 120,
+  "types": [
+    "Fire"
+  ],
+  "description": "黄金に 輝く 体毛と ９本の 長い 尻尾を 持つ。 １０００年は 生きると 言われる。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "ほのおのみたま",
+      "effect": "相手のベンチポケモン1匹にも、30ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:45.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

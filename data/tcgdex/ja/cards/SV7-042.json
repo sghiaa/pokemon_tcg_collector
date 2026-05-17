@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "SV7-042",
+  "illustrator": "saino misaki",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7/042",
+  "localId": "042",
+  "name": "キュワワー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 135
+    },
+    "id": "SV7",
+    "name": "ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    764
+  ],
+  "hp": 70,
+  "types": [
+    "Psychic"
+  ],
+  "description": "花を つけていると 嬉しくなって 癒しの 効果を 発揮する。 花が 多い 土地を 好む。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "フラワーシャワー",
+      "effect": "おたがいのプレイヤーは、それぞれ山札を3枚引く。"
+    },
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "じゃれつく",
+      "effect": "コインを1回投げオモテなら、20ダメージ追加。",
+      "damage": "20＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.514Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 779056,
+      "avg": 0.02,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.02,
+      "avg7": 0.02,
+      "avg30": 0.03,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

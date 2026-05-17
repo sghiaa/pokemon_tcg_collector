@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-130",
+  "illustrator": "Uta",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/130",
+  "localId": "130",
+  "name": "ヤレユータンV",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 210,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "suffix": "V",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "おとりよせ",
+      "effect": "このポケモンがバトル場にいるなら、自分の番に1回使える。自分の山札から「ポケモンのどうぐ」を2枚まで選び、相手に見せて、手札に加える。そして山札を切る。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "サイコキネシス",
+      "effect": "相手のバトルポケモンについているエネルギーの数×50ダメージ追加。",
+      "damage": "30＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

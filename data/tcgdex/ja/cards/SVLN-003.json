@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "SVLN-003",
+  "illustrator": "Shimaris Yukichi",
+  "image": "https://assets.tcgdex.net/ja/SV/SVLN/003",
+  "localId": "003",
+  "name": "マリル",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 22,
+      "total": 22
+    },
+    "id": "SVLN",
+    "name": "スターターセット テラスタイプ：ステラ ニンフィアex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    183
+  ],
+  "hp": 60,
+  "types": [
+    "Psychic"
+  ],
+  "description": "脂が 詰まっている 尻尾が 浮き袋の 代わりと なるので 流れの 速い 川も 平気。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "ころがりタックル",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:45.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

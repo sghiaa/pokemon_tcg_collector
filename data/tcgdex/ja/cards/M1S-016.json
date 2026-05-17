@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "M1S-016",
+  "illustrator": "Nisota Niso",
+  "localId": "016",
+  "name": "カイオーガ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1S",
+    "name": "メガシンフォニア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    382
+  ],
+  "hp": 150,
+  "types": [
+    "Water"
+  ],
+  "description": "大雨を降らせる能力で海を広げたと言われている。海溝の底で眠っていた。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "ぎゃくりゅう",
+      "effect": "自分のトラッシュにある「基本水エネルギー」をすべて相手に見せ、その枚数×20ダメージ。その後、見せたエネルギーを山札に戻して切る。",
+      "damage": "20×"
+    },
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Colorless"
+      ],
+      "name": "うずまくなみ",
+      "effect": "このポケモンについているエネルギーを2個選び、トラッシュする。",
+      "damage": 130
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.751Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

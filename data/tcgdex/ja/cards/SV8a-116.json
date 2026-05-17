@@ -1,0 +1,81 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-116",
+  "illustrator": "Tonji Matsuno",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/116",
+  "localId": "116",
+  "name": "テツノワダチ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    990
+  ],
+  "hp": 130,
+  "types": [
+    "Metal"
+  ],
+  "description": "近年 目撃例が ある。 古い 探検記に 記された 謎の 物体に 似た ポケモン。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "デュアルコア",
+      "effect": "このポケモンに「ブーストエナジー 未来」がついているかぎり、このポケモンはとの2つのタイプになる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Metal",
+        "Colorless"
+      ],
+      "name": "パスホイール",
+      "effect": "このポケモンについているエネルギーを1個選び、ベンチポケモンにつけ替える。",
+      "damage": 60
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

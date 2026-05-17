@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-095",
+  "illustrator": "Shin Nagasawa",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/095",
+  "localId": "095",
+  "name": "イワーク",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    95
+  ],
+  "hp": 120,
+  "types": [
+    "Fighting"
+  ],
+  "description": "大きく 丈夫な 体を くねらせ よじらせ 時速８０キロで 地面を 勢いよく 掘り進む。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "どっすんなだれ",
+      "effect": "自分の山札を上から5枚トラッシュし、その中にあるにげるためのエネルギーが4個のポケモンの枚数×80ダメージ。",
+      "damage": "80×"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ヘビーインパクト",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719548,
+      "avg": 0.1,
+      "low": 0.02,
+      "trend": 0.15,
+      "avg1": 0.03,
+      "avg7": 0.09,
+      "avg30": 0.26,
+      "avg-holo": 1.45,
+      "low-holo": 0.02,
+      "trend-holo": 1.2,
+      "avg1-holo": 0.55,
+      "avg7-holo": 0.25,
+      "avg30-holo": 1.21
+    },
+    "tcgplayer": null
+  }
+}

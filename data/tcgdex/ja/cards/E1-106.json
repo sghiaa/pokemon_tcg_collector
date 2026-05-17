@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "E1-106",
+  "localId": "106",
+  "name": "染色",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 128,
+      "total": 128
+    },
+    "id": "E1",
+    "name": "基本拡張パック"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    157
+  ],
+  "hp": 100,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "加熱します",
+      "effect": "ターン中（攻撃前）に、すべてのPokmonと対戦相手のPokmonに取り付けられたエネルギーカードの総数をカウントできます。対戦相手がより多くのエネルギーカードを添付している場合は、デッキを1つのFire Energyカードで検索し、ベンチ付きPokmonの1つに添付することができます。その後、デッキをシャッフルします。害虫が特別な状態の影響を受ける場合、この力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スーパーシング",
+      "effect": "コインをひっくり返します。頭の場合、防御するポケモンが燃やされます。",
+      "damage": 50
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.326Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

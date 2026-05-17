@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "SV8-042",
+  "illustrator": "Pani Kobayashi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8/042",
+  "localId": "042",
+  "name": "カイデン",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "SV8",
+    "name": "超電ブレイカー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    940
+  ],
+  "hp": 60,
+  "types": [
+    "Lightning"
+  ],
+  "description": "海岸の 崖に 巣を 作る。 巣は パチパチ 弾ける 不思議な 食感で 人気の 珍味。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "つばめがえし",
+      "effect": "コインを1回投げオモテなら、20ダメージ追加。",
+      "damage": "10+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.567Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

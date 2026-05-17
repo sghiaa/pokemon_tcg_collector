@@ -1,0 +1,85 @@
+{
+  "category": "Pokemon",
+  "id": "M3-089",
+  "illustrator": "Shimaris Yukichi",
+  "localId": "089",
+  "name": "チゴラス",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 117
+    },
+    "id": "M3",
+    "name": "ムニキスゼロ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    696
+  ],
+  "hp": 100,
+  "types": [
+    "Fighting"
+  ],
+  "evolveFrom": "古びたアゴの化石",
+  "description": "化石から 復活した ポケモン。 気に入らないことが あると かんしゃくを 起こして 大暴れ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "いきりたつ",
+      "effect": "このポケモンにのっているダメカンの数×20ダメージ。",
+      "damage": "20x"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.975Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 868099,
+      "avg": 2.4,
+      "low": 0.9,
+      "trend": 2.24,
+      "avg1": 2.63,
+      "avg7": 2.26,
+      "avg30": 2.42,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

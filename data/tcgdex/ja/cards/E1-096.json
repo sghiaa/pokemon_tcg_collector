@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "E1-096",
+  "localId": "096",
+  "name": "スカルモリー",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 128,
+      "total": 128
+    },
+    "id": "E1",
+    "name": "基本拡張パック"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    },
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    }
+  ],
+  "dexId": [
+    227
+  ],
+  "hp": 60,
+  "types": [
+    "Metal"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Metal",
+        "Colorless"
+      ],
+      "name": "鋼鉄のくちばし",
+      "effect": "コインをひっくり返します。頭の場合、この攻撃は20ダメージに加えて10ダメージを与えます。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "エアカッター",
+      "effect": "コインをひっくり返します。尾の場合、この攻撃は何もしません。",
+      "damage": 50
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.326Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

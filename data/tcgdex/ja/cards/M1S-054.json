@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "M1S-054",
+  "illustrator": "Oswaldo KATO",
+  "localId": "054",
+  "name": "ミミロップ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1S",
+    "name": "メガシンフォニア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    428
+  ],
+  "hp": 110,
+  "types": [
+    "Colorless"
+  ],
+  "evolveFrom": "ミミロル",
+  "description": "暑い季節が終わると空気をたくさん含んだ体毛に生え変わり寒さに備える。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "とびだしキック",
+      "effect": "相手のベンチポケモン1匹に、50ダメージ。[ベンチは弱点・抵抗力を計算しない。]",
+      "damage": 50
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "かいてんげり",
+      "damage": 60
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.753Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

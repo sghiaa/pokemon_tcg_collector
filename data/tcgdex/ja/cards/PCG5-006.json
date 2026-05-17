@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "PCG5-006",
+  "localId": "006",
+  "name": "タンゲラ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG5",
+    "name": "まぼろしの森"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    114
+  ],
+  "hp": 60,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "反応性癒し",
+      "effect": "React Energyカードを手からTangelaに取り付けるときはいつでも、Tangelaからすべてのダメージカウンターを削除します。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "絡み合っているブドウ",
+      "effect": "防御ポケモンが基本的なポケモンである場合、そのポケモンは相手の次のターン中に攻撃することはできません。",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "穏やかなラップ",
+      "effect": "防御するポケモンは、相手の次のターン中に退却することはできません。",
+      "damage": 30
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.314Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

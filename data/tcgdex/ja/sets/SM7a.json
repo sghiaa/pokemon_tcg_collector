@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 50,
+    "reverse": 0,
+    "total": 50
+  },
+  "cards": [],
+  "id": "SM7a",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "迅雷スパーク",
+  "releaseDate": "2018-08-03",
+  "serie": {
+    "id": "SM",
+    "name": "サン＆ムーン"
+  }
+}

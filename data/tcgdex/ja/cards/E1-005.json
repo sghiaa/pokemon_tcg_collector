@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "E1-005",
+  "localId": "005",
+  "name": "奇妙な",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 128,
+      "total": 128
+    },
+    "id": "E1",
+    "name": "基本拡張パック"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    },
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    }
+  ],
+  "dexId": [
+    43
+  ],
+  "hp": 50,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "取り組む",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "睡眠の種",
+      "effect": "防御ポケモンは今眠っています。",
+      "damage": 10
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.326Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

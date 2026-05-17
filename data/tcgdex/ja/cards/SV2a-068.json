@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-068",
+  "illustrator": "Ryuta Fuse",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/068",
+  "localId": "068",
+  "name": "カイリキー",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    68
+  ],
+  "hp": 180,
+  "types": [
+    "Fighting"
+  ],
+  "description": "４本の 腕は 考えるより 早く 反射的に 動き 何発もの パンチを 繰りだせる。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "こんじょう",
+      "effect": "このポケモンが、ワザのダメージを受けてきぜつするとき、自分はコインを1回投げる。オモテなら、このポケモンはきぜつせず、残りHPが「10」の状態で場に残る。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Fighting"
+      ],
+      "name": "マウンテンチョップ",
+      "effect": "相手の山札を上から2枚トラッシュする。",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719510,
+      "avg": 0.79,
+      "low": 0.02,
+      "trend": 0.26,
+      "avg1": 0.08,
+      "avg7": 0.11,
+      "avg30": 0.77,
+      "avg-holo": 1.84,
+      "low-holo": 0.02,
+      "trend-holo": 1.37,
+      "avg1-holo": 0.65,
+      "avg7-holo": 0.81,
+      "avg30-holo": 1.33
+    },
+    "tcgplayer": null
+  }
+}

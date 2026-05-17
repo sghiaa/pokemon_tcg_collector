@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "SV1S-037",
+  "illustrator": "Hitoshi Ariga",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1S/037",
+  "localId": "037",
+  "name": "クエスパトラ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1S",
+    "name": "スカーレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    956
+  ],
+  "hp": 110,
+  "types": [
+    "Psychic"
+  ],
+  "description": "大きな 瞳から サイコパワーを 浴びせて 相手を 動けなくする。 見かけによらず 気性は 荒い。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "がんりき",
+      "effect": "次の相手の番、このワザを受けたポケモンは、にげられない。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "サイコキネシス",
+      "effect": "相手のバトルポケモンについているエネルギーの数×50ダメージ追加。",
+      "damage": "30+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 0,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.654Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

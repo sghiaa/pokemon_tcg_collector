@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-133",
+  "illustrator": "Shiburingaru",
+  "localId": "133",
+  "name": "テラキオン",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    639
+  ],
+  "hp": 140,
+  "types": [
+    "Fighting"
+  ],
+  "description": "人間 同士の 戦争によって 住処を 失った ポケモンたちを 守るため 人間と 戦った。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "かたきうち",
+      "effect": "前の相手の番に、ワザのダメージで、自分のポケモンがきぜつしていたなら、80ダメージ追加。",
+      "damage": "50+"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "ランドクラッシュ",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "x2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829492,
+      "avg": 3.5,
+      "low": 2.5,
+      "trend": 3.81,
+      "avg1": 3.82,
+      "avg7": 3.87,
+      "avg30": 3.51,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

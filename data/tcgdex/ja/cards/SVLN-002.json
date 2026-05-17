@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "SVLN-002",
+  "illustrator": "Nisota Niso",
+  "image": "https://assets.tcgdex.net/ja/SV/SVLN/002",
+  "localId": "002",
+  "name": "サンダー",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 22,
+      "total": 22
+    },
+    "id": "SVLN",
+    "name": "スターターセット テラスタイプ：ステラ ニンフィアex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    145
+  ],
+  "hp": 110,
+  "types": [
+    "Lightning"
+  ],
+  "description": "電気を 自在に 操る。 真っ黒な 雷雲の 中に 巣があると 言い伝えられている。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "ついげきボルト",
+      "effect": "相手のバトルポケモンにのっているダメカンの数×10ダメージ追加。",
+      "damage": "20＋"
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ドリルくちばし",
+      "damage": 80
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:45.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

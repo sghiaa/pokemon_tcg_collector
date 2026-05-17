@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-072",
+  "illustrator": "N-DESIGN Inc.",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/072",
+  "localId": "072",
+  "name": "カイリキーVMAX",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 330,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "VMAX",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "リベンジバスター",
+      "effect": "自分のベンチポケモンにダメカンがのっているなら、140ダメージ追加。",
+      "damage": "80＋"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "キョダイシンゲキ",
+      "effect": "次の自分の番、このポケモンは「キョダイシンゲキ」が使えない。",
+      "damage": 240
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687634,
+      "avg": 0.87,
+      "low": 0.35,
+      "trend": 0.87,
+      "avg1": 0.68,
+      "avg7": 0.88,
+      "avg30": 0.86,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

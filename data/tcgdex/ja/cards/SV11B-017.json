@@ -1,0 +1,105 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-017",
+  "illustrator": "satoma",
+  "localId": "017",
+  "name": "シャンデラ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": true,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "pokeball",
+      "variantId": "3739bbtj3i910y5ynn9xc6ryf"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "masterball",
+      "variantId": "2asus05yghmpd1ud1sdmlq3as4e"
+    }
+  ],
+  "dexId": [
+    609
+  ],
+  "hp": 150,
+  "types": [
+    "Fire"
+  ],
+  "evolveFrom": "ランプラー",
+  "description": "魂を 吸い取って 燃やす。 腕の 炎を 揺らして 相手を 催眠状態に する。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "はじけるひばしら",
+      "effect": "自分のトラッシュに「基本エネルギー」が10枚以上あるなら、100ダメージ追加。",
+      "damage": "50+"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire"
+      ],
+      "name": "もえつくす",
+      "effect": "このポケモンについているエネルギーを、すべてトラッシュする。",
+      "damage": 180
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.240Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 828463,
+      "avg": 0.05,
+      "low": 0.02,
+      "trend": 0.09,
+      "avg1": 0.02,
+      "avg7": 0.06,
+      "avg30": 0.05,
+      "avg-holo": 0.47,
+      "low-holo": 0.02,
+      "trend-holo": 0.02,
+      "avg1-holo": 0.62,
+      "avg7-holo": 0.3,
+      "avg30-holo": 0.56
+    },
+    "tcgplayer": null
+  }
+}

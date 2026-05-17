@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG5-015",
+  "localId": "015",
+  "name": "エリカのヴィックツリーベル",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "PMCG5",
+    "name": "リーダーズスタジアム"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    71
+  ],
+  "hp": 80,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "フレグランストラップ",
+      "effect": "ターン中に（攻撃の前に）</em> </em>、コインをひっくり返すことができます。頭の場合、そして相手がPokmonをベンチしている場合は、それらの1つを選択し、アクティブなPokmonで切り替えます。 ErikaのVictreebelが眠っている、混乱し、麻痺している場合、この力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Grass"
+      ],
+      "name": "かみそりの葉",
+      "damage": 50
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

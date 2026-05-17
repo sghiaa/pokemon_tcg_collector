@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "neo2-039",
+  "localId": "039",
+  "name": "houndour（u）",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 56,
+      "total": 57
+    },
+    "id": "neo2",
+    "name": "遺跡をこえて...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo2/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    228
+  ],
+  "hp": 40,
+  "types": [
+    "Darkness"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "噛む",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "略奪",
+      "effect": "ダメージを与える前に、防御ポケモンに取り付けられたすべてのトレーナーカードを捨てます（ダメージに影響する前）。",
+      "damage": 20
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

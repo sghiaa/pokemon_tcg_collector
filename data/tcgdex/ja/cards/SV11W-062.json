@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-062",
+  "illustrator": "5ban Graphics",
+  "localId": "062",
+  "name": "サザンドラex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    635
+  ],
+  "hp": 330,
+  "types": [
+    "Darkness"
+  ],
+  "evolveFrom": "ジヘッド",
+  "stage": "Stage2",
+  "suffix": "EX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "グリードイーター",
+      "effect": "このポケモンが使うワザのダメージで、相手のたねポケモンがきぜつしたなら、サイドを1枚多くとる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Darkness",
+        "Darkness",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ダークバイト",
+      "effect": "次の相手の番、このワザを受けたポケモンは、にげられない。",
+      "damage": 200
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "x2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.240Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829065,
+      "avg": 0.22,
+      "low": 0.02,
+      "trend": 0.17,
+      "avg1": 0.16,
+      "avg7": 0.15,
+      "avg30": 0.22,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-064",
+  "localId": "064",
+  "name": "w",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    201
+  ],
+  "hp": 40,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "欲しい[欲しい]",
+      "effect": "ターン中に（攻撃の前）</em> </em>、[W]、w]、[a]、[n]、および[t]がベンチにある場合、コインをひっくり返すことができます。頭の場合は、廃棄の山からトレーナーカードを手に入れてください。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "隠された力",
+      "damage": 10
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.830Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

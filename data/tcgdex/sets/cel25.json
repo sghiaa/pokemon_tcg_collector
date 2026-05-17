@@ -1,0 +1,303 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 25,
+    "normal": 0,
+    "official": 25,
+    "reverse": 0,
+    "total": 50
+  },
+  "cards": [
+    {
+      "id": "cel25-1",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/1",
+      "localId": "1",
+      "name": "Ho-Oh"
+    },
+    {
+      "id": "cel25-2A",
+      "localId": "2A",
+      "name": "Blastoise"
+    },
+    {
+      "id": "cel25-2",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/2",
+      "localId": "2",
+      "name": "Reshiram"
+    },
+    {
+      "id": "cel25-3",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/3",
+      "localId": "3",
+      "name": "Kyogre"
+    },
+    {
+      "id": "cel25-4A",
+      "localId": "4A",
+      "name": "Charizard"
+    },
+    {
+      "id": "cel25-4",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/4",
+      "localId": "4",
+      "name": "Palkia"
+    },
+    {
+      "id": "cel25-5",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/5",
+      "localId": "5",
+      "name": "Pikachu"
+    },
+    {
+      "id": "cel25-6",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/6",
+      "localId": "6",
+      "name": "Flying Pikachu V"
+    },
+    {
+      "id": "cel25-7",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/7",
+      "localId": "7",
+      "name": "Flying Pikachu VMAX"
+    },
+    {
+      "id": "cel25-8",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/8",
+      "localId": "8",
+      "name": "Surfing Pikachu V"
+    },
+    {
+      "id": "cel25-8A",
+      "localId": "8A",
+      "name": "Dark Gyarados"
+    },
+    {
+      "id": "cel25-9A",
+      "localId": "9A",
+      "name": "Team Magma's Groudon"
+    },
+    {
+      "id": "cel25-9",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/9",
+      "localId": "9",
+      "name": "Surfing Pikachu VMAX"
+    },
+    {
+      "id": "cel25-10",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/10",
+      "localId": "10",
+      "name": "Zekrom"
+    },
+    {
+      "id": "cel25-11",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/11",
+      "localId": "11",
+      "name": "Mew"
+    },
+    {
+      "id": "cel25-12",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/12",
+      "localId": "12",
+      "name": "Xerneas"
+    },
+    {
+      "id": "cel25-13",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/13",
+      "localId": "13",
+      "name": "Cosmog"
+    },
+    {
+      "id": "cel25-14",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/14",
+      "localId": "14",
+      "name": "Cosmoem"
+    },
+    {
+      "id": "cel25-15A2",
+      "localId": "15A2",
+      "name": "Here Comes Team Rocket!"
+    },
+    {
+      "id": "cel25-15A4",
+      "localId": "15A4",
+      "name": "Claydol"
+    },
+    {
+      "id": "cel25-15",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/15",
+      "localId": "15",
+      "name": "Lunala"
+    },
+    {
+      "id": "cel25-15A3",
+      "localId": "15A3",
+      "name": "Rocket's Zapdos"
+    },
+    {
+      "id": "cel25-15A1",
+      "localId": "15A1",
+      "name": "Venusaur"
+    },
+    {
+      "id": "cel25-16",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/16",
+      "localId": "16",
+      "name": "Zacian V"
+    },
+    {
+      "id": "cel25-17",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/17",
+      "localId": "17",
+      "name": "Groudon"
+    },
+    {
+      "id": "cel25-17A",
+      "localId": "17A",
+      "name": "Umbreon Star"
+    },
+    {
+      "id": "cel25-18",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/18",
+      "localId": "18",
+      "name": "Zamazenta V"
+    },
+    {
+      "id": "cel25-19",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/19",
+      "localId": "19",
+      "name": "Yveltal"
+    },
+    {
+      "id": "cel25-20",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/20",
+      "localId": "20",
+      "name": "Dialga"
+    },
+    {
+      "id": "cel25-20A",
+      "localId": "20A",
+      "name": "Cleffa"
+    },
+    {
+      "id": "cel25-21",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/21",
+      "localId": "21",
+      "name": "Solgaleo"
+    },
+    {
+      "id": "cel25-22",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/22",
+      "localId": "22",
+      "name": "Lugia"
+    },
+    {
+      "id": "cel25-23",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/23",
+      "localId": "23",
+      "name": "Professor's Research (Professor Oak)"
+    },
+    {
+      "id": "cel25-24",
+      "image": "https://assets.tcgdex.net/en/swsh/cel25/24",
+      "localId": "24",
+      "name": "Professor's Research (Professor Oak)"
+    },
+    {
+      "id": "cel25-24A",
+      "localId": "24A",
+      "name": "_____'s Pikachu"
+    },
+    {
+      "id": "cel25-25",
+      "localId": "25",
+      "name": "Mew"
+    },
+    {
+      "id": "cel25-54A",
+      "localId": "54A",
+      "name": "Mewtwo EX"
+    },
+    {
+      "id": "cel25-60A",
+      "localId": "60A",
+      "name": "Tapu Lele GX"
+    },
+    {
+      "id": "cel25-66A",
+      "localId": "66A",
+      "name": "Shining Magikarp"
+    },
+    {
+      "id": "cel25-73A",
+      "localId": "73A",
+      "name": "Imposter Professor Oak"
+    },
+    {
+      "id": "cel25-76A",
+      "localId": "76A",
+      "name": "M Rayquaza EX"
+    },
+    {
+      "id": "cel25-86A",
+      "localId": "86A",
+      "name": "Rocket's Admin."
+    },
+    {
+      "id": "cel25-88A",
+      "localId": "88A",
+      "name": "Mew ex"
+    },
+    {
+      "id": "cel25-93A",
+      "localId": "93A",
+      "name": "Gardevoir ex"
+    },
+    {
+      "id": "cel25-97A",
+      "localId": "97A",
+      "name": "Xerneas EX"
+    },
+    {
+      "id": "cel25-107A",
+      "localId": "107A",
+      "name": "Donphan"
+    },
+    {
+      "id": "cel25-109A",
+      "localId": "109A",
+      "name": "Luxray GL LV.X"
+    },
+    {
+      "id": "cel25-113A",
+      "localId": "113A",
+      "name": "Reshiram"
+    },
+    {
+      "id": "cel25-114A",
+      "localId": "114A",
+      "name": "Zekrom"
+    },
+    {
+      "id": "cel25-145A",
+      "localId": "145A",
+      "name": "Garchomp C LV.X"
+    }
+  ],
+  "id": "cel25",
+  "legal": {
+    "expanded": true,
+    "standard": false
+  },
+  "logo": "https://assets.tcgdex.net/en/swsh/cel25/logo",
+  "name": "Celebrations",
+  "releaseDate": "2021-10-08",
+  "serie": {
+    "id": "swsh",
+    "name": "Sword & Shield"
+  },
+  "symbol": "https://assets.tcgdex.net/univ/swsh/cel25/symbol",
+  "tcgOnline": "CEL",
+  "abbreviation": {
+    "official": "CEL"
+  }
+}

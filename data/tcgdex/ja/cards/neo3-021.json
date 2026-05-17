@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "neo3-021",
+  "localId": "021",
+  "name": "suicune",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 57,
+      "total": 57
+    },
+    "id": "neo3",
+    "name": "めざめる伝説",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo3/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    245
+  ],
+  "hp": 70,
+  "types": [
+    "Water"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "name": "クリスタルボディ",
+      "effect": "Suicuneに対して行われた損害以外の相手の攻撃のすべての影響を防ぎます。 Suicuneが眠っている、混乱し、麻痺している間、このパワーは機能しなくなります。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Water"
+      ],
+      "name": "オーロラの波",
+      "effect": "2つのコインをフリップします。両方がヘッドである場合、防御するポケモンは現在麻痺しています。ヘッドが1つだけである場合、防御ポケモンは今眠っています。",
+      "damage": 30
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-113",
+  "illustrator": "Taiga Kayama",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/113",
+  "localId": "113",
+  "name": "ラッキー",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    113
+  ],
+  "hp": 110,
+  "types": [
+    "Colorless"
+  ],
+  "description": "傷ついた ポケモンや 人がいると 栄養満点の タマゴを産み 分け与える 優しい ポケモン。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ラッキーボーナス",
+      "effect": "自分の番に、ウラになっている自分のサイドからこのカードをとったとき、自分のベンチに空きがあるなら、手札に加える前に使える。このポケモンを自分のベンチに出す。その後、コインを1回投げオモテなら、さらにサイドを1枚とる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ひっぱたく",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719566,
+      "avg": 1.07,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.25,
+      "avg7": 0.19,
+      "avg30": 1.03,
+      "avg-holo": 1.76,
+      "low-holo": 0.05,
+      "trend-holo": 1.5,
+      "avg1-holo": 0.99,
+      "avg7-holo": 1.21,
+      "avg30-holo": 1.46
+    },
+    "tcgplayer": null
+  }
+}

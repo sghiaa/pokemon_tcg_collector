@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "M1S-044",
+  "illustrator": "toi8",
+  "localId": "044",
+  "name": "バネブー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1S",
+    "name": "メガシンフォニア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    325
+  ],
+  "hp": 70,
+  "types": [
+    "Psychic"
+  ],
+  "description": "跳ねていないと死んでしまう。頭に乗せている真珠がサイコパワーを増幅させるのだ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "トリプルスピン",
+      "effect": "コインを3回投げ、オモテの数×10ダメージ。",
+      "damage": "10×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.752Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

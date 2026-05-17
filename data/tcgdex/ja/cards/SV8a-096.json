@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-096",
+  "illustrator": "Yuu Nishida",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/096",
+  "localId": "096",
+  "name": "ゾロア",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    570
+  ],
+  "hp": 70,
+  "types": [
+    "Darkness"
+  ],
+  "description": "人や ほかの ポケモンに 化ける。 自分の 正体を 隠すことで 危険から 身を 守っているのだ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ふむ",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "ダブルひっかき",
+      "effect": "コインを2回投げ、オモテの数×20ダメージ。",
+      "damage": "20×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

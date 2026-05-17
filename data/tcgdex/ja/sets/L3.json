@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 70,
+    "reverse": 0,
+    "total": 70
+  },
+  "cards": [],
+  "id": "L3",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "頂上大激突",
+  "releaseDate": "2010-07-08",
+  "serie": {
+    "id": "L",
+    "name": "LEGEND"
+  }
+}

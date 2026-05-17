@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "PCG1-056",
+  "localId": "056",
+  "name": "ニドキング",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 82,
+      "total": 82
+    },
+    "id": "PCG1",
+    "name": "伝説の飛翔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    34
+  ],
+  "hp": 120,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "パワー遺伝子",
+      "effect": "Nidokingが機能している限り、Nidoran F、Nidorina、Nidoqueen、Nidoran M、およびNidorinoによる攻撃は、Pokã©Monにさらに10ダメージを与えます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "地球毒",
+      "effect": "防衛ポケモンにダメージカウンターがすでにある場合、防御ポケモンは現在毒されています。",
+      "damage": 40
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "バウンドクラッシュ",
+      "effect": "対戦相手のポケモンを1つ選択します。この攻撃は、そのポケモンに60のダメージを与えます。 （ベンチ付きポケモンに衰弱と抵抗を適用しないでください。）Nidkingは、次のターン中にBound Crushを使用できません。"
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.015Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

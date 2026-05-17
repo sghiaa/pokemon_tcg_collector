@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV3-111",
+  "illustrator": "Akira Komayama",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3/111",
+  "localId": "111",
+  "name": "イルカマン",
+  "set": {
+    "cardCount": {
+      "official": 108,
+      "total": 141
+    },
+    "id": "SV3",
+    "name": "黒炎の支配者"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    964
+  ],
+  "hp": 150,
+  "types": [
+    "Water"
+  ],
+  "description": "太古の 遺伝子が 覚醒。 片ヒレで クルーズ船を 軽々 持ち上げる 怪力の 持ち主。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "ジェットパンチ",
+      "effect": "相手のベンチポケモン1匹にも、30ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Water",
+        "Water"
+      ],
+      "name": "ジャスティスキック",
+      "effect": "この番、このポケモンがベンチからバトル場に出ていないなら、このワザは失敗。",
+      "damage": 210
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.645Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

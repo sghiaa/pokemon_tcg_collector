@@ -1,0 +1,109 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-040",
+  "illustrator": "Mousho",
+  "localId": "040",
+  "name": "ゴチルゼル",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": true,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "pokeball",
+      "variantId": "3739bbtj3i910y5ynn9xc6ryf"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "masterball",
+      "variantId": "2asus05yghmpd1ud1sdmlq3as4e"
+    }
+  ],
+  "dexId": [
+    576
+  ],
+  "hp": 150,
+  "types": [
+    "Psychic"
+  ],
+  "evolveFrom": "ゴチミル",
+  "description": "強力な サイコパワーの 影響で ゴチルゼルの 周囲の 空間が ねじれ 何万光年も 遠くの 星空が 映る。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ねじれたみらい",
+      "effect": "このポケモンがバトル場にいるなら、自分の番に1回使える。相手は相手自身の手札をすべて山札にもどして切る。その後、相手は山札を3枚引く。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "シンクロショット",
+      "effect": "自分の手札と相手の手札が同じ枚数なら、90ダメージ追加。",
+      "damage": "90+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "x2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.240Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829042,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.06,
+      "avg1": 0.3,
+      "avg7": 0.05,
+      "avg30": 0.04,
+      "avg-holo": 0.77,
+      "low-holo": 0.05,
+      "trend-holo": 1.09,
+      "avg1-holo": 1.14,
+      "avg7-holo": 1.11,
+      "avg30-holo": 0.66
+    },
+    "tcgplayer": null
+  }
+}

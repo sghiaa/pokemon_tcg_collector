@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-070",
+  "illustrator": "Shiburingaru",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/070",
+  "localId": "070",
+  "name": "ペンドラー",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    545
+  ],
+  "hp": 170,
+  "types": [
+    "Darkness"
+  ],
+  "description": "首のツメで 獲物を つかむと そのまま 地面に 叩きつけ 毒のトゲを 突きたてるぞ。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "ひどうなひとさし",
+      "effect": "相手のバトルポケモンの残りHPが「10」になるように、ダメカンをのせる。"
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ヘドロばくだん",
+      "damage": 160
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

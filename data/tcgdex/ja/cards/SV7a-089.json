@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "SV7a-089",
+  "illustrator": "Yuriko Akase",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7a/089",
+  "localId": "089",
+  "name": "アローラ ナッシーex",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 64,
+      "total": 94
+    },
+    "id": "SV7a",
+    "name": "楽園ドラゴーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 300,
+  "types": [
+    "Dragon"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Water"
+      ],
+      "name": "トロピカルフィーバー",
+      "effect": "自分の手札から基本エネルギーを好きなだけ選び、自分のポケモンに好きなようにつける。",
+      "damage": 150
+    },
+    {
+      "cost": [
+        "Grass",
+        "Water",
+        "Fighting"
+      ],
+      "name": "ブンブンスフェーン",
+      "effect": "コインを1回投げオモテなら、相手のバトル場のたねポケモンをきぜつさせる。ウラなら、相手のベンチのたねポケモンを1匹選び、きぜつさせる。"
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.882Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

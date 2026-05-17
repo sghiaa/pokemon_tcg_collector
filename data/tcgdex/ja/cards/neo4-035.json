@@ -1,0 +1,57 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-035",
+  "localId": "035",
+  "name": "暗いオマニテ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    138
+  ],
+  "hp": 40,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "ウォーターキャノン",
+      "effect": "対戦相手のポケモンを1つ選択します。この攻撃は、ダークオマニテに取り付けられた各水エネルギーカードに対して10ダメージを与えます。衰弱と抵抗を適用しないでください。この方法で30以上のダメージを与えることはできません。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-052",
+  "localId": "052",
+  "name": "サブリナのジンクス",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    124
+  ],
+  "hp": 60,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "手伝います",
+      "effect": "対戦相手のポケモンを1つ選択します。そのポケモンから数のダメージカウンターを削除し、その多くのカードを描きます。"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "ハグ",
+      "effect": "コインをひっくり返します。頭の場合、防衛ポケモンは相手の次のターン中に退却することはできません。",
+      "damage": 20
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.198Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

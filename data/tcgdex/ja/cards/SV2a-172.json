@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-172",
+  "illustrator": "Teeziro",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/172",
+  "localId": "172",
+  "name": "キャタピー",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    10
+  ],
+  "hp": 50,
+  "types": [
+    "Grass"
+  ],
+  "description": "脚は 短いが 吸盤に なっているので 坂でも 壁でも くたびれることなく 進んでいく。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "はっぱをたべる",
+      "effect": "相手のバトルポケモンがポケモンなら、30ダメージ追加。",
+      "damage": "10+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719452,
+      "avg": 0.07,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.03,
+      "avg7": 0.09,
+      "avg30": 0.15,
+      "avg-holo": 3.38,
+      "low-holo": 0.15,
+      "trend-holo": 5.97,
+      "avg1-holo": 0.49,
+      "avg7-holo": 5.03,
+      "avg30-holo": 3.17
+    },
+    "tcgplayer": null
+  }
+}

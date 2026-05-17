@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 32,
+    "reverse": 0,
+    "total": 32
+  },
+  "cards": [],
+  "id": "CP3",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "ポケキュンコレクション",
+  "releaseDate": "2016-01-29",
+  "serie": {
+    "id": "XYb",
+    "name": "XY BREAK"
+  }
+}

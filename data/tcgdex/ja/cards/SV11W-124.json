@@ -1,0 +1,88 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-124",
+  "illustrator": "Shinya Komatsu",
+  "localId": "124",
+  "name": "プルリル",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    592
+  ],
+  "hp": 80,
+  "types": [
+    "Psychic"
+  ],
+  "description": "薄い ベールのような 腕で 相手の 体を 縛りつけたまま 海の 底へ 沈んでいくのだ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "うみのかげ",
+      "effect": "次の相手の番、相手は手札からグッズを出して使えない。",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "x2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829483,
+      "avg": 4.84,
+      "low": 3.4,
+      "trend": 5.29,
+      "avg1": 4,
+      "avg7": 4.99,
+      "avg30": 4.99,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

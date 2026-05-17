@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "PCG7-032",
+  "localId": "032",
+  "name": "シャルデド（デルタ種）",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 52,
+      "total": 52
+    },
+    "id": "PCG7",
+    "name": "ホロンの幻影"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    319
+  ],
+  "hp": 70,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "脇にブラシをかけます",
+      "effect": "SharpedoにHolon Energy Cardsが接続されている場合は、見ても捨てずに相手の手から1枚のカードを選択してください。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "迅速なターン",
+      "effect": "防御ポケモンに抵抗がある場合、この攻撃は50のダメージと30のダメージを与えます。"
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.698Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

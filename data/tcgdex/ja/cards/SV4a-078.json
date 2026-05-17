@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-078",
+  "illustrator": "Teeziro",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/078",
+  "localId": "078",
+  "name": "ネイティ",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    177
+  ],
+  "hp": 50,
+  "types": [
+    "Psychic"
+  ],
+  "description": "羽が 育ちきって おらず 飛び跳ねるようにして 移動する。 いつも なにかを 見つめている。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "さんれんづき",
+      "effect": "コインを3回投げ、オモテの数×10ダメージ。",
+      "damage": "10×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.480Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

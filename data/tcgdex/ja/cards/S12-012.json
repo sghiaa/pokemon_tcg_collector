@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "S12-012",
+  "illustrator": "GOSSAN",
+  "image": "https://assets.tcgdex.net/ja/S/S12/012",
+  "localId": "012",
+  "name": "ビクティニ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    494
+  ],
+  "hp": 70,
+  "types": [
+    "Fire"
+  ],
+  "description": "ビクティニが 無限に 生み出す エネルギーを 分け与えてもらうと 全身に パワーが あふれ出す。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "アシストフレイム",
+      "effect": "自分のトラッシュからエネルギーを2枚まで選び、自分のポケモンに好きなようにつける。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire"
+      ],
+      "name": "ほのお",
+      "damage": 40
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 680151,
+      "avg": 0.05,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.26,
+      "avg7": 0.05,
+      "avg30": 0.03,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

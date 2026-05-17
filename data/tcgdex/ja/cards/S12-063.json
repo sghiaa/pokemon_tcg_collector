@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "S12-063",
+  "illustrator": "miki kudo",
+  "image": "https://assets.tcgdex.net/ja/S/S12/063",
+  "localId": "063",
+  "name": "ガラル ニャース",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    52
+  ],
+  "hp": 70,
+  "types": [
+    "Metal"
+  ],
+  "description": "戦闘的な 海洋民族と 暮らすうちに 鍛えられ 体の あちこちが 黒鉄に 変化した。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Metal"
+      ],
+      "name": "ツメをだす",
+      "effect": "コインを1回投げオモテなら、20ダメージ追加。",
+      "damage": "10＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "－30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

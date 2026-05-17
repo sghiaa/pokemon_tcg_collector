@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "neo2-010",
+  "localId": "010",
+  "name": "beedrill",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 56,
+      "total": 57
+    },
+    "id": "neo2",
+    "name": "遺跡をこえて...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo2/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    15
+  ],
+  "hp": 80,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "トリプルポイズン",
+      "effect": "コインをひっくり返します。頭の場合、防御ポケモンは現在毒されています。対戦相手は、各プレイヤーのターン後に1つではなく、3つのダメージカウンターを置くようになりました（すでに毒されていたとしても）。",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Colorless"
+      ],
+      "name": "ピンミサイル",
+      "effect": "4コインをひっくり返します。この攻撃は、ヘッド数の20倍のダメージを与えます。"
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

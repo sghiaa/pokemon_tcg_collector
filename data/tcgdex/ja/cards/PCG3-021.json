@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "PCG3-021",
+  "localId": "021",
+  "name": "暗い猟犬",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 84,
+      "total": 85
+    },
+    "id": "PCG3",
+    "name": "ロケット団の逆襲"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    229
+  ],
+  "hp": 70,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "シェイクダウン",
+      "effect": "見ても捨てずに相手の手からカードを選択してください。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Fire",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "暗い火",
+      "effect": "ダークハウンドームに取り付けられた火のエネルギーまたは闇のエネルギーを捨てることができます。そうした場合、この攻撃は40ダメージに加えて20ダメージを与えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.234Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

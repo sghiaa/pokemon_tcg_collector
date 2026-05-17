@@ -1,0 +1,100 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-065",
+  "illustrator": "Amelicart",
+  "localId": "065",
+  "name": "ギアル",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": true,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "pokeball",
+      "variantId": "3739bbtj3i910y5ynn9xc6ryf"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "masterball",
+      "variantId": "2asus05yghmpd1ud1sdmlq3as4e"
+    }
+  ],
+  "dexId": [
+    599
+  ],
+  "hp": 60,
+  "types": [
+    "Metal"
+  ],
+  "description": "２つの 体は 組み合わせが 決まっている。 別の 体とは かみ合わずに 離れてしまう。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Metal"
+      ],
+      "name": "かたいギア",
+      "effect": "次の相手の番、このポケモンが受けるワザのダメージは「-10」される。",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "x2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829068,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.02,
+      "avg30": 0.03,
+      "avg-holo": 0.17,
+      "low-holo": 0.02,
+      "trend-holo": 0.14,
+      "avg1-holo": 0.25,
+      "avg7-holo": 0.17,
+      "avg30-holo": 0.18
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-336",
+  "illustrator": "Saki Hayashiro",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/336",
+  "localId": "336",
+  "name": "プクリンex",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 250,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ふくらむボディ",
+      "effect": "このポケモンに特殊エネルギーがついているなら、このポケモンの最大HPは「＋100」される。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "フレンドタックル",
+      "effect": "この番、手札からサポートを出して使っていたなら、90ダメージ追加。",
+      "damage": "90+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.481Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

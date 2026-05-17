@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "M1S-014",
+  "illustrator": "Gemi",
+  "localId": "014",
+  "name": "イーユイ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1S",
+    "name": "メガシンフォニア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    1004
+  ],
+  "hp": 110,
+  "types": [
+    "Fire"
+  ],
+  "description": "３０００度の炎を操る。岩や砂利を溶かして作ったマグマの海をゆうゆうと泳ぐ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "やけつくだいち",
+      "effect": "場に出ている相手のスタジアムをトラッシュする。トラッシュした場合、次の相手の番、相手は手札からスタジアムを出せない。",
+      "damage": 40
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.751Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

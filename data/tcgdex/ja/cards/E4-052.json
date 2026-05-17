@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "E4-052",
+  "localId": "052",
+  "name": "Poliwrath",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 88,
+      "total": 91
+    },
+    "id": "E4",
+    "name": "裂けた大地"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    62
+  ],
+  "hp": 110,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "奇妙ならせん",
+      "effect": "ターン中（攻撃の前に）一度、PoliwrathがアクティブなPokmonである場合、PoliWrathに取り付けられた基本的なエネルギーカードを破棄することができます。もしそうなら、防御するポクモンは今混乱しています。 Poliwrathが特別な状態の影響を受けている場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "スパイラルパンチ",
+      "effect": "尾がなくなるまでコインをひっくり返します。この攻撃は、40のダメージに加えて、ヘッドごとに20のダメージを与えます。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.664Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

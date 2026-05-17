@@ -1,0 +1,96 @@
+{
+  "category": "Pokemon",
+  "id": "SV9a-064",
+  "illustrator": "Ayako Ozaki",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9a/064",
+  "localId": "064",
+  "name": "ヤンヤンマ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "SV9a",
+    "name": "熱風のアリーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    193
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "description": "翅を 高速で はためかせて 空中で 停止 しながら 自分の 縄張りを 見張っている。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ふきとばし",
+      "effect": "相手のバトルポケモンをベンチポケモンと入れ替える。［バトル場に出すポケモンは相手が選ぶ。］"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "するどいはね",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.753Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 778391,
+      "avg": 0.49,
+      "low": 0.58,
+      "trend": 0.83,
+      "avg1": 0.2,
+      "avg7": 0.86,
+      "avg30": 1.08,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "category": "Pokemon",
+  "id": "E2-068",
+  "localId": "068",
+  "name": "Umbreon -068/092",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 92,
+      "total": 92
+    },
+    "id": "E2",
+    "name": "地図にない町"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    197
+  ],
+  "hp": 80,
+  "types": [
+    "Darkness"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "name": "ダークムーン",
+      "effect": "Umbreonがあなたのアクティブなポクモンであり、それに闇のエネルギーが付いている限り、ターン<em>の間に（攻撃の前に）</em> </em>になると、相手の手を見ることができます。それから、Umbreonに取り付けられた暗闇のエネルギーの数まで多くのカードを選択し、それらを相手のデッキにシャッフルします。その後、相手は自分のデッキから同じ数のカードを描きます。 Umbreonが特別な状態の影響を受けている場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "シャドウバインド",
+      "effect": "防御するポケモンは、相手の次のターン中に退却することはできません。",
+      "damage": 30
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

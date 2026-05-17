@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-200",
+  "illustrator": "Jiro Sasumo",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/200",
+  "localId": "200",
+  "name": "リーフィアex",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 270,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "あおばのあらし",
+      "effect": "相手のポケモン全員についているエネルギーの数×60ダメージ。",
+      "damage": "60×"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Fire",
+        "Water"
+      ],
+      "name": "モスアゲート",
+      "effect": "自分のベンチポケモン全員のHPを、それぞれ「100」回復する。",
+      "damage": 230
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

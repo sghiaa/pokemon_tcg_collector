@@ -1,0 +1,95 @@
+{
+  "category": "Pokemon",
+  "id": "M1L-076",
+  "illustrator": "5ban Graphics",
+  "localId": "076",
+  "name": "メガフシギバナex",
+  "rarity": "Ultra Rare",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1L",
+    "name": "メガブレイブ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    3
+  ],
+  "hp": 380,
+  "types": [
+    "Grass"
+  ],
+  "evolveFrom": "フシギソウ",
+  "description": "",
+  "stage": "Stage2",
+  "suffix": "EX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ソーラートランス",
+      "effect": "自分の番に何回でも使える。自分の場のポケモンについている「基本エネルギー」を1個選び、自分の別のポケモンにつけ替える。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Grass",
+        "Grass"
+      ],
+      "name": "ジャングルダンプ",
+      "effect": "このポケモンのHPを「30」回復する。",
+      "damage": 240
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 4,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 840371,
+      "avg": 7.56,
+      "low": 3.99,
+      "trend": 6.89,
+      "avg1": 7.5,
+      "avg7": 7.19,
+      "avg30": 7.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

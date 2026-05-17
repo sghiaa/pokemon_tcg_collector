@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "S9-015",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/S/S9/015",
+  "localId": "015",
+  "name": "リザードンVSTAR",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 127
+    },
+    "id": "S9",
+    "name": "スターバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 280,
+  "types": [
+    "Fire"
+  ],
+  "stage": "VMAX",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Colorless"
+      ],
+      "name": "ばくれつファイヤー",
+      "effect": "このポケモンにダメカンがのっているなら、100ダメージ追加。",
+      "damage": "130＋"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Fire",
+        "Colorless"
+      ],
+      "name": "スターブレイズ",
+      "effect": "このポケモンについているエネルギーを2個選び、トラッシュする。［対戦中、自分はVSTARパワーを1回しか使えない。］",
+      "damage": 320
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.288Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 605866,
+      "avg": 2.23,
+      "low": 1,
+      "trend": 2.37,
+      "avg1": 2.41,
+      "avg7": 2.25,
+      "avg30": 2.22,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

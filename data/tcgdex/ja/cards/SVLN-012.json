@@ -1,0 +1,42 @@
+{
+  "category": "Trainer",
+  "id": "SVLN-012",
+  "illustrator": "Ayaka Yoshida",
+  "image": "https://assets.tcgdex.net/ja/SV/SVLN/012",
+  "localId": "012",
+  "name": "テラスタルオーブ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 22,
+      "total": 22
+    },
+    "id": "SVLN",
+    "name": "スターターセット テラスタイプ：ステラ ニンフィアex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "自分の山札から「テラスタル」のポケモンを1枚選び、相手に見せて、手札に加える。そして山札を切る。",
+  "trainerType": "Item",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:45.198Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

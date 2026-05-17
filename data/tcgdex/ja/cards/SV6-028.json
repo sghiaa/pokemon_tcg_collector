@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-028",
+  "illustrator": "Gapao",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/028",
+  "localId": "028",
+  "name": "ルージュラ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    124
+  ],
+  "hp": 90,
+  "types": [
+    "Water"
+  ],
+  "description": "ガラルの とある 地域では 氷の 女王と 呼んで ルージュラを 恐れ崇めていた。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "おさそいキッス",
+      "effect": "自分の山札からたねポケモンを1枚選び、ベンチに出す。そして山札を切る。その後、このポケモンについているエネルギーを1個選び、新しく出したポケモンにつけ替える。"
+    },
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "スノーアイス",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

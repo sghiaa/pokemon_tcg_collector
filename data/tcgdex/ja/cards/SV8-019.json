@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV8-019",
+  "illustrator": "akagi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8/019",
+  "localId": "019",
+  "name": "ラウドボーン",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "SV8",
+    "name": "超電ブレイカー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    911
+  ],
+  "hp": 180,
+  "types": [
+    "Fire"
+  ],
+  "description": "優しい 歌声は 聴いた者の 魂を 癒す。 ３０００度の 炎で 敵を 焼き尽くす。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "てんねん",
+      "effect": "このポケモンは、相手のポケモンが使うワザの効果を受けない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "フレアリサイタル",
+      "effect": "おたがいのベンチポケモンの数×20ダメージ追加。",
+      "damage": "60+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.567Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

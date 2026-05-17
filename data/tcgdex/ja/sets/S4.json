@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 100,
+    "reverse": 0,
+    "total": 100
+  },
+  "cards": [],
+  "id": "S4",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "仰天のボルテッカー",
+  "releaseDate": "2020-09-18",
+  "serie": {
+    "id": "S",
+    "name": "剣と盾"
+  }
+}

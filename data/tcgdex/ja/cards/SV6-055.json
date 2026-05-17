@@ -1,0 +1,81 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-055",
+  "illustrator": "kodama",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/055",
+  "localId": "055",
+  "name": "マシマシラ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    1015
+  ],
+  "hp": 110,
+  "types": [
+    "Psychic"
+  ],
+  "description": "安全な 場所から 強烈な めまいを 引き起こす 念力を 放って 敵を 翻弄する。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "アドレナブレイン",
+      "effect": "このポケモンにエネルギーがついているなら、自分の番に1回使える。自分の場のポケモン1匹にのっているダメカンを3個まで選び、相手の場のポケモン1匹にのせ替える。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "サイコトリップ",
+      "effect": "相手のバトルポケモンをこんらんにする。",
+      "damage": 60
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

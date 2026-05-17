@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-158",
+  "illustrator": "tono",
+  "localId": "158",
+  "name": "チラチーノ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    573
+  ],
+  "hp": 100,
+  "types": [
+    "Colorless"
+  ],
+  "evolveFrom": "チラーミィ",
+  "description": "白い 体毛は 特別な 脂で コーティングされているので 敵の 攻撃を 受け流すのだ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ともだちのわ",
+      "effect": "自分のベンチポケモンの数×20ダメージ追加。",
+      "damage": "20+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829417,
+      "avg": 5.46,
+      "low": 3,
+      "trend": 5.53,
+      "avg1": 5.53,
+      "avg7": 5.54,
+      "avg30": 5.52,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

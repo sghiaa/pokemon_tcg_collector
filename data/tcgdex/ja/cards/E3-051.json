@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "E3-051",
+  "localId": "051",
+  "name": "exeggutor",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 87,
+      "total": 90
+    },
+    "id": "E3",
+    "name": "海からの風"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    103
+  ],
+  "hp": 80,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "大きな卵の幅",
+      "effect": "exeggutorに取り付けられたエネルギーの量に等しい多数のコインをひっくり返します。この攻撃は、ヘッド数の20倍のダメージを与えます。"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "横卵の幅",
+      "effect": "すべてのベンチポケモンに取り付けられたエネルギーの量に等しい多数のコインをひっくり返します。この攻撃は、30のダメージに加えて、各ヘッドに対してさらに10ダメージを与えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.588Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG4-022",
+  "localId": "022",
+  "name": "ダークゴルダック",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 65,
+      "total": 65
+    },
+    "id": "PMCG4",
+    "name": "ロケット団"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    55
+  ],
+  "hp": 60,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "第三の目",
+      "effect": "最大3枚のカードを作成するために、Dark Golduckに取り付けられた1つのエネルギーカードを捨てます。"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "Super Psy",
+      "damage": 50
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.724Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

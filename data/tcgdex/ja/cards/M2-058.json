@@ -1,0 +1,99 @@
+{
+  "category": "Pokemon",
+  "id": "M2-058",
+  "illustrator": "5ban Graphics",
+  "localId": "058",
+  "name": "エンペルトex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 116
+    },
+    "id": "M2",
+    "name": "インフェルノX"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    395
+  ],
+  "hp": 320,
+  "types": [
+    "Metal"
+  ],
+  "evolveFrom": "ポッタイシ",
+  "description": "",
+  "stage": "Stage2",
+  "suffix": "EX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "こうていのかまえ",
+      "effect": "このポケモンは、相手のポケモンが使うワザの効果を受けない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Metal",
+        "Metal",
+        "Colorless"
+      ],
+      "name": "アイアンフェザー",
+      "effect": "次の相手の番、このポケモンが受けるワザのダメージは「-60」される。",
+      "damage": 210
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "x2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.935Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 850565,
+      "avg": 0.18,
+      "low": 0.02,
+      "trend": 0.2,
+      "avg1": 0.13,
+      "avg7": 0.22,
+      "avg30": 0.18,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "category": "Trainer",
+  "id": "SVK-026",
+  "illustrator": "AYUMI ODASHIMA",
+  "image": "https://assets.tcgdex.net/ja/SV/SVK/026",
+  "localId": "026",
+  "name": "森の封印石",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 44,
+      "total": 44
+    },
+    "id": "SVK",
+    "name": "デッキビルドBOX ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "このカードをつけている「ポケモンV」は、このVSTARパワーを使える。",
+  "trainerType": "Tool",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.050Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-080",
+  "localId": "080",
+  "name": "輝くカブトップ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    141
+  ],
+  "hp": 80,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Lightning"
+      ],
+      "name": "稲妻カット",
+      "effect": "コインをひっくり返します。頭の場合、この攻撃は30ダメージに加えて10ダメージを与え、相手のベンチポケモンのそれぞれに10ダメージを与えます。 （ベンチポケモンに衰弱と抵抗を適用しないでください。）尾の場合、この攻撃は30のダメージを与え、輝くカブトップはそれ自体に10ダメージを与えます。"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Water",
+        "Water"
+      ],
+      "name": "ウォータースラッシュ",
+      "effect": "50のダメージに加えて、輝くカブトップに付着した水エネルギーごとにさらに10ダメージを与えますが、この攻撃のエネルギーコストの支払いには使用されません。抵抗を適用しないでください。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.830Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

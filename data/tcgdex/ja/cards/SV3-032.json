@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "SV3-032",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3/032",
+  "localId": "032",
+  "name": "バンギラスex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 108,
+      "total": 141
+    },
+    "id": "SV3",
+    "name": "黒炎の支配者"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 340,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Stage2",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "やまとばし",
+      "effect": "自分の山札を上から2枚トラッシュする。",
+      "damage": 120
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting"
+      ],
+      "name": "トールランページ",
+      "effect": "自分のベンチポケモンにダメカンがのっているなら、100ダメージ追加。",
+      "damage": "150+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.645Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 723967,
+      "avg": 0.41,
+      "low": 0.05,
+      "trend": 0.26,
+      "avg1": 0.49,
+      "avg7": 0.42,
+      "avg30": 0.44,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-001",
+  "illustrator": "Miki Tanaka",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/001",
+  "localId": "001",
+  "name": "ナゾノクサ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    43
+  ],
+  "hp": 50,
+  "types": [
+    "Grass"
+  ],
+  "description": "月の光を 浴びて 動きだす。 夜のあいだに タネを あちこちに ばらまくため 歩きまわる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "ぶつかる",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.820Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 609710,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.09,
+      "avg7": 0.04,
+      "avg30": 0.05,
+      "avg-holo": 0.26,
+      "low-holo": 0.04,
+      "trend-holo": 0.39,
+      "avg1-holo": 0.5,
+      "avg7-holo": 0.34,
+      "avg30-holo": 0.39
+    },
+    "tcgplayer": null
+  }
+}

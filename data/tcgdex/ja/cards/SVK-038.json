@@ -1,0 +1,42 @@
+{
+  "category": "Trainer",
+  "id": "SVK-038",
+  "illustrator": "GIDORA",
+  "image": "https://assets.tcgdex.net/ja/SV/SVK/038",
+  "localId": "038",
+  "name": "ペパー",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 44,
+      "total": 44
+    },
+    "id": "SVK",
+    "name": "デッキビルドBOX ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "自分の山札から「グッズ」と「ポケモンのどうぐ」を1枚ずつ選び、相手に見せて、手札に加える。そして山札を切る。",
+  "trainerType": "Supporter",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.050Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

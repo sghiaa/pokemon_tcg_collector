@@ -1,0 +1,93 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-134",
+  "illustrator": "kirisAki",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/134",
+  "localId": "134",
+  "name": "シャワーズ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    134
+  ],
+  "hp": 130,
+  "types": [
+    "Water"
+  ],
+  "description": "水辺に 棲むが 尻尾には 魚のような ひれが 残っていて 人魚と 間違う 人もいる。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "スパイラルドレイン",
+      "effect": "このポケモンのHPを「30」回復する。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "とうしのうずしお",
+      "effect": "相手のバトルポケモンが「ポケモンex・V」なら、90ダメージ追加。",
+      "damage": "90+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719587,
+      "avg": 0.2,
+      "low": 0.02,
+      "trend": 0.42,
+      "avg1": 0.04,
+      "avg7": 0.28,
+      "avg30": 0.22,
+      "avg-holo": 19.62,
+      "low-holo": 0.05,
+      "trend-holo": 9.32,
+      "avg1-holo": 1.5,
+      "avg7-holo": 11.58,
+      "avg30-holo": 5.41
+    },
+    "tcgplayer": null
+  }
+}

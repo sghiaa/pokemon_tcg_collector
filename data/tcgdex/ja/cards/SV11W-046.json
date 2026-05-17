@@ -1,0 +1,101 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-046",
+  "illustrator": "Dsuke",
+  "localId": "046",
+  "name": "ダゲキ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": true,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "pokeball",
+      "variantId": "3739bbtj3i910y5ynn9xc6ryf"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "masterball",
+      "variantId": "2asus05yghmpd1ud1sdmlq3as4e"
+    }
+  ],
+  "dexId": [
+    539
+  ],
+  "hp": 110,
+  "types": [
+    "Fighting"
+  ],
+  "description": "ダゲキが 修業する 山から 大岩や 大木に こぶしを 打ちつける 音が 聞こえてくる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "ひじうち",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "ライジングチョップ",
+      "effect": "相手のバトルポケモンが「ポケモンex」でないなら、このワザは失敗。このワザのダメージは弱点・抵抗力を計算しない。",
+      "damage": 90
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "x2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.240Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829049,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.06,
+      "avg1": 0.02,
+      "avg7": 0.02,
+      "avg30": 0.04,
+      "avg-holo": 0.39,
+      "low-holo": 0.1,
+      "trend-holo": 0.34,
+      "avg1-holo": 0.25,
+      "avg7-holo": 0.27,
+      "avg30-holo": 0.37
+    },
+    "tcgplayer": null
+  }
+}

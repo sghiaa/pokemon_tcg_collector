@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "PCG6-039",
+  "localId": "039",
+  "name": "ドラゴナイト（デルタ種）",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG6",
+    "name": "ホロンの研究塔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    149
+  ],
+  "hp": 100,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "デルタ料金",
+      "effect": "ターン中に（攻撃の前に）、廃棄の山からベンチポカモンに1枚の稲妻エネルギーカードを取り付けることができます。ドラゴナイトが特別な状態の影響を受ける場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "敏ility性",
+      "effect": "コインをひっくり返します。頭の場合、対戦相手の次のターン中にドラゴナイトに行われたダメージを含む攻撃のすべての影響を防ぎます。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Metal",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "重い衝撃",
+      "damage": 70
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.315Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

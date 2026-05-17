@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV1V-051",
+  "illustrator": "Anesaki Dynamic",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1V/051",
+  "localId": "051",
+  "name": "コノヨザル",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1V",
+    "name": "バイオレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    979
+  ],
+  "hp": 140,
+  "types": [
+    "Fighting"
+  ],
+  "description": "心に 秘めた 怒りのパワーを こぶしに 込めて 叩きつけると 相手を 骨の髄から 砕く。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "ふんどのこぶし",
+      "effect": "相手がすでにとったサイドの枚数×70ダメージ。",
+      "damage": "70×"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting"
+      ],
+      "name": "ダイナマイトパンチ",
+      "effect": "このポケモンにも50ダメージ。",
+      "damage": 170
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.655Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

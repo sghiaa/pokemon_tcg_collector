@@ -1,0 +1,95 @@
+{
+  "category": "Pokemon",
+  "id": "M3-027",
+  "illustrator": "Taiga Kasai",
+  "localId": "027",
+  "name": "レントラー",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 117
+    },
+    "id": "M3",
+    "name": "ムニキスゼロ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    405
+  ],
+  "hp": 150,
+  "types": [
+    "Lightning"
+  ],
+  "evolveFrom": "ルクシオ",
+  "description": "レントラーの 透視能力は 危険な ものを 発見するとき とても 役に立つのだ。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "せめたてる",
+      "effect": "自分がすでにとったサイドの枚数×70ダメージ。",
+      "damage": "70x"
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ストロングボルト",
+      "effect": "このポケモンについているエネルギーを2個選び、トラッシュする。",
+      "damage": 200
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 0,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.975Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 867948,
+      "avg": 0.09,
+      "low": 0.02,
+      "trend": 0.11,
+      "avg1": 0.1,
+      "avg7": 0.12,
+      "avg30": 0.08,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

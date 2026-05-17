@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 87,
+    "reverse": 0,
+    "total": 87
+  },
+  "cards": [],
+  "id": "CP6",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "ポケットモンスターカードゲーム 拡張パック 20th Anniversary",
+  "releaseDate": "2016-09-16",
+  "serie": {
+    "id": "XYb",
+    "name": "XY BREAK"
+  }
+}

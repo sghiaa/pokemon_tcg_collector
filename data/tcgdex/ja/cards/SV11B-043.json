@@ -1,0 +1,108 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-043",
+  "illustrator": "Apios",
+  "localId": "043",
+  "name": "リグレー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": true,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "pokeball",
+      "variantId": "3739bbtj3i910y5ynn9xc6ryf"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "masterball",
+      "variantId": "2asus05yghmpd1ud1sdmlq3as4e"
+    }
+  ],
+  "dexId": [
+    605
+  ],
+  "hp": 60,
+  "types": [
+    "Psychic"
+  ],
+  "description": "強力な サイコパワーを 操る。 サイコパワーで 相手の 脳みそを 絞めつけて 頭痛を 起こさせる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "ちょっとずらす",
+      "effect": "相手の場のポケモンについているエネルギーを1個選び、相手の別のポケモンにつけ替える。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ビーム",
+      "damage": 40
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "x2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.240Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 828492,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.03,
+      "avg30": 0.03,
+      "avg-holo": 0.48,
+      "low-holo": 0.1,
+      "trend-holo": 1.15,
+      "avg1-holo": 0.65,
+      "avg7-holo": 1.07,
+      "avg30-holo": 0.6
+    },
+    "tcgplayer": null
+  }
+}

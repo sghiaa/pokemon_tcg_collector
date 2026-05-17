@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-062",
+  "illustrator": "Megumi Higuchi",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/062",
+  "localId": "062",
+  "name": "パンプジン",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    711
+  ],
+  "hp": 120,
+  "types": [
+    "Psychic"
+  ],
+  "description": "新月の 夜 玄関の ドアを パンプジンが ノックする。 開けた 人を あの世へ 連れて行くのだ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ひゃっきやこう",
+      "effect": "自分の山札を上から6枚オモテにする。その中にあるポケモンの数×60ダメージ。オモテにしたポケモンは山札にもどして切る。残りのカードはトラッシュする。",
+      "damage": "60×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "E",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687542,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.03,
+      "avg30": 0.04,
+      "avg-holo": 0.18,
+      "low-holo": 0.05,
+      "trend-holo": 0.33,
+      "avg1-holo": 0.18,
+      "avg7-holo": 0.48,
+      "avg30-holo": 0.6
+    },
+    "tcgplayer": null
+  }
+}

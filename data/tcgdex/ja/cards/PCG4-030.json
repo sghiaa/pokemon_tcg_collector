@@ -1,0 +1,80 @@
+{
+  "category": "Pokemon",
+  "id": "PCG4-030",
+  "localId": "030",
+  "name": "オクリリー",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "PCG4",
+    "name": "金の空、銀の海"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    224
+  ],
+  "hp": 80,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "スーパー吸引カップ",
+      "effect": "オクタイラがあなたのアクティブなポカモンである限り、あなたの相手のポカモンは退却することはできません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "立っている",
+      "effect": "オクリリーに取り付けられたエネルギーカードを廃棄します。次のターン中に、八典のパルスブラスト攻撃のベースダメージは120です。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "パルスブラスト",
+      "damage": 30
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.569Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

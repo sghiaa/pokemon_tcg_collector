@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "PCG2-064",
+  "localId": "064",
+  "name": "Salamence Ex",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 82,
+      "total": 82
+    },
+    "id": "PCG2",
+    "name": "蒼空の激突"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    373
+  ],
+  "hp": 160,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ドラゴンリフト",
+      "effect": "Pokã©Mon（Pokã©Mon-ExとBabyPokã©Monを除く）のリトリートコストは0です。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "炎ジェット",
+      "effect": "対戦相手のポケモンを1つ選択します。この攻撃は、そのポケモンに40のダメージを与えます。この攻撃の損傷は、脱力感や抵抗の影響を受けません。"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "明るい炎",
+      "effect": "Salamence Exに取り付けられた2つのエネルギーを捨てます。",
+      "damage": 120
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.015Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

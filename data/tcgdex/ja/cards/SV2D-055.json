@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV2D-055",
+  "illustrator": "Souichirou Gunjima",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2D/055",
+  "localId": "055",
+  "name": "タギングル",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2D",
+    "name": "クレイバースト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    945
+  ],
+  "hp": 90,
+  "types": [
+    "Darkness"
+  ],
+  "description": "エサによって 色が 変化する 毒の 唾液を 指に 塗して 森の 木々に 模様を 描く。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "どくえき",
+      "effect": "相手のバトルポケモンをどくにする。"
+    },
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "カラフルグラフィティ",
+      "effect": "自分の手札から基本エネルギーを好きなだけトラッシュし、トラッシュした基本エネルギーのタイプの数×40ダメージ。",
+      "damage": "40×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.255Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

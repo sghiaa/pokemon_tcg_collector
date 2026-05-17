@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-011",
+  "localId": "011",
+  "name": "ダークアリアドス",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    168
+  ],
+  "hp": 60,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "絡み合っています",
+      "effect": "対戦相手がベンチポケモンを持っている場合は、それらの1つを選択し、防御ポケモンで切り替えてから、コインをひっくり返します。頭の場合、新しい防御ポケモンが麻痺しています。"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Grass"
+      ],
+      "name": "毒バインド",
+      "effect": "防御ポケモンは現在中毒になっています。コインをひっくり返します。頭の場合、防衛ポケモンは相手の次のターンの終わりまで退却できず、攻撃、ポケモンパワー、またはトレーナーカードの効果がそのプレーヤーのアクティブなポケモンを変更する場合、その効果の一部は何もしません。",
+      "damage": 30
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.830Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

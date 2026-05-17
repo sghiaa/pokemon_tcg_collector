@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG3-005",
+  "localId": "005",
+  "name": "ゴルバット",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 48,
+      "total": 48
+    },
+    "id": "PMCG3",
+    "name": "化石の秘密"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    42
+  ],
+  "hp": 60,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "翼攻撃",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Colorless"
+      ],
+      "name": "リーチライフ",
+      "effect": "防御ポケモンに与えられた損傷に等しいGolbatから多くのダメージカウンターを削除します（脱力感と抵抗を適用した後）。 Golbatのダメージカウンターがそれよりも少ない場合は、それらすべてを削除します。",
+      "damage": 20
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.377Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-199",
+  "illustrator": "Yuu Nishida",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/199",
+  "localId": "199",
+  "name": "ミルタンク",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    241
+  ],
+  "hp": 110,
+  "types": [
+    "Colorless"
+  ],
+  "description": "栄養満点の ミルクを 出すことから 古くから 人間と ポケモンの 暮らしを 支えてきた。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ミラクルボディ",
+      "effect": "このポケモンは、相手の「ポケモンV」からワザのダメージを受けない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "けちらす",
+      "effect": "相手のベンチポケモンの数×20ダメージ追加。",
+      "damage": "10＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687681,
+      "avg": 0.06,
+      "low": 0.02,
+      "trend": 0.09,
+      "avg1": 0.1,
+      "avg7": 0.03,
+      "avg30": 0.08,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

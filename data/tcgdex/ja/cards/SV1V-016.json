@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV1V-016",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1V/016",
+  "localId": "016",
+  "name": "ウインディex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1V",
+    "name": "バイオレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 280,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Fire"
+      ],
+      "name": "いかりのツメ",
+      "effect": "このポケモンにのっているダメカンの数×10ダメージ追加。",
+      "damage": "30+"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Fire"
+      ],
+      "name": "ぐれんのほのお",
+      "effect": "このポケモンについているエネルギーを2個選び、トラッシュする。",
+      "damage": 250
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.654Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 693090,
+      "avg": 0.51,
+      "low": 0.12,
+      "trend": 0.43,
+      "avg1": 0.38,
+      "avg7": 0.48,
+      "avg30": 0.51,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

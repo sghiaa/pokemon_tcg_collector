@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "PCG7-008",
+  "localId": "008",
+  "name": "ギャラドススター（デルタ種）",
+  "rarity": "Shiny rare",
+  "set": {
+    "cardCount": {
+      "official": 52,
+      "total": 52
+    },
+    "id": "PCG7",
+    "name": "ホロンの幻影"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    130
+  ],
+  "hp": 80,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "らせん成長",
+      "effect": "尾がなくなるまでコインをひっくり返します。ヘッドごとに、廃棄パイルを検索して、基本的なエネルギーカードを調べ、Gyarados {{Star | This Pokemon}}に取り付けます。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Fire",
+        "Fire"
+      ],
+      "name": "全面的な爆発",
+      "effect": "1枚のカードが残るまで、デッキの上部からカードを捨てます。この攻撃は、この方法で廃棄したエネルギーカードごとに50のダメージと20のダメージを与えます。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.698Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

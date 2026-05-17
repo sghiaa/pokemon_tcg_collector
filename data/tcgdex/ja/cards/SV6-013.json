@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-013",
+  "illustrator": "Souichirou Gunjima",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/013",
+  "localId": "013",
+  "name": "チャデス",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    1012
+  ],
+  "hp": 40,
+  "types": [
+    "Grass"
+  ],
+  "description": "ヤバチャの リージョンフォームに 見えるが まったく 関係のない ポケモンと 最近 判明した。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "おちゃだし",
+      "effect": "自分のトラッシュから「基本エネルギー」を1枚選び、相手に見せて、手札に加える。"
+    },
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "ふいをつく",
+      "effect": "コインを1回投げウラなら、このワザは失敗。",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

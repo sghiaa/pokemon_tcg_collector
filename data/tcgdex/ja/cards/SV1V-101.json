@@ -1,0 +1,70 @@
+{
+  "category": "Pokemon",
+  "id": "SV1V-101",
+  "illustrator": "Miki Tanaka",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1V/101",
+  "localId": "101",
+  "name": "ワナイダーex",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1V",
+    "name": "バイオレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 260,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "トラップテリトリー",
+      "effect": "このポケモンがいるかぎり、相手のバトルポケモンのにげるためのエネルギーは、1個ぶん多くなる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "ワイヤーハング",
+      "effect": "相手のバトルポケモンのにげるためのエネルギーの数×30ダメージ追加。",
+      "damage": "90＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.655Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

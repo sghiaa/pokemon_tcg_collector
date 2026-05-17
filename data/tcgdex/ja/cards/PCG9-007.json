@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "PCG9-007",
+  "localId": "007",
+  "name": "エカン（デルタ種）",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 68,
+      "total": 68
+    },
+    "id": "PCG9",
+    "name": "さいはての攻防"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    23
+  ],
+  "hp": 50,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "噛む",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "テールスナップ",
+      "damage": 20
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.954Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

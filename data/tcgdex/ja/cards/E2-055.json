@@ -1,0 +1,78 @@
+{
+  "category": "Pokemon",
+  "id": "E2-055",
+  "localId": "055",
+  "name": "タイログ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 92,
+      "total": 92
+    },
+    "id": "E2",
+    "name": "地図にない町"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    236
+  ],
+  "hp": 30,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Baby",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "エネルギーパンチ",
+      "effect": "コインをひっくり返します。頭の場合は、防御ポケモンに取り付けられた特別なエネルギーカードを捨ててください。尾の場合、この攻撃は何もしません。",
+      "damage": 10
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

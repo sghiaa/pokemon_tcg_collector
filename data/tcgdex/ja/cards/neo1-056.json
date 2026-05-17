@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "neo1-056",
+  "localId": "056",
+  "name": "スニーエル",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "neo1",
+    "name": "金、銀、新世界へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo1/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    215
+  ],
+  "hp": 60,
+  "types": [
+    "Darkness"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "フューリースワイプ",
+      "effect": "3コインをフリップします。この攻撃は、ヘッド数の10倍のダメージを与えます。"
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Darkness"
+      ],
+      "name": "beatります",
+      "effect": "プレイ中のポケモンごとにコインをひっくり返します（これを含む）。この攻撃は、ヘッド数の20倍のダメージを与えます。"
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

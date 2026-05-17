@@ -1,0 +1,42 @@
+{
+  "category": "Trainer",
+  "id": "SVLN-022",
+  "illustrator": "NC Empire",
+  "image": "https://assets.tcgdex.net/ja/SV/SVLN/022",
+  "localId": "022",
+  "name": "ボスの指令",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 22,
+      "total": 22
+    },
+    "id": "SVLN",
+    "name": "スターターセット テラスタイプ：ステラ ニンフィアex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。",
+  "trainerType": "Supporter",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:45.198Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

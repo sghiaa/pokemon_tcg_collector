@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "SV1V-026",
+  "illustrator": "KIYOTAKA OSHIYAMA",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1V/026",
+  "localId": "026",
+  "name": "コイル",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1V",
+    "name": "バイオレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    81
+  ],
+  "hp": 60,
+  "types": [
+    "Lightning"
+  ],
+  "description": "空中に 浮いたまま 移動して 左右の ユニットから 電磁波などを 放射する。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "はんぱつ",
+      "effect": "このポケモンをベンチポケモンと入れ替える。"
+    },
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "エレキボール",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.654Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 693101,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.1,
+      "avg7": 0.04,
+      "avg30": 0.03,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

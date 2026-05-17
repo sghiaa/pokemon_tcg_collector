@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 184,
+    "reverse": 0,
+    "total": 184
+  },
+  "cards": [],
+  "id": "S8b",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "VMAXクライマックス",
+  "releaseDate": "2021-12-03",
+  "serie": {
+    "id": "S",
+    "name": "剣と盾"
+  }
+}

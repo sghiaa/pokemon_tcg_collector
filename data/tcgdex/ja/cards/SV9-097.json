@@ -1,0 +1,43 @@
+{
+  "category": "Trainer",
+  "id": "SV9-097",
+  "illustrator": "AYUMI ODASHIMA",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9/097",
+  "localId": "097",
+  "name": "Nの城",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 132
+    },
+    "id": "SV9",
+    "name": "バトルパートナーズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "おたがいの場の「Nのポケモン」全員のにげるためのエネルギーは、すべてなくなる。",
+  "trainerType": "Stadium",
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.439Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

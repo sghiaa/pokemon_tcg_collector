@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "web1-041",
+  "localId": "041",
+  "name": "暗い金星",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 48,
+      "total": 48
+    },
+    "id": "web1",
+    "name": "ポケモンカード★web"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    3
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Grass"
+      ],
+      "name": "恐ろしい花粉",
+      "effect": "防御するポケモンは、ランダムに眠り、毒され、混乱し、毒され、麻痺して毒されています。",
+      "damage": 30
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.295Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-011",
+  "illustrator": "Shigenori Negishi",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/011",
+  "localId": "011",
+  "name": "かがやくヒードラン",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    485
+  ],
+  "hp": 160,
+  "types": [
+    "Fire"
+  ],
+  "description": "マグマのように 燃えたぎる 血液が 体を 流れている。 火山の 洞穴に 生息する。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "レイジングボンバー",
+      "effect": "このポケモンにのっているダメカンの数×70ダメージ。",
+      "damage": "70×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.820Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

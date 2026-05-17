@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-230",
+  "illustrator": "Nelnal",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/230",
+  "localId": "230",
+  "name": "ミガルーサ",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    976
+  ],
+  "hp": 130,
+  "types": [
+    "Water"
+  ],
+  "description": "無駄な 肉を 捨て去ると 心が 研ぎ澄まされ サイコパワーが 上がる。 贅肉は 淡白だが 美味しい。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "ぶつかる",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スリムスクリュー",
+      "effect": "このワザは、自分の手札が1枚もないなら、エネルギー1個で使える。",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.481Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

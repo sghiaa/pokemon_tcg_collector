@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV7-044",
+  "illustrator": "Natsumi Yoshida",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7/044",
+  "localId": "044",
+  "name": "マホイップ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 135
+    },
+    "id": "SV7",
+    "name": "ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    869
+  ],
+  "hp": 110,
+  "types": [
+    "Psychic"
+  ],
+  "description": "大事にされた マホイップが だす クリームは 絶品のため 優しく 育てる トレーナーばかりだ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "いろどりスイーツ",
+      "effect": "自分の山札から、このポケモンについている基本エネルギーと同じタイプのポケモンを合計5枚まで選び、相手に見せて、手札に加える。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "マジカルショット",
+      "damage": 60
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.514Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

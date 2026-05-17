@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-071",
+  "illustrator": "danciao",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/071",
+  "localId": "071",
+  "name": "アラブルタケ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    986
+  ],
+  "hp": 120,
+  "types": [
+    "Darkness"
+  ],
+  "description": "ある本の中で アラブルタケと 記されていた 生物は このポケモンの 可能性がある。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "どくをとばす",
+      "effect": "相手のバトルポケモンをどくにする。"
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Darkness",
+        "Darkness"
+      ],
+      "name": "まくしなぐる",
+      "effect": "相手のバトルポケモンにのっているダメカンの数×50ダメージ追加。",
+      "damage": "50+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

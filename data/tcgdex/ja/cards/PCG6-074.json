@@ -1,0 +1,81 @@
+{
+  "category": "Pokemon",
+  "id": "PCG6-074",
+  "localId": "074",
+  "name": "スカルモリー",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG6",
+    "name": "ホロンの研究塔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    227
+  ],
+  "hp": 70,
+  "types": [
+    "Metal"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "輝くホーン",
+      "effect": "スカルモリーがあなたがプレイしている唯一のポカモンである限り、あなたの対戦相手の基本的なポカモンは攻撃できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "助けを求めて泣きます",
+      "effect": "デッキを検索して、金属のポケモン（ポケモンエクスを除く）を検索し、相手に見せて、手に入れてください。その後、デッキをシャッフルします。"
+    },
+    {
+      "cost": [
+        "Metal",
+        "Colorless"
+      ],
+      "name": "スチール翼",
+      "effect": "対戦相手の次のターン中、攻撃によってスカルモリーに与えられた損害は20増加します（脱力感と抵抗を適用した後）。",
+      "damage": 20
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.315Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

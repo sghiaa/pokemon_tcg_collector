@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV8-009",
+  "illustrator": "Masako Tomii",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8/009",
+  "localId": "009",
+  "name": "ベラカス",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "SV8",
+    "name": "超電ブレイカー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    954
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "description": "玉の中に 赤ん坊が 眠る。 心地よく 眠れるように 脚で 玉を まわして あやしているのだ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "トリプルドロー",
+      "effect": "自分の山札を3枚引く。"
+    },
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "どんでんがえし",
+      "effect": "自分の山札の残り枚数が3枚以下なら、200ダメージ追加。",
+      "damage": "40+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.567Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

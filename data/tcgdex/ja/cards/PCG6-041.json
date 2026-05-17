@@ -1,0 +1,86 @@
+{
+  "category": "Pokemon",
+  "id": "PCG6-041",
+  "localId": "041",
+  "name": "ラティアス（デルタ種）",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG6",
+    "name": "ホロンの研究塔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    380
+  ],
+  "hp": 70,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "デルタオーラ",
+      "effect": "LatiosまたはLatios Exがプレイされている場合、LatiasのExtra Crushの攻撃コストは今ではLightningmetalcolorlessになりました。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Metal",
+        "Colorless"
+      ],
+      "name": "スパイラルドレイン",
+      "effect": "Latiasから2つのダメージカウンターを削除します。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Metal",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "余分なクラッシュ",
+      "effect": "対戦相手がPokemon-Exをプレイしていない場合、この攻撃は何もしません。",
+      "damage": 80
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.315Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "PCG4-007",
+  "localId": "007",
+  "name": "Bellossom",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "PCG4",
+    "name": "金の空、銀の海"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    182
+  ],
+  "hp": 90,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "グリーンダンス",
+      "effect": "デッキを最大2匹の草ポケモンを検索し、相手に見せて、手に入れてください。その後、デッキをシャッフルします。草のポケモンを手に渡すと、ベンチのポケモンを1匹置いてBellossomを切り替えることができます。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "満開",
+      "effect": "少なくとも3つのBellossomがプレイされている場合、この攻撃は50のダメージと50のダメージを与えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.568Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

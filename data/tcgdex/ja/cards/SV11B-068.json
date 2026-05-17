@@ -1,0 +1,110 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-068",
+  "illustrator": "HICO KIM",
+  "localId": "068",
+  "name": "コバルオン",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": true,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "pokeball",
+      "variantId": "3739bbtj3i910y5ynn9xc6ryf"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "masterball",
+      "variantId": "2asus05yghmpd1ud1sdmlq3as4e"
+    }
+  ],
+  "dexId": [
+    638
+  ],
+  "hp": 120,
+  "types": [
+    "Metal"
+  ],
+  "description": "ポケモンを 守るため 人間と 争った 伝説の ポケモン。 沈着 冷静な 性格。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Metal"
+      ],
+      "name": "ホーリーエッジ",
+      "effect": "相手のバトルポケモンについている特殊エネルギーを1個選び、トラッシュする。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Metal",
+        "Metal",
+        "Colorless"
+      ],
+      "name": "メタルアームズ",
+      "effect": "このポケモンに「ポケモンのどうぐ」がついているなら、40ダメージ追加。",
+      "damage": "80+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "x2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 828601,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.07,
+      "avg1": 0.3,
+      "avg7": 0.05,
+      "avg30": 0.04,
+      "avg-holo": 0.5,
+      "low-holo": 0.05,
+      "trend-holo": 0.13,
+      "avg1-holo": 0.55,
+      "avg7-holo": 0.34,
+      "avg30-holo": 0.81
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "category": "Trainer",
+  "id": "SV2a-152",
+  "illustrator": "Ayaka Yoshida",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/152",
+  "localId": "152",
+  "name": "エネルギーシール",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "コインを1回投げオモテなら、自分のトラッシュから基本エネルギーを1枚選び、ベンチポケモンにつける。",
+  "trainerType": "Item",
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

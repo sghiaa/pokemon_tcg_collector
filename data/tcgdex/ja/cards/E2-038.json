@@ -1,0 +1,95 @@
+{
+  "category": "Pokemon",
+  "id": "E2-038",
+  "localId": "038",
+  "name": "Zapdos -038/092",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 92,
+      "total": 92
+    },
+    "id": "E2",
+    "name": "地図にない町"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    145
+  ],
+  "hp": 80,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "name": "ライトニング対策",
+      "effect": "手からザプドスに稲妻エネルギーカードを取り付けることはできません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "プラズマ",
+      "effect": "廃棄パイルに稲妻エネルギーカードがある場合は、コインをひっくり返します。頭の場合は、それらの1つをZapdosに取り付けます。",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Lightning",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "稲妻",
+      "effect": "コインをひっくり返します。尾の場合、zapdosに2つのダメージカウンターを入れます。",
+      "damage": 60
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-072",
+  "illustrator": "kodama",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/072",
+  "localId": "072",
+  "name": "ハバタクカミ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    987
+  ],
+  "hp": 90,
+  "types": [
+    "Psychic"
+  ],
+  "description": "とある 書物に 登場する ハバタクカミという 生物と 似た 特徴を 持つ ポケモン。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "あんやのはばたき",
+      "effect": "このポケモンがバトル場にいるかぎり、相手のバトルポケモンの特性（「あんやのはばたき」をのぞく）は、すべてなくなる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "たたりとばす",
+      "effect": "ダメカン2個を、相手のベンチポケモンに好きなようにのせる。",
+      "damage": 90
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

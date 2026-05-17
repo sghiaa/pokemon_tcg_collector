@@ -1,0 +1,85 @@
+{
+  "category": "Pokemon",
+  "id": "SV7a-045",
+  "illustrator": "Yuka Morii",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7a/045",
+  "localId": "045",
+  "name": "カジッチュ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 64,
+      "total": 94
+    },
+    "id": "SV7a",
+    "name": "楽園ドラゴーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    840
+  ],
+  "hp": 40,
+  "types": [
+    "Dragon"
+  ],
+  "description": "りんごの 中で 暮らしている。 りんごが なくなると 体の 水分が 抜けて 弱ってしまう。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "えいようそ",
+      "effect": "自分のポケモン1匹のHPを「30」回復する。"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Fire"
+      ],
+      "name": "ころばす",
+      "effect": "コインを1回投げオモテなら、30ダメージ追加。",
+      "damage": "20＋"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.882Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 787605,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.02,
+      "avg7": 0.04,
+      "avg30": 0.04,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

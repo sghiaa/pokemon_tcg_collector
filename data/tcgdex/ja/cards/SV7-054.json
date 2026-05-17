@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "SV7-054",
+  "illustrator": "PLANETA Yamashita",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7/054",
+  "localId": "054",
+  "name": "チャーレムex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 135
+    },
+    "id": "SV7",
+    "name": "ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 260,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "きこうあつ",
+      "effect": "相手のバトルポケモンの残りHPが「50」になるように、ダメカンをのせる。"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ヨガキック",
+      "effect": "このワザのダメージは弱点・抵抗力を計算しない。",
+      "damage": 190
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.514Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 779068,
+      "avg": 0.27,
+      "low": 0.05,
+      "trend": 0.32,
+      "avg1": 0.3,
+      "avg7": 0.27,
+      "avg30": 0.26,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

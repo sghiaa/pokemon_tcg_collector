@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-037",
+  "localId": "037",
+  "name": "ジョバンニのマジカルプ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    129
+  ],
+  "hp": 30,
+  "types": [
+    "Water"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "先祖の記憶",
+      "effect": "コインをひっくり返します。尾の場合、この攻撃は何もしません。いずれにせよ、ジョヴァンニのマジカルプが遊んでいる限り、この攻撃を再び使用することはできません（ジョバンニのマジカルプをベンチに置くことさえ、再び使用することはできません）。",
+      "damage": 40
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "周りを燃やします",
+      "effect": "3コインをフリップします。この攻撃は、ヘッド数の10倍のダメージを与えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

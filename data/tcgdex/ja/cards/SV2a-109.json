@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-109",
+  "illustrator": "Shibuzoh.",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/109",
+  "localId": "109",
+  "name": "ドガース",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    109
+  ],
+  "hp": 60,
+  "types": [
+    "Darkness"
+  ],
+  "description": "毒ガスで パンパンの 体。 生ゴミの 腐った においを 求め ゴミ捨て場に やってくる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "あやしいガス",
+      "effect": "相手のバトルポケモンをこんらんにする。",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719562,
+      "avg": 0.14,
+      "low": 0.02,
+      "trend": 0.55,
+      "avg1": 0.02,
+      "avg7": 0.28,
+      "avg30": 0.15,
+      "avg-holo": 2.62,
+      "low-holo": 0.1,
+      "trend-holo": 6.8,
+      "avg1-holo": 0.49,
+      "avg7-holo": 6.12,
+      "avg30-holo": 1.79
+    },
+    "tcgplayer": null
+  }
+}

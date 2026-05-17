@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "PCG4-087",
+  "localId": "087",
+  "name": "Smeargle",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "PCG4",
+    "name": "金の空、銀の海"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    235
+  ],
+  "hp": 50,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "変身",
+      "effect": "ターン中（攻撃前）に（攻撃の前）、Pokã©Mon（Pokã©Mon-Exを除く）に1つに取り付けられた基本的なエネルギーカードを破棄できます。そうした場合は、廃棄パイルを検索して、基本的なエネルギーカード（廃棄したものを除く）を検索し、そのPokã©Monに取り付けます。 Smeargleが特別な状態の影響を受ける場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "スパイラルパンチを分割します",
+      "effect": "コインをひっくり返します。頭の場合、防御ポケモンは混乱しています。",
+      "damage": 10
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.569Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

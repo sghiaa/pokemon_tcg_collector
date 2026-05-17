@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "PCG5-075",
+  "localId": "075",
+  "name": "アグロン",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG5",
+    "name": "まぼろしの森"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    306
+  ],
+  "hp": 110,
+  "types": [
+    "Metal"
+  ],
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "重い打撃",
+      "effect": "Aggronのダメージカウンターごとに70ダメージから10ダメージを差し引いた。 AggronにはReact Energy Cardが接続されている場合、この攻撃は代わりに70のダメージを与えます。"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Metal",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "バウンドクラッシュ",
+      "effect": "対戦相手のポケモンを1つ選択します。この攻撃は、そのポケモンに60のダメージを与えます。 （ベンチポケモンに衰弱と抵抗を適用しないでください。）次のターン中、アグロンはバウンドクラッシュを使用できません。"
+    }
+  ],
+  "retreat": 4,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.315Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

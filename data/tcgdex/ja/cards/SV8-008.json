@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "SV8-008",
+  "illustrator": "Toshinao Aoki",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8/008",
+  "localId": "008",
+  "name": "シガロコ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "SV8",
+    "name": "超電ブレイカー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    953
+  ],
+  "hp": 40,
+  "types": [
+    "Grass"
+  ],
+  "description": "泥玉を 転がしながら 進化の エネルギーを 熟成させる。 やがて 進化のときを 迎える。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "もってくる",
+      "effect": "自分の山札を1枚引く。"
+    },
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "ころがる",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.567Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

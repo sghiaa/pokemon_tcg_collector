@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "PCG7-023",
+  "localId": "023",
+  "name": "pidgeot（デルタ種）",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 52,
+      "total": 52
+    },
+    "id": "PCG7",
+    "name": "ホロンの幻影"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    18
+  ],
+  "hp": 100,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "デルタリザーブ",
+      "effect": "PidgeotにHolon Energy Cardsが接続されている限り、各プレイヤーのPokã©Mon（カードにデルタを持っているPokã©Monを除く）はPokã©Powersを使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Metal",
+        "Colorless"
+      ],
+      "name": "回転爪",
+      "effect": "Pidgeotに取り付けられたエネルギーカードを破棄できます。そうした場合は、廃棄パイルを検索して、エネルギーカード（廃棄したものを除く）を検索し、pidgeotに取り付けます。",
+      "damage": 50
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.698Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

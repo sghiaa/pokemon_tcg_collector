@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-085",
+  "illustrator": "Iwamoto05",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/085",
+  "localId": "085",
+  "name": "ハピナスex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 300,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ハッピースイッチ",
+      "effect": "自分の番に1回使える。自分の場のポケモンについている基本エネルギーを1個選び、自分の別のポケモンにつけ替える。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "おんがえし",
+      "effect": "のぞむなら、自分の手札が6枚になるように、山札を引く。",
+      "damage": 180
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

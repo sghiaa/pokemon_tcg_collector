@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "E3-037",
+  "localId": "037",
+  "name": "ラントン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 87,
+      "total": 90
+    },
+    "id": "E3",
+    "name": "海からの風"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    171
+  ],
+  "hp": 80,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "稲妻",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "伝導",
+      "effect": "Lanturnに取り付けられたすべての稲妻エネルギーカードを捨てます。廃棄した稲妻エネルギーカードの数に等しい多数のコインをひっくり返します。この攻撃は、30のダメージに加えて、各ヘッドに対してさらに40のダメージを与えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.588Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

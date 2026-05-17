@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-091",
+  "illustrator": "Ryota Murayama",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/091",
+  "localId": "091",
+  "name": "ソウブレイズ",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    937
+  ],
+  "hp": 140,
+  "types": [
+    "Psychic"
+  ],
+  "description": "両腕の 炎の剣は 志半ばで 力つきた 剣士の 怨念で 燃え上がる。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ライフサッカー",
+      "effect": "このポケモンのHPを「30」回復する。",
+      "damage": 50
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "とうしのたいけん",
+      "effect": "相手のバトルポケモンが「ポケモンex・V」なら、100ダメージ追加。",
+      "damage": "100+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.480Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

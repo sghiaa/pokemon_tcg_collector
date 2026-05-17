@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "PCG3-042",
+  "localId": "042",
+  "name": "ミスレアヴァス",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 84,
+      "total": 85
+    },
+    "id": "PCG3",
+    "name": "ロケット団の逆襲"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    200
+  ],
+  "hp": 60,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "暗い呪文",
+      "effect": "ターン中（攻撃の前に）一度、ミスレアヴァスがあなたのアクティブなポカモンである場合、コインをひっくり返すことができます。頭の場合は、相手のポケモンの1つに1つのダメージカウンターを置きます。ミスレアヴァスが特別な状態の影響を受けている場合、または他のアクティブなポケモンがミスレアバスではない場合、この力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "影を隠します",
+      "effect": "1匹のベンチポケモンでミスレアバスを切り替えます。",
+      "damage": 20
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.234Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

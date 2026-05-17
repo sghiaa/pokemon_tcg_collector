@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "neo3-045",
+  "localId": "045",
+  "name": "マグネトン",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 57,
+      "total": 57
+    },
+    "id": "neo3",
+    "name": "めざめる伝説",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo3/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    82
+  ],
+  "hp": 80,
+  "types": [
+    "Metal"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "name": "電磁電力",
+      "effect": "ターン<em>（攻撃の前に）</em>中に好きなように、1つのマグネム人、マグネトン、または暗いマグネトンに1つのエネルギーカードを取り付けて、マグネムイト、マグネトン、または暗いマグネトンの別の1つの1つに取り付けることができます。マグネトンが眠ったり、混乱したり、麻痺している場合、この力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "プラズマ",
+      "effect": "廃棄パイルに稲妻エネルギーカードがある場合は、それらの1つをマグネトンに取り付けます。",
+      "damage": 30
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

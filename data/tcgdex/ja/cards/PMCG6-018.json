@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-018",
+  "localId": "018",
+  "name": "コガのビードリル",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    15
+  ],
+  "hp": 80,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Grass"
+      ],
+      "name": "神経毒",
+      "effect": "コインをひっくり返します。頭の場合、防御するポケモンは今や麻痺し、毒されます。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ハイパー針",
+      "effect": "コインをひっくり返します。尾の場合、この攻撃は何もしません。いずれにせよ、KogaのBeedrillが遊び続ける限り、この攻撃を再び使用することはできません（KogaのBeedrillをベンチに置くことでも、再び使用できません）。",
+      "damage": 70
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

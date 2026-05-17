@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV4K-052",
+  "illustrator": "Souichirou Gunjima",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4K/052",
+  "localId": "052",
+  "name": "エクスレッグ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 95
+    },
+    "id": "SV4K",
+    "name": "古代の咆哮"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    920
+  ],
+  "hp": 120,
+  "types": [
+    "Darkness"
+  ],
+  "description": "本気になると 畳んでいた 脚で 立ち上がり 決戦モードになる。 短時間で 敵を 制圧する。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "とびはねる",
+      "effect": "このポケモンをベンチポケモンと入れ替える。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Darkness"
+      ],
+      "name": "パニッシュキック",
+      "effect": "相手のバトルポケモンにのっているダメカンの数×40ダメージ追加。",
+      "damage": "10+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.948Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

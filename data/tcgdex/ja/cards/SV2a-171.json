@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-171",
+  "illustrator": "Mitsuhiro Arita",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/171",
+  "localId": "171",
+  "name": "カメール",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    8
+  ],
+  "hp": 100,
+  "types": [
+    "Water"
+  ],
+  "description": "ふさふさの 耳と しっぽを たくみに 操って 水中での バランスを たもつ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "すもぐり",
+      "effect": "自分のトラッシュから「基本エネルギー」を3枚まで選び、相手に見せて、手札に加える。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Water"
+      ],
+      "name": "かいてんアタック",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719450,
+      "avg": 0.07,
+      "low": 0.02,
+      "trend": 0.13,
+      "avg1": 0.18,
+      "avg7": 0.12,
+      "avg30": 0.1,
+      "avg-holo": 4.5,
+      "low-holo": 0.1,
+      "trend-holo": 4.88,
+      "avg1-holo": 1.9,
+      "avg7-holo": 3.52,
+      "avg30-holo": 3.91
+    },
+    "tcgplayer": null
+  }
+}

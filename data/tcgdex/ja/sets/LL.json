@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 40,
+    "reverse": 0,
+    "total": 40
+  },
+  "cards": [],
+  "id": "LL",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "強化パック ロストリンク",
+  "releaseDate": "2010-04-16",
+  "serie": {
+    "id": "L",
+    "name": "LEGEND"
+  }
+}

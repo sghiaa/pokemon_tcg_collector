@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG2-013",
+  "localId": "013",
+  "name": "nidoqueen",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 48,
+      "total": 48
+    },
+    "id": "PMCG2",
+    "name": "ポケモンジャングル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    31
+  ],
+  "hp": 90,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "彼氏",
+      "effect": "20のダメージに加えて、プレイ中のニドキングごとに20ダメージをさらに20回かけます。"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "メガパンチ",
+      "damage": 50
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.377Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

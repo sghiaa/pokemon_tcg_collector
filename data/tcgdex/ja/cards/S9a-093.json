@@ -1,0 +1,41 @@
+{
+  "category": "Trainer",
+  "id": "S9a-093",
+  "illustrator": "Oswaldo KATO",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/093",
+  "localId": "093",
+  "name": "コトブキムラ",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "おたがいのプレイヤーは、自分の番ごとに1回、自分の手札をすべて山札にもどして切ってよい。その場合、自分の山札を5枚引く。この効果を使ったなら、自分の番は終わる。",
+  "trainerType": "Stadium",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.821Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

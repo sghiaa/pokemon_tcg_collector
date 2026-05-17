@@ -1,0 +1,85 @@
+{
+  "category": "Pokemon",
+  "id": "SV7a-042",
+  "illustrator": "Takumi Wada",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7a/042",
+  "localId": "042",
+  "name": "ディアルガ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 64,
+      "total": 94
+    },
+    "id": "SV7a",
+    "name": "楽園ドラゴーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    483
+  ],
+  "hp": 130,
+  "types": [
+    "Dragon"
+  ],
+  "description": "ディアルガが 生まれたことで 時間が 動き出したという 伝説を 持つ ポケモン。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "タイムコントロール",
+      "effect": "自分の山札から好きなカードを2枚選ぶ。残りの山札を切り、選んだカードを好きな順番に入れ替えて、山札の上にもどす。"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Metal",
+        "Colorless"
+      ],
+      "name": "バスターテール",
+      "damage": 160
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.882Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 787602,
+      "avg": 0.18,
+      "low": 0.02,
+      "trend": 0.21,
+      "avg1": 0.25,
+      "avg7": 0.2,
+      "avg30": 0.2,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

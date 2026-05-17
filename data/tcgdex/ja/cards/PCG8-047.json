@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "PCG8-047",
+  "localId": "047",
+  "name": "メディチャム",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 75,
+      "total": 75
+    },
+    "id": "PCG8",
+    "name": "きせきの結晶"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    },
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    }
+  ],
+  "dexId": [
+    308
+  ],
+  "hp": 80,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "デュアルアーマー",
+      "effect": "MedichamにはPsychic Energyカードが付いている限り、MedichamはPsychicと戦闘タイプの両方です。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "PsyShock",
+      "effect": "コインをひっくり返します。頭の場合、防御ポケモンは麻痺しています。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スカイアッパーカット",
+      "effect": "この攻撃の損傷は抵抗の影響を受けません。",
+      "damage": 50
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:49.494Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

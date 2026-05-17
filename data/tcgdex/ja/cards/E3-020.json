@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "E3-020",
+  "localId": "020",
+  "name": "Bellossom",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 87,
+      "total": 90
+    },
+    "id": "E3",
+    "name": "海からの風"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    182
+  ],
+  "hp": 90,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "フラワーサプリメント",
+      "effect": "ターン中に（攻撃の前に）、コインをひっくり返すことができます。頭の場合は、手から1つのベンチポクモンに1つの基本エネルギーカードを取り付けます。 Bellossomが特別な状態の影響を受けている場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Colorless"
+      ],
+      "name": "ナイフの葉",
+      "effect": "3コインをフリップします。この攻撃は、ヘッド数の30回のダメージ時間を実行します。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.587Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

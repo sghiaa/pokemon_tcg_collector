@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "PCG1-042",
+  "localId": "042",
+  "name": "電極Ex",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 82,
+      "total": 82
+    },
+    "id": "PCG1",
+    "name": "伝説の飛翔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    101
+  ],
+  "hp": 90,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "余分なエネルギー爆弾",
+      "effect": "ターン中（攻撃前）に、電極EXとそれに取り付けられたすべてのカードを破棄することができます（これは電極EXをノックアウトするとカウントされます）。そうした場合は、5枚のエネルギーカードを廃棄することを検索し、好きな方法でPokã©Mon（Pokã©Mon-Exを除く）のいずれかに添付してください。電極EXが特別な状態の影響を受ける場合、この電力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "押しつぶして燃やします",
+      "effect": "プレイ中のポケモンに添付されているだけのエネルギーを捨てることができます。もしそうなら、この攻撃は30のダメージに加えて、あなたが捨てたエネルギーごとに20のダメージをさらに20回かけます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.015Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "category": "Pokemon",
+  "id": "PCG4-085",
+  "localId": "085",
+  "name": "Porygon2",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "PCG4",
+    "name": "金の空、銀の海"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    233
+  ],
+  "hp": 70,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "3Dリセット",
+      "effect": "ターン中に（攻撃の前に）好きなように、Pokã©Monに取り付けられたPokã©Mon Tool Cardを手に返します。 Porygon2が特別な状態の影響を受ける場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "データ取得",
+      "effect": "手に8枚未満のカードがある場合は、手に8枚のカードがあるまでカードを描画します。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スクランブル旅行",
+      "effect": "Porygon2にスクランブルエネルギーカードが取り付けられている場合、この攻撃は40ダメージに20回のダメージを与え、防御ポケモンが混乱しています。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.569Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

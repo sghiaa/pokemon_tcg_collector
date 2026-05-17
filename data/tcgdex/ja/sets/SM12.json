@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 95,
+    "reverse": 0,
+    "total": 95
+  },
+  "cards": [],
+  "id": "SM12",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "オルタージェネシス",
+  "releaseDate": "2019-09-06",
+  "serie": {
+    "id": "SM",
+    "name": "サン＆ムーン"
+  }
+}

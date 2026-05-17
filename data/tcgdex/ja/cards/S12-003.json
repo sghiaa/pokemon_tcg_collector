@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "S12-003",
+  "illustrator": "Nagomi Nijo",
+  "image": "https://assets.tcgdex.net/ja/S/S12/003",
+  "localId": "003",
+  "name": "キレイハナ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    182
+  ],
+  "hp": 120,
+  "types": [
+    "Grass"
+  ],
+  "description": "南国に 多く 生息する。 踊るとき 花びらが 触れあい 心地よい 音が 鳴り響く。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "フラワースピン",
+      "effect": "コインを3回投げ、オモテの数×80ダメージ。このポケモンをベンチポケモンと入れ替える。",
+      "damage": "80×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 680142,
+      "avg": 0.05,
+      "low": 0.02,
+      "trend": 0.06,
+      "avg1": 0.07,
+      "avg7": 0.05,
+      "avg30": 0.06,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "SVLN-006",
+  "illustrator": "Ryuta Fuse",
+  "image": "https://assets.tcgdex.net/ja/SV/SVLN/006",
+  "localId": "006",
+  "name": "ゼルネアス",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 22,
+      "total": 22
+    },
+    "id": "SVLN",
+    "name": "スターターセット テラスタイプ：ステラ ニンフィアex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    716
+  ],
+  "hp": 130,
+  "types": [
+    "Psychic"
+  ],
+  "description": "永遠の 命を 分け与えると 言われている。樹木の 姿で １０００年 眠り 復活する。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "オーロラゲイン",
+      "effect": "このポケモンのHPを「30」回復する。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "ギガインパクト",
+      "effect": "次の自分の番、このポケモンはワザが使えない。",
+      "damage": 130
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:45.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

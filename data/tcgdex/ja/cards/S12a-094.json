@@ -1,0 +1,95 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-094",
+  "illustrator": "Mitsuhiro Arita",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/094",
+  "localId": "094",
+  "name": "コイル",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    81
+  ],
+  "hp": 60,
+  "types": [
+    "Metal"
+  ],
+  "description": "鉄球に 一つ目ありし 奇天烈な姿。 馬蹄形の 磁石が如き 腕から 発する 磁力により 浮遊すると 推察す。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "マグネキャッチ",
+      "effect": "自分のトラッシュからエネルギーを3枚まで選び、相手に見せて、山札にもどして切る。"
+    },
+    {
+      "cost": [
+        "Metal",
+        "Colorless"
+      ],
+      "name": "ボールアタック",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "－30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687656,
+      "avg": 0.06,
+      "low": 0.02,
+      "trend": 0.05,
+      "avg1": 0.02,
+      "avg7": 0.05,
+      "avg30": 0.03,
+      "avg-holo": 0.62,
+      "low-holo": 0.1,
+      "trend-holo": 0.72,
+      "avg1-holo": 0.49,
+      "avg7-holo": 0.87,
+      "avg30-holo": 0.79
+    },
+    "tcgplayer": null
+  }
+}

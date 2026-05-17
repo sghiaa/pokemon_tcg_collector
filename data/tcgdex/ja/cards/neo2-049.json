@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "neo2-049",
+  "localId": "049",
+  "name": "Eevee",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 56,
+      "total": 57
+    },
+    "id": "neo2",
+    "name": "遺跡をこえて...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo2/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    133
+  ],
+  "hp": 50,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "エネルギーの進化",
+      "effect": "Eeveeにエネルギーカードを取り付けるときはいつでも、コインをひっくり返します。頭の場合は、Eeveeに接続したエネルギーカードと同じタイプのEeveeから進化するカードをデッキに検索してください。そのカードをEeveeに添付します。これは進化するEeveeとしてカウントされます。その後、デッキをシャッフルします。 Eeveeが眠ったり、混乱したり、麻痺したりしている場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "スマッシュキック",
+      "damage": 10
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

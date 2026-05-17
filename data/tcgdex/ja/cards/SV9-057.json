@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV9-057",
+  "illustrator": "KEIICHIRO ITO",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9/057",
+  "localId": "057",
+  "name": "マタドガス",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 132
+    },
+    "id": "SV9",
+    "name": "バトルパートナーズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    110
+  ],
+  "hp": 130,
+  "types": [
+    "Darkness"
+  ],
+  "description": "体内に 含まれる 毒ガスを ぎりぎりまで 薄めると 最高級の 香水ができる。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "じゅうまんガス",
+      "effect": "相手のバトルポケモンをこんらんにする。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "クレイジーボム",
+      "effect": "前の自分の番に、このポケモンが「じゅうまんガス」を使っていたなら、120ダメージ追加。",
+      "damage": "50+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.439Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 807644,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.03,
+      "avg7": 0.02,
+      "avg30": 0.03,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

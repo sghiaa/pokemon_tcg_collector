@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-008",
+  "illustrator": "Yoriyuki Ikegami",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/008",
+  "localId": "008",
+  "name": "カジッチュ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    840
+  ],
+  "hp": 40,
+  "types": [
+    "Grass"
+  ],
+  "description": "りんごの 中で 暮らしている。 りんごが なくなると 体の 水分が 抜けて 弱ってしまう。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "しるをとばす",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.004Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "category": "Pokemon",
+  "id": "neo3-031",
+  "localId": "031",
+  "name": "スムーチュム",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 57,
+      "total": 57
+    },
+    "id": "neo3",
+    "name": "めざめる伝説",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo3/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    238
+  ],
+  "hp": 30,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Baby",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "PSYKISS",
+      "effect": "コインをひっくり返します。頭の場合は、対戦相手のポケモンの1つに取り付けられた特別なエネルギーカードを選択してください。あなたの対戦相手はそのカードを彼または彼女のデッキにシャッフルします。"
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

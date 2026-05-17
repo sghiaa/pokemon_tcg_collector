@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 64,
+    "reverse": 0,
+    "total": 64
+  },
+  "cards": [],
+  "id": "SV6a",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "ナイトワンダラー",
+  "releaseDate": "2024-06-07",
+  "serie": {
+    "id": "SV",
+    "name": "ポケモンカードゲーム スカーレット&バイオレット"
+  }
+}

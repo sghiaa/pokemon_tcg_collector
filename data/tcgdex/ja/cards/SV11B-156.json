@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-156",
+  "illustrator": "Asako Ito",
+  "localId": "156",
+  "name": "タブンネ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    531
+  ],
+  "hp": 100,
+  "types": [
+    "Colorless"
+  ],
+  "description": "耳の 触角で 相手に 触れると 心臓の 音で 体調や 気持ちが わかるのだ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "おんがえし",
+      "effect": "のぞむなら、自分の手札が6枚になるように、山札を引く。",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829415,
+      "avg": 4.31,
+      "low": 3.3,
+      "trend": 4.5,
+      "avg1": 4.2,
+      "avg7": 4.32,
+      "avg30": 4.31,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

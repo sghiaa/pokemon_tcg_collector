@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "M1L-015",
+  "illustrator": "svlt",
+  "localId": "015",
+  "name": "ヒバニー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1L",
+    "name": "メガブレイブ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    813
+  ],
+  "hp": 70,
+  "types": [
+    "Fire"
+  ],
+  "description": "全身が 温まることで 本来の パワーを 発揮できる。 そのため 準備運動を する。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "けりつける",
+      "effect": "コインを1回投げウラなら、このワザは失敗。",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 840164,
+      "avg": 0.02,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.03,
+      "avg7": 0.02,
+      "avg30": 0.03,
+      "avg-holo": null,
+      "low-holo": 0.02,
+      "trend-holo": 0.02,
+      "avg1-holo": 0.02,
+      "avg7-holo": 0.02,
+      "avg30-holo": 0.02
+    },
+    "tcgplayer": null
+  }
+}

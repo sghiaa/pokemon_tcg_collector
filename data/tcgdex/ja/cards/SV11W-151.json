@@ -1,0 +1,88 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-151",
+  "illustrator": "Yukihiro Tada",
+  "localId": "151",
+  "name": "ミネズミ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    504
+  ],
+  "hp": 60,
+  "types": [
+    "Colorless"
+  ],
+  "description": "ほほの 袋に エサを ため込み 何日も 見張りを 続ける。 尻尾で 仲間に 合図する。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ちょうたつ",
+      "effect": "自分の山札からグッズを1枚選び、相手に見せて、手札に加える。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "かじる",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829510,
+      "avg": 3,
+      "low": 2,
+      "trend": 3.08,
+      "avg1": 3.74,
+      "avg7": 3.16,
+      "avg30": 3.22,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

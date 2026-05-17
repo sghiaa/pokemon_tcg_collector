@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "E3-089",
+  "localId": "089",
+  "name": "キングドラ",
+  "rarity": "Secret Rare",
+  "set": {
+    "cardCount": {
+      "official": 87,
+      "total": 90
+    },
+    "id": "E3",
+    "name": "海からの風"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    230
+  ],
+  "hp": 110,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "クリスタルタイプ",
+      "effect": "手からキングドラに水、稲妻、またはサイキックベーシックエネルギーカードを取り付けると、キングドラのタイプ（色）はターンの終わりまでそのエネルギーカードタイプと同じになります。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Lightning"
+      ],
+      "name": "Aquabomb",
+      "effect": "Kingdraはそれ自体に10ダメージを与えます。 （Kingdraがこの攻撃で損害を与える場合、衰弱や抵抗を適用しないでください。）",
+      "damage": 40
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Psychic",
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "二重火傷",
+      "effect": "2つのコインをフリップします。各テールについて、Kingdraに取り付けられた1つのエネルギーカードを捨てます。",
+      "damage": 60
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.588Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

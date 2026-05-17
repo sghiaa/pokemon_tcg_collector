@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-127",
+  "illustrator": "toi8",
+  "localId": "127",
+  "name": "ギガイアス",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    526
+  ],
+  "hp": 170,
+  "types": [
+    "Fighting"
+  ],
+  "evolveFrom": "ガントル",
+  "description": "体内の コアで エネルギーを 圧縮して 撃ち出す 攻撃は 山を 吹き飛ばす 威力。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "リベンジキャノン",
+      "effect": "自分のベンチのポケモン全員にのっているダメカンの数×20ダメージ。",
+      "damage": "20x"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Fighting"
+      ],
+      "name": "ヘビーインパクト",
+      "damage": 160
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "x2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829486,
+      "avg": 3.76,
+      "low": 2.6,
+      "trend": 3.84,
+      "avg1": 4.76,
+      "avg7": 4.12,
+      "avg30": 3.81,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

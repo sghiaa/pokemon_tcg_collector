@@ -1,0 +1,71 @@
+{
+  "category": "Pokemon",
+  "id": "SV5K-099",
+  "illustrator": "takuyoa",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5K/099",
+  "localId": "099",
+  "name": "ウネルミナモex",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 71
+    },
+    "id": "SV5K",
+    "name": "ワイルドフォース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 220,
+  "types": [
+    "Water"
+  ],
+  "stage": "Basic",
+  "suffix": "EX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "こんぺきはとう",
+      "effect": "このポケモンが使うワザのダメージは、相手のバトルポケモンにかかっている効果を計算しない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "カタルシスロアー",
+      "effect": "相手のバトルポケモンが特殊状態なら、120ダメージ追加。",
+      "damage": "120＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.458Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

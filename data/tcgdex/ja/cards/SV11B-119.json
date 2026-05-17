@@ -1,0 +1,95 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-119",
+  "illustrator": "Yukiko Baba",
+  "localId": "119",
+  "name": "シビルドン",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    604
+  ],
+  "hp": 160,
+  "types": [
+    "Lightning"
+  ],
+  "evolveFrom": "シビビール",
+  "description": "腕の 力で 海から はい出し 水辺の 獲物に 襲いかかる。 一瞬で 海へ 引きずり込む。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "かみなりのキバ",
+      "effect": "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。",
+      "damage": 60
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Lightning",
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "バリバリかいてん",
+      "effect": "コインを4回投げ、オモテの数×100ダメージ。",
+      "damage": "100x"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829363,
+      "avg": 3.19,
+      "low": 1.8,
+      "trend": 3.48,
+      "avg1": 3.12,
+      "avg7": 3.33,
+      "avg30": 3.16,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

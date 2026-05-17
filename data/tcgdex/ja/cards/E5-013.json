@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "E5-013",
+  "localId": "013",
+  "name": "サンカーン",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 88,
+      "total": 91
+    },
+    "id": "E5",
+    "name": "神秘なる山"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st Edition"
+      ],
+      "variantId": "2fnyg4g532wu1466u4mbwpu2o1e"
+    }
+  ],
+  "dexId": [
+    191
+  ],
+  "hp": 40,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ロールアウトする",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "ブロット",
+      "effect": "サンカーンにダメージカウンターがある場合は、それらの1つを削除します。",
+      "damage": 10
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.663Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

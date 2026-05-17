@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-021",
+  "localId": "021",
+  "name": "ジョヴァンニのニドキング",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    34
+  ],
+  "hp": 120,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "威圧します",
+      "effect": "ディフェンディングポケモンの最大HPが50以下の場合、相手の次のターン中にジョバンニの気分を害することはできません。 （どちらかのポケモンがこの効果を終了するか、ベンチまたは進化します。）"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Grass",
+        "Colorless"
+      ],
+      "name": "タンブリング攻撃",
+      "effect": "コインをひっくり返します。頭の場合、この攻撃は40ダメージに加えて30ダメージを与えます。尾の場合、この攻撃は40ダメージを与えます。"
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

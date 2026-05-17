@@ -1,0 +1,63 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG5-010",
+  "localId": "010",
+  "name": "エリカのベルスプラウト（lv.13）",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "PMCG5",
+    "name": "リーダーズスタジアム"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    69
+  ],
+  "hp": 40,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "浸る",
+      "effect": "ターン中（攻撃の前）</em> </em>、他のPokmonに最大2匹の草エネルギーカードを取り付けて、エリカのベルスプラウトに取り付けることができます。エリカのベルスプラウトが眠っている、混乱し、麻痺している場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "ブドウをストレッチします",
+      "effect": "対戦相手のベンチポケモンの1つを選択すると、この攻撃は10ダメージを与えます。 （ベンチポケモンに衰弱と抵抗を適用しないでください。）"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

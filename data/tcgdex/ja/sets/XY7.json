@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 81,
+    "reverse": 0,
+    "total": 81
+  },
+  "cards": [],
+  "id": "XY7",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "バンデットリング",
+  "releaseDate": "2015-06-20",
+  "serie": {
+    "id": "XY",
+    "name": "XY"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV9a-053",
+  "illustrator": "yuu",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9a/053",
+  "localId": "053",
+  "name": "ケンタロス",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "SV9a",
+    "name": "熱風のアリーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    128
+  ],
+  "hp": 130,
+  "types": [
+    "Colorless"
+  ],
+  "description": "獲物に 狙いを つけると 尻尾で 体を 叩きながら まっすぐ 突っ込んでくる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "つのでつく",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "クリーンヒット",
+      "effect": "相手のバトルポケモンが進化ポケモンなら、50ダメージ追加。",
+      "damage": "50+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.753Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

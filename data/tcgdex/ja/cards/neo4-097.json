@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-097",
+  "localId": "097",
+  "name": "Dark Porygon2",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    233
+  ],
+  "hp": 60,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "空間歪み",
+      "effect": "ターン中に（攻撃の前に）</em> </em>、コインをひっくり返すことができます。頭の場合は、捨てられた山からスタジアムカードを選択して、それを演奏します。 （すでにスタジアムカードが存在している場合は、捨ててください。）Dark Porygon2が眠っている、混乱し、麻痺している場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "曲線攻撃",
+      "effect": "コインをひっくり返します。頭の場合は、相手の次のターン中にDark Porygon2に攻撃によって行われたすべての損傷を防ぎます。 （攻撃の他の影響はまだ発生しています。）",
+      "damage": 20
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

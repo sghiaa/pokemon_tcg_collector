@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG5-065",
+  "localId": "065",
+  "name": "エリカのクレファー",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "PMCG5",
+    "name": "リーダーズスタジアム"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    36
+  ],
+  "hp": 70,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "妖精の力",
+      "effect": "コインをひっくり返します。頭の場合は、ポケモンをプレイし、すべてのカードを手に取り付けている任意の数のポケモンを返すことができます。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "月の衝撃",
+      "damage": 30
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.024Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

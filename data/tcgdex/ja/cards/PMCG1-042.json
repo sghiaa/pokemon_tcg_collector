@@ -1,0 +1,71 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG1-042",
+  "localId": "042",
+  "name": "ザプドス",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 102
+    },
+    "id": "PMCG1",
+    "name": "拡張パック"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    145
+  ],
+  "hp": 90,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Lightning",
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "雷",
+      "effect": "コインをひっくり返します。尾の場合、Zapdosはそれ自体に30のダメージを与えます。",
+      "damage": 60
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Lightning",
+        "Lightning",
+        "Lightning"
+      ],
+      "name": "落雷",
+      "effect": "Zapdosに取り付けられたすべてのエネルギーカードを廃棄するか、この攻撃は何もしません。",
+      "damage": 100
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.389Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

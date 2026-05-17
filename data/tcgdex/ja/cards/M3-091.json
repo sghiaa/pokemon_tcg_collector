@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "M3-091",
+  "illustrator": "Anesaki Dynamic",
+  "localId": "091",
+  "name": "ニダンギル",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 117
+    },
+    "id": "M3",
+    "name": "ムニキスゼロ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    680
+  ],
+  "hp": 100,
+  "types": [
+    "Metal"
+  ],
+  "evolveFrom": "ヒトツキ",
+  "description": "進化して ２本に 分裂した。 テレパシーで 会話して 連携攻撃で 敵を 切り刻む。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ソードウェポン",
+      "effect": "自分の手札から「ヒトツキ」「ニダンギル」「ギルガルド」を好きなだけ相手に見せて、その枚数×60ダメージ。",
+      "damage": "60x"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "x2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.975Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 868101,
+      "avg": 1.98,
+      "low": 0.99,
+      "trend": 2.02,
+      "avg1": 2.12,
+      "avg7": 2.07,
+      "avg30": 1.98,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

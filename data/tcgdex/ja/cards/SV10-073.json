@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "SV10-073",
+  "illustrator": "Wintr Wandr",
+  "image": "https://assets.tcgdex.net/ja/SV/SV10/073",
+  "localId": "073",
+  "name": "フォレトス",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "SV10",
+    "name": "ロケット団の栄光"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    205
+  ],
+  "hp": 130,
+  "types": [
+    "Metal"
+  ],
+  "description": "太い 木の幹に くっついている。 なにかの 気配を 感じるたび 殻の 破片を 撃ち出すのだ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "アイアンシェイク",
+      "effect": "自分の場のポケモンについているエネルギーを好きなだけ選び、自分のポケモンに好きなようにつけ替える。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Metal",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ハリケーンニードル",
+      "effect": "コインを4回投げ、オモテの数×80ダメージ。",
+      "damage": "80×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "－30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "category": "Pokemon",
+  "id": "SV2D-028",
+  "illustrator": "Aya Kusube",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2D/028",
+  "localId": "028",
+  "name": "ミカルゲ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2D",
+    "name": "クレイバースト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    442
+  ],
+  "hp": 60,
+  "types": [
+    "Psychic"
+  ],
+  "description": "いつも 悪さばかり していたら 不思議な 術で 本体を 要石に 縛りつけられた。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "しっこくのわざわい",
+      "effect": "このポケモンがいるかぎり、おたがいの場のたねポケモンの「ポケモンV」の特性は、すべてなくなる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ぱっときえる",
+      "effect": "このポケモンと、ついているすべてのカードを、手札にもどす。",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.255Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 705332,
+      "avg": 0.14,
+      "low": 0.02,
+      "trend": 0.21,
+      "avg1": 0.02,
+      "avg7": 0.22,
+      "avg30": 0.2,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-053",
+  "illustrator": "Naoki Saito",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/053",
+  "localId": "053",
+  "name": "ペルシアン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    53
+  ],
+  "hp": 110,
+  "types": [
+    "Colorless"
+  ],
+  "description": "毛並みが 美しく ペットにしたがる 人も 多いが すぐ ひっかいたり するので 手強いぞ。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ロケットコール",
+      "effect": "自分の番に1回使える。自分の山札から「サカキのカリスマ」を1枚選び、相手に見せて、手札に加える。そして山札を切る。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "きりさく",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719495,
+      "avg": 0.14,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.15,
+      "avg7": 0.13,
+      "avg30": 0.27,
+      "avg-holo": 1.58,
+      "low-holo": 0.03,
+      "trend-holo": 1.03,
+      "avg1-holo": 0.15,
+      "avg7-holo": 0.86,
+      "avg30-holo": 1.32
+    },
+    "tcgplayer": null
+  }
+}

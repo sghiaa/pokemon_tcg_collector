@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "PCG8-040",
+  "localId": "040",
+  "name": "Dusclops",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 75,
+      "total": 75
+    },
+    "id": "PCG8",
+    "name": "きせきの結晶"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    356
+  ],
+  "hp": 70,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "呪われたまぶしさ",
+      "effect": "DusclopsがアクティブなPokã©Monである限り、相手は彼または彼女の手からアクティブなPokã©Monに特別なエネルギーカード（暗闇と金属のエネルギーカードを除く）を添付することはできません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "will-o'-the-wisp",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "サイキックシールド",
+      "effect": "対戦相手の次のターン中に、相手のポケモンエクスによるダスクロップに行われるダメージを含む攻撃のすべての影響を防ぎます。",
+      "damage": 50
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:49.494Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

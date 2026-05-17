@@ -1,0 +1,104 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-059",
+  "illustrator": "akagi",
+  "localId": "059",
+  "name": "ゾロアーク",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": true,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "pokeball",
+      "variantId": "3739bbtj3i910y5ynn9xc6ryf"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "masterball",
+      "variantId": "2asus05yghmpd1ud1sdmlq3as4e"
+    }
+  ],
+  "dexId": [
+    571
+  ],
+  "hp": 120,
+  "types": [
+    "Darkness"
+  ],
+  "evolveFrom": "ゾロア",
+  "description": "相手を 化かす ことで 群れの 安全を 守ってきた ポケモン。 仲間同士の 結束が 固い。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "マインドジャック",
+      "effect": "相手のベンチポケモンの数×30ダメージ。",
+      "damage": "30x"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "イカサマ",
+      "effect": "相手のバトルポケモンが持つワザを1つ選び、このワザとして使う。"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "x2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.240Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829062,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.02,
+      "avg7": 0.04,
+      "avg30": 0.04,
+      "avg-holo": 0.73,
+      "low-holo": 0.02,
+      "trend-holo": 1.18,
+      "avg1-holo": 0.19,
+      "avg7-holo": 1.51,
+      "avg30-holo": 0.78
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-123",
+  "illustrator": "akagi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/123",
+  "localId": "123",
+  "name": "ミライドン",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    1008
+  ],
+  "hp": 110,
+  "types": [
+    "Dragon"
+  ],
+  "description": "古い 書物に 名が ある テツノオロチらしい。 雷で 大地を 灰に 変えたという。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "アクセルピーク",
+      "effect": "自分の山札から基本エネルギーを2枚まで選び、自分の「未来」のポケモンに好きなようにつける。そして山札を切る。",
+      "damage": 40
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Lightning",
+        "Psychic"
+      ],
+      "name": "スパーキングアタック",
+      "damage": 160
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

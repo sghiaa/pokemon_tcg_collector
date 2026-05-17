@@ -1,0 +1,85 @@
+{
+  "category": "Pokemon",
+  "id": "S9-117",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/S/S9/117",
+  "localId": "117",
+  "name": "シェイミVSTAR",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 127
+    },
+    "id": "S9",
+    "name": "スターバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 250,
+  "types": [
+    "Grass"
+  ],
+  "stage": "VMAX",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "リベンジバースト",
+      "effect": "相手がすでにとったサイドの枚数×40ダメージ追加。",
+      "damage": "120＋"
+    },
+    {
+      "name": "特性"
+    },
+    {
+      "name": "スターブルーム",
+      "effect": "自分の番に使える。自分のベンチのポケモン全員のHPを、それぞれ「120」回復する。［対戦中、自分はVSTARパワーを1回しか使えない。］"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.289Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 605864,
+      "avg": 0.48,
+      "low": 0.29,
+      "trend": 0.54,
+      "avg1": 0.5,
+      "avg7": 0.62,
+      "avg30": 0.51,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

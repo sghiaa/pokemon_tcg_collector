@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "M2-026",
+  "illustrator": "Takeshi Nakamura",
+  "localId": "026",
+  "name": "スイクン",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 116
+    },
+    "id": "M2",
+    "name": "インフェルノX"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    245
+  ],
+  "hp": 130,
+  "types": [
+    "Water"
+  ],
+  "description": "一瞬で 汚く 濁った 水も  清める 力を 持つ。  北風の 生まれ変わり という。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Water"
+      ],
+      "name": "クリスタルフォール",
+      "effect": "自分の場にエネルギーが4個以上あるなら、90ダメージ追加。",
+      "damage": "30+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.935Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 850533,
+      "avg": 0.07,
+      "low": 0.02,
+      "trend": 0.09,
+      "avg1": 0.2,
+      "avg7": 0.06,
+      "avg30": 0.07,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

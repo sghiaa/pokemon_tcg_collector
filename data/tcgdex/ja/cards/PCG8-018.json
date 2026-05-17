@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "PCG8-018",
+  "localId": "018",
+  "name": "squirtle",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 75,
+      "total": 75
+    },
+    "id": "PCG8",
+    "name": "きせきの結晶"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    7
+  ],
+  "hp": 40,
+  "types": [
+    "Water"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "固体シェル",
+      "effect": "攻撃によってスカートルに与えられた損傷は10倍に減少します（脱力と抵抗を適用した後）。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "バブルビーム",
+      "effect": "コインをひっくり返します。頭の場合、防御ポケモンは麻痺しています。",
+      "damage": 10
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:49.494Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

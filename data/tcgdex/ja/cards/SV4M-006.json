@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV4M-006",
+  "illustrator": "Tomokazu Komiya",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4M/006",
+  "localId": "006",
+  "name": "ノノクラゲ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 95
+    },
+    "id": "SV4M",
+    "name": "未来の一閃"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    948
+  ],
+  "hp": 50,
+  "types": [
+    "Grass"
+  ],
+  "description": "メノクラゲに 似ているが まったく 別の 種類。 脚は 細いが 走りだせば 時速５０キロになる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "くっつくほうし",
+      "effect": "自分の手札から「基本エネルギー」を1枚選び、ベンチポケモンにつける。"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "つるでうつ",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.947Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

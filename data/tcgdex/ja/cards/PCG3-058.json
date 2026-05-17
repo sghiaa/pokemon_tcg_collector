@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "PCG3-058",
+  "localId": "058",
+  "name": "暗いラティテート",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 84,
+      "total": 85
+    },
+    "id": "PCG3",
+    "name": "ロケット団の逆襲"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    20
+  ],
+  "hp": 70,
+  "types": [
+    "Darkness"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "暗い種",
+      "effect": "防御するポケモンは、相手の次のターン中に退却することはできません。対戦相手の次のターンの終わりに、防御ポケモンに5つのダメージカウンターを置きます。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "毒を広げます",
+      "effect": "防御ポケモンは現在中毒になっています。この攻撃は、相手のベンチ付きポケモンの1つに20のダメージを与えます。 （ベンチポケモンに衰弱と抵抗を適用しないでください。）",
+      "damage": 10
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.235Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

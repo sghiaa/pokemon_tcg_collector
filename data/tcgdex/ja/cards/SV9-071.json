@@ -1,0 +1,87 @@
+{
+  "category": "Pokemon",
+  "id": "SV9-071",
+  "illustrator": "Julie Hang",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9/071",
+  "localId": "071",
+  "name": "コモルー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 132
+    },
+    "id": "SV9",
+    "name": "バトルパートナーズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    372
+  ],
+  "hp": 100,
+  "types": [
+    "Dragon"
+  ],
+  "description": "殻の 中では 爆発的な スピードで 細胞が 変化し 進化の 準備を しているぞ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ガードプレス",
+      "effect": "次の相手の番、このポケモンが受けるワザのダメージは「-30」される。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Fire",
+        "Water",
+        "Colorless"
+      ],
+      "name": "ヘビーインパクト",
+      "damage": 80
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.439Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 807658,
+      "avg": 0.02,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.02,
+      "avg30": 0.03,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

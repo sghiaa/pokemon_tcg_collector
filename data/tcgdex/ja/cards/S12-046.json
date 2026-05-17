@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "S12-046",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/S/S12/046",
+  "localId": "046",
+  "name": "ヒスイ ウインディV",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 230,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Basic",
+  "suffix": "V",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ししふんじん",
+      "effect": "自分の番に何回でも使える。自分の場のポケモンについているエネルギーを1個選び、このポケモンにつけ替える。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ロックバレット",
+      "effect": "このポケモンについているエネルギーの数×30ダメージ追加。",
+      "damage": "90＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

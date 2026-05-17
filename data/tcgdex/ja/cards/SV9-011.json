@@ -1,0 +1,68 @@
+{
+  "category": "Pokemon",
+  "id": "SV9-011",
+  "illustrator": "Felicia Chen",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9/011",
+  "localId": "011",
+  "name": "ニャローテ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 132
+    },
+    "id": "SV9",
+    "name": "バトルパートナーズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    907
+  ],
+  "hp": 90,
+  "types": [
+    "Grass"
+  ],
+  "description": "長い 体毛の下に 隠した ツタを 器用に 操り 硬い つぼみを 敵に 叩きつける。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "マジカルリーフ",
+      "effect": "コインを1回投げオモテなら、30ダメージ追加し、このポケモンのHPを「30」回復する。",
+      "damage": "30+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.438Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

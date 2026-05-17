@@ -1,0 +1,93 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-102",
+  "illustrator": "Kuroimori",
+  "localId": "102",
+  "name": "シャンデラ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    609
+  ],
+  "hp": 150,
+  "types": [
+    "Fire"
+  ],
+  "evolveFrom": "ランプラー",
+  "description": "魂を 吸い取って 燃やす。 腕の 炎を 揺らして 相手を 催眠状態に する。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "はじけるひばしら",
+      "effect": "自分のトラッシュに「基本エネルギー」が10枚以上あるなら、100ダメージ追加。",
+      "damage": "50+"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire"
+      ],
+      "name": "もえつくす",
+      "effect": "このポケモンについているエネルギーを、すべてトラッシュする。",
+      "damage": 180
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829345,
+      "avg": 7.43,
+      "low": 5.2,
+      "trend": 8.45,
+      "avg1": 6,
+      "avg7": 8.17,
+      "avg30": 7.42,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

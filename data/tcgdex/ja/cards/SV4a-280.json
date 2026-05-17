@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-280",
+  "illustrator": "sowsow",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/280",
+  "localId": "280",
+  "name": "リオル",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    447
+  ],
+  "hp": 70,
+  "types": [
+    "Fighting"
+  ],
+  "description": "仲間同士で 波動を 出して コミュニケーションを とっている。 一晩中 走り続けられる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "パンチ",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "とつげき",
+      "effect": "このポケモンにも20ダメージ。",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.481Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-061",
+  "localId": "061",
+  "name": "ジョバンニのマチャンプ",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    68
+  ],
+  "hp": 100,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "不屈の精神",
+      "effect": "GiovanniのMachampが相手の攻撃によってノックアウトされる場合は、コインをひっくり返します。ヘッドの場合、ジョバンニのマチャンプはノックアウトされず、代わりに残りのHPが10になります。ジョバンニのマチャンプがすでに眠っている、混乱し、麻痺している場合、この力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "ハリケーンパンチ",
+      "effect": "4コインをひっくり返します。この攻撃は、ヘッド数の30回のダメージ時間を実行します。"
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.198Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

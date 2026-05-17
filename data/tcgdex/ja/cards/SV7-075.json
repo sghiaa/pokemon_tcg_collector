@@ -1,0 +1,70 @@
+{
+  "category": "Pokemon",
+  "id": "SV7-075",
+  "illustrator": "kodama",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7/075",
+  "localId": "075",
+  "name": "タケルライコ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 135
+    },
+    "id": "SV7",
+    "name": "ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    1021
+  ],
+  "hp": 130,
+  "types": [
+    "Dragon"
+  ],
+  "description": "体毛から 放つ 雷で あたりを 焼きつくすと いわれる。 詳しいことは わかっていない。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Fighting"
+      ],
+      "name": "らくらいあらし",
+      "effect": "相手のポケモン1匹に、このポケモンについているエネルギーの数×30ダメージ。［ベンチは弱点・抵抗力を計算しない。］"
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "リューズヘッド",
+      "damage": 130
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.514Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

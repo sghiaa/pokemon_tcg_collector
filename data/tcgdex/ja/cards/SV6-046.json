@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-046",
+  "illustrator": "satoma",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/046",
+  "localId": "046",
+  "name": "ピクシー",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    36
+  ],
+  "hp": 120,
+  "types": [
+    "Psychic"
+  ],
+  "description": "耳が 良くて １キロ 離れた ところで 落とした 針の音を 見事に 聞き分けられる。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ゆびをふる",
+      "effect": "相手のバトルポケモンが持っているワザを1つ選び、このワザとして使う。"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "マジカルショット",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

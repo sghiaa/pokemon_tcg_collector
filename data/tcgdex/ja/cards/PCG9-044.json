@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "PCG9-044",
+  "localId": "044",
+  "name": "Bayleef（デルタ種）",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 68,
+      "total": 68
+    },
+    "id": "PCG9",
+    "name": "さいはての攻防"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    153
+  ],
+  "hp": 70,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "毒パウダー",
+      "effect": "防御ポケモンは現在中毒になっています。",
+      "damage": 20
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.954Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

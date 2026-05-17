@@ -1,0 +1,85 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-142",
+  "illustrator": "Tonji Matsuno",
+  "localId": "142",
+  "name": "ワルビル",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    552
+  ],
+  "hp": 100,
+  "types": [
+    "Darkness"
+  ],
+  "evolveFrom": "メグロコ",
+  "description": "数匹で 群れを 作る。 眼球を カバーする 膜が 砂嵐から 目を 守る。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "シメる",
+      "effect": "相手は相手自身の手札を2枚選び、トラッシュする。",
+      "damage": 40
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829399,
+      "avg": 3.02,
+      "low": 1.9,
+      "trend": 3.06,
+      "avg1": 3.57,
+      "avg7": 3.05,
+      "avg30": 2.97,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

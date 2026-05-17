@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "PCG3-014",
+  "localId": "014",
+  "name": "暗いMuk",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 84,
+      "total": 85
+    },
+    "id": "PCG3",
+    "name": "ロケット団の逆襲"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    89
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "粘着性のグー",
+      "effect": "暗いMukがあなたのアクティブなポケモンである限り、あなたの対戦相手は{{e}} {{e}} {{e}}} {{e}}}をより多く退却させます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ぬるぬるした水",
+      "effect": "ディフェンディングポケモンリトリートコストの{{e}}エネルギーの数が10ダメージを与えます（リトリートコストに効果を適用した後）。"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "酸性毒",
+      "effect": "防御ポケモンは現在燃やされ、毒されています。",
+      "damage": 10
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.234Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

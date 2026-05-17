@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "E4-075",
+  "localId": "075",
+  "name": "forretress",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 88,
+      "total": 91
+    },
+    "id": "E4",
+    "name": "裂けた大地"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    205
+  ],
+  "hp": 70,
+  "types": [
+    "Metal"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スピニングブロー",
+      "effect": "2つのコインをフリップします。この攻撃は、ヘッド数の20倍のダメージを与えます。両方のコインがヘッドである場合は、ベンチ付きポケモンの1つを使用してforretressを切り替えます。"
+    },
+    {
+      "cost": [
+        "Metal",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "散布骨",
+      "effect": "2つのコインをフリップします。各ヘッドについて、相手のベンチポケモンのそれぞれに10ダメージを与えます。各尾で、自分のベンチポケモンのそれぞれに10ダメージを与えます。 （ベンチポケモンに衰弱と抵抗を適用しないでください。）",
+      "damage": 40
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.664Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

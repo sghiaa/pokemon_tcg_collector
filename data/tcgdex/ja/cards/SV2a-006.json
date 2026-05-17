@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-006",
+  "illustrator": "PLANETA Mochizuki",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/006",
+  "localId": "006",
+  "name": "リザードンex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 330,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage2",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "ブレイブウイング",
+      "effect": "このポケモンにダメカンがのっているなら、100ダメージ追加。",
+      "damage": "60+"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Fire",
+        "Fire"
+      ],
+      "name": "ばくえんのうず",
+      "effect": "このポケモンについているエネルギーを3個選び、トラッシュする。",
+      "damage": 330
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719448,
+      "avg": 1.56,
+      "low": 0.2,
+      "trend": 1.67,
+      "avg1": 1,
+      "avg7": 1.62,
+      "avg30": 1.91,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

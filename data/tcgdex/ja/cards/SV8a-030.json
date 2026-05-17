@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-030",
+  "illustrator": "Taira Akitsu",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/030",
+  "localId": "030",
+  "name": "シャワーズ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    134
+  ],
+  "hp": 130,
+  "types": [
+    "Water"
+  ],
+  "description": "水辺に 棲むが 尻尾には 魚のような ひれが 残っていて 人魚と 間違う 人もいる。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "スパイラルドレイン",
+      "effect": "このポケモンのHPを「30」回復する。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "とうしのうずしお",
+      "effect": "相手のバトルポケモンが「ポケモンex・V」なら、90ダメージ追加。",
+      "damage": "90+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.004Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

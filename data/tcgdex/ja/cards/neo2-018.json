@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "neo2-018",
+  "localId": "018",
+  "name": "カブトップス",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 56,
+      "total": 57
+    },
+    "id": "neo2",
+    "name": "遺跡をこえて...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo2/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    141
+  ],
+  "hp": 90,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "スラッシュ",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "ハイドカッター",
+      "effect": "Kabutopsに取り付けられたエネルギーカードの数に等しい多数のコインをひっくり返します。この攻撃は、ヘッド数の40回のダメージ倍になります。この方法で3つ以上のコインをひっくり返すことはできません。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

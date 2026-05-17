@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "SV2P-040",
+  "illustrator": "PLANETA Hiiragi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2P/040",
+  "localId": "040",
+  "name": "コノヨザルex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2P",
+    "name": "スノーハザード"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 320,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage2",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "アンガーグラッジ",
+      "effect": "このポケモンにダメカンを12個までのせ、のせた数×20ダメージ。",
+      "damage": "20×"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "ちきゅうなげ",
+      "damage": 150
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.255Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

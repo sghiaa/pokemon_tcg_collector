@@ -1,0 +1,88 @@
+{
+  "category": "Pokemon",
+  "id": "SV8-084",
+  "illustrator": "PLANETA Igarashi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8/084",
+  "localId": "084",
+  "name": "ケッキングex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "SV8",
+    "name": "超電ブレイカー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 340,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage2",
+  "suffix": "EX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "さぼりたいしつ",
+      "effect": "相手の場に「ポケモンex・V」がいないなら、このポケモンはワザが使えない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "グレートスイング",
+      "effect": "このポケモンについているエネルギーを1個選び、トラッシュする。",
+      "damage": 280
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.568Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 793518,
+      "avg": 0.19,
+      "low": 0.02,
+      "trend": 0.18,
+      "avg1": 0.02,
+      "avg7": 0.21,
+      "avg30": 0.19,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

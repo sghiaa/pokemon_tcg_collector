@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "M1S-009",
+  "illustrator": "Haru Akasaka",
+  "localId": "009",
+  "name": "ダダリン",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1S",
+    "name": "メガシンフォニア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    781
+  ],
+  "hp": 120,
+  "types": [
+    "Grass"
+  ],
+  "description": "海に 錨を 下して 獲物を 待ち伏せ。 大物の ホエルオーを 捕まえて 生気を 吸い取る。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "グラウンドパワー",
+      "effect": "場に自分のスタジアムが出ているなら、50ダメージ追加。",
+      "damage": "30+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.751Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

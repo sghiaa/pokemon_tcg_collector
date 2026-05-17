@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV3a-026",
+  "illustrator": "Uta",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3a/026",
+  "localId": "026",
+  "name": "グラードン",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 62,
+      "total": 92
+    },
+    "id": "SV3a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    383
+  ],
+  "hp": 130,
+  "types": [
+    "Fighting"
+  ],
+  "description": "カイオーガと 死闘の末 長い 眠りに ついた。大地の 化身と 言われる 伝説の ポケモン。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "みなぎるちから",
+      "effect": "自分の手札から「基本エネルギー」を1枚選び、自分のポケモンにつける。"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "マグマパージ",
+      "effect": "自分の場のポケモンについているエネルギーを4枚までトラッシュし、その枚数×60ダメージ。",
+      "damage": "60×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.751Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 734265,
+      "avg": 0.18,
+      "low": 0.02,
+      "trend": 0.21,
+      "avg1": 0.4,
+      "avg7": 0.18,
+      "avg30": 0.24,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

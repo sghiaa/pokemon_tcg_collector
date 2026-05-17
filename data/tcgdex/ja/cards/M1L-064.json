@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "M1L-064",
+  "illustrator": "mashu",
+  "localId": "064",
+  "name": "フシギダネ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1L",
+    "name": "メガブレイブ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    1
+  ],
+  "hp": 80,
+  "types": [
+    "Grass"
+  ],
+  "description": "生まれて しばらくの あいだ 背中の タネに 詰まった 栄養を 取って 育つ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "しばりつける",
+      "effect": "次の相手の番、このワザを受けたポケモンは、にげられない。",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 840359,
+      "avg": 10.27,
+      "low": 6.5,
+      "trend": 11.07,
+      "avg1": 12.09,
+      "avg7": 10.98,
+      "avg30": 10.54,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

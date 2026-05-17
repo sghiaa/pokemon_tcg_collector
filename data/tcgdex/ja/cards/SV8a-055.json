@@ -1,0 +1,78 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-055",
+  "illustrator": "Takeshi Nakamura",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/055",
+  "localId": "055",
+  "name": "テツノイバラ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    995
+  ],
+  "hp": 140,
+  "types": [
+    "Lightning"
+  ],
+  "description": "ある 探検記で テツノイバラと 紹介されている 物体と 一致する 特徴が ある。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "デスタプレッサー",
+      "effect": "自分の山札を上から5枚オモテにして、その中にある「未来」のカードの枚数×70ダメージ。オモテにした「未来」のカードはトラッシュし、残りのカードは山札にもどして切る。",
+      "damage": "70×"
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Lightning",
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "メガトンラリアット",
+      "damage": 140
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.004Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

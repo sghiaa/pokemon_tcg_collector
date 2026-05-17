@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV7-017",
+  "illustrator": "aspara",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7/017",
+  "localId": "017",
+  "name": "ラビフット",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 135
+    },
+    "id": "SV7",
+    "name": "ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    814
+  ],
+  "hp": 90,
+  "types": [
+    "Fire"
+  ],
+  "description": "多彩な キック技が 自慢だが 炎で 熱くなった 額で 繰り出す 頭突きも 強力。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "ローキック",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Fire",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "かえん",
+      "damage": 60
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.514Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

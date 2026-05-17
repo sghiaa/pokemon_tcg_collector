@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG2-015",
+  "localId": "015",
+  "name": "venomoth",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 48,
+      "total": 48
+    },
+    "id": "PMCG2",
+    "name": "ポケモンジャングル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    49
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "シフト",
+      "effect": "ターン中に（攻撃の前）</em> </em>、毒液のタイプを、無色以外のプレイ中の他のポクモンのタイプに変更することができます。 Venomothが眠っている、混乱し、麻痺している場合、この力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Grass"
+      ],
+      "name": "毒パウダー",
+      "effect": "コインをひっくり返します。頭の場合、防御するポケモンは混乱し、毒されます。",
+      "damage": 10
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.377Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

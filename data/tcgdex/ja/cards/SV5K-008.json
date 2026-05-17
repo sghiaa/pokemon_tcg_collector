@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "SV5K-008",
+  "illustrator": "Mizue",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5K/008",
+  "localId": "008",
+  "name": "エルフーン",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 71
+    },
+    "id": "SV5K",
+    "name": "ワイルドフォース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    547
+  ],
+  "hp": 100,
+  "types": [
+    "Grass"
+  ],
+  "description": "綿を まき散らし イタズラする。 水を かけると 重くなって 動けなくなり 観念するぞ。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "かるがるヒール",
+      "effect": "自分の番に、このカードを手札から出して進化させたとき、1回使える。自分のバトル場のポケモンのHPを、すべて回復する。その後、回復したポケモンについているエネルギーを、すべてトラッシュする。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "タネばくだん",
+      "damage": 40
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.457Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 752750,
+      "avg": 0.09,
+      "low": 0.02,
+      "trend": 0.12,
+      "avg1": 0.02,
+      "avg7": 0.11,
+      "avg30": 0.09,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

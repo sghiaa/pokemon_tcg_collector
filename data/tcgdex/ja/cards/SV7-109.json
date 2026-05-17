@@ -1,0 +1,68 @@
+{
+  "category": "Pokemon",
+  "id": "SV7-109",
+  "illustrator": "Kazumasa Yasukuni",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7/109",
+  "localId": "109",
+  "name": "ゼラオラ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 135
+    },
+    "id": "SV7",
+    "name": "ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    807
+  ],
+  "hp": 120,
+  "types": [
+    "Lightning"
+  ],
+  "description": "雷に 匹敵する スピードで 走り 大電圧を 発する ツメで 敵を 八つ裂きにする。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "コンバットサンダー",
+      "effect": "相手のベンチポケモンの数×20ダメージ追加。",
+      "damage": "20＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.515Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

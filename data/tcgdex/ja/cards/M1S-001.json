@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "M1S-001",
+  "illustrator": "Yuriko Akase",
+  "localId": "001",
+  "name": "モンジャラ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1S",
+    "name": "メガシンフォニア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    114
+  ],
+  "hp": 80,
+  "types": [
+    "Grass"
+  ],
+  "description": "ちぎれても 無限に 伸びる ツルの 奥の 正体は いまだ 解明されていない。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "どくのこな",
+      "effect": "相手のバトルポケモンをどくにする。"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ひっかける",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.750Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

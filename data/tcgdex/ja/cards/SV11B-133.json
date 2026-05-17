@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-133",
+  "illustrator": "Kazumasa Yasukuni",
+  "localId": "133",
+  "name": "ローブシン",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    534
+  ],
+  "hp": 140,
+  "types": [
+    "Fighting"
+  ],
+  "evolveFrom": "ドテッコツ",
+  "description": "コンクリートを 作る 技術は ２０００年前に ローブシンから 教わったと 考えられている。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "マスターアーツ",
+      "effect": "このポケモンについているエネルギー1個につき、このポケモンの最大HPは「＋40」される。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ふりまわす",
+      "effect": "コインを2回投げ、オモテの数×50ダメージ追加。",
+      "damage": "100+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829379,
+      "avg": 3.96,
+      "low": 3,
+      "trend": 4.31,
+      "avg1": 5.12,
+      "avg7": 4.2,
+      "avg30": 4.03,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

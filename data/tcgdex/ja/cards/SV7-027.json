@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "SV7-027",
+  "illustrator": "GOTO minori",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7/027",
+  "localId": "027",
+  "name": "ミガルーサ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 135
+    },
+    "id": "SV7",
+    "name": "ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    976
+  ],
+  "hp": 130,
+  "types": [
+    "Water"
+  ],
+  "description": "高い 再生能力を 持つ。 体の 贅肉を 捨てて 身軽になり 獲物に 突撃。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "したごしらえ",
+      "effect": "自分のトラッシュにある「ハイダイ」の枚数ぶん、このポケモンがワザを使うためのエネルギーは少なくなる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ソニックエッジ",
+      "effect": "このワザのダメージは、相手のバトルポケモンにかかっている効果を計算しない。",
+      "damage": 110
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.514Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

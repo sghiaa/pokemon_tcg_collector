@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-073",
+  "localId": "073",
+  "name": "ロケットのスノーラックス",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    143
+  ],
+  "hp": 90,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "落ち着きのない睡眠",
+      "effect": "相手の攻撃がロケットのスノーラックスにダメージを与え、ロケットのスノーラックスがすでに眠っている場合（たとえノックアウトされていても）</em>、このパワーは攻撃ポクモンに20のダメージを与えます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "崩壊",
+      "effect": "RocketのSnorlaxは現在眠っています（ダメージを受けた後）。",
+      "damage": 20
+    }
+  ],
+  "retreat": 4,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.198Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

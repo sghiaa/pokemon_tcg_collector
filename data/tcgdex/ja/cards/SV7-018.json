@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV7-018",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7/018",
+  "localId": "018",
+  "name": "エースバーンex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 135
+    },
+    "id": "SV7",
+    "name": "ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 320,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage2",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "フレアストライク",
+      "effect": "次の自分の番、このポケモンは「フレアストライク」が使えない。",
+      "damage": 280
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fighting",
+        "Darkness"
+      ],
+      "name": "ガーネットボレー",
+      "effect": "相手のポケモン1匹に、180ダメージ。［ベンチは弱点・抵抗力を計算しない。］"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 0,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.514Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

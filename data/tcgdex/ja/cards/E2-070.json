@@ -1,0 +1,68 @@
+{
+  "category": "Pokemon",
+  "id": "E2-070",
+  "localId": "070",
+  "name": "猟犬-070/092",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 92,
+      "total": 92
+    },
+    "id": "E2",
+    "name": "地図にない町"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    229
+  ],
+  "hp": 70,
+  "types": [
+    "Darkness"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "花火",
+      "effect": "コインをひっくり返します。尾の場合は、猟犬に取り付けられた消防剤カードを捨ててください。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "暗い衝撃",
+      "effect": "ディフェンディングポケモンは、敵の次のターンの終わりまで、ポックを使用できません。",
+      "damage": 40
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.754Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

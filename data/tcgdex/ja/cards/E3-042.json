@@ -1,0 +1,68 @@
+{
+  "category": "Pokemon",
+  "id": "E3-042",
+  "localId": "042",
+  "name": "キングドラ",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 87,
+      "total": 90
+    },
+    "id": "E3",
+    "name": "海からの風"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    230
+  ],
+  "hp": 120,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ウォーターサイクロン",
+      "effect": "ターン中（攻撃前）に好きなように、アクティブなポクモンからベンチ付きポクモンの1に水エネルギーカードを移動できます。 Kingdraが特別な状態の影響を受けている場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "急流",
+      "effect": "コインをひっくり返します。頭の場合は、ディフェンディングポケモンに取り付けられた1つのエネルギーカードを捨ててください。",
+      "damage": 50
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.588Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

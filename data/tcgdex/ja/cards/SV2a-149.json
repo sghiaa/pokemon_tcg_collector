@@ -1,0 +1,85 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-149",
+  "illustrator": "Sanosuke Sakuma",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/149",
+  "localId": "149",
+  "name": "カイリュー",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    149
+  ],
+  "hp": 180,
+  "types": [
+    "Dragon"
+  ],
+  "description": "広い 海の どこかには カイリューだけが 集まって 暮らす 島が あるらしい。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ジェットクルーズ",
+      "effect": "このポケモンがいるかぎり、自分のポケモン全員のにげるためのエネルギーは、すべてなくなる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Lightning"
+      ],
+      "name": "りゅうのはどう",
+      "effect": "自分の山札を上から2枚トラッシュする。",
+      "damage": 180
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719602,
+      "avg": 1,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.16,
+      "avg7": 0.17,
+      "avg30": 0.78,
+      "avg-holo": 2.88,
+      "low-holo": 0.05,
+      "trend-holo": 8.41,
+      "avg1-holo": 0.35,
+      "avg7-holo": 13.23,
+      "avg30-holo": 6.64
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV9a-033",
+  "illustrator": "rika",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9a/033",
+  "localId": "033",
+  "name": "オーガポン いどのめん",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "SV9a",
+    "name": "熱風のアリーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    1017
+  ],
+  "hp": 110,
+  "types": [
+    "Water"
+  ],
+  "description": "こんこんと 湧き出る 水のように 絶え間なく 技を 繰りだし続ける 攻守に 優れた 姿。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "みずかぐら",
+      "effect": "自分の山札から「基本エネルギー」を1枚選び、自分のポケモンにつける。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Colorless"
+      ],
+      "name": "バブルドレイン",
+      "effect": "このポケモンのHPを「30」回復する。",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.752Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

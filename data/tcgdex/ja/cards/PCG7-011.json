@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "PCG7-011",
+  "localId": "011",
+  "name": "キングドラ（デルタ種）",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 52,
+      "total": 52
+    },
+    "id": "PCG7",
+    "name": "ホロンの幻影"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    230
+  ],
+  "hp": 110,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ドラゴンの呪い",
+      "effect": "ターン中（攻撃の前に）、KingdraがアクティブなPokã©Monである場合、カードにDeltaを使用した相手のPokã©Monの1つに2つのダメージカウンターを入れることができます。 Kingdraが特別な状態の影響を受けている場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "余分な炎",
+      "effect": "防御ポケモンがポケモンエクスの場合、この攻撃は30ダメージに加えて30ダメージを与えます。"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Metal",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ヒートブラスト",
+      "damage": 80
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.698Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

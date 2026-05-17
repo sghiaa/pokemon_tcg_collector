@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "PCG2-044",
+  "localId": "044",
+  "name": "メタグロス",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 82,
+      "total": 82
+    },
+    "id": "PCG2",
+    "name": "蒼空の激突"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    376
+  ],
+  "hp": 100,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "スーパー接続",
+      "effect": "ターン中に（攻撃の前に）、廃棄物の山を検索して、サイキックまたはメタルのエネルギーカードを検索し、アクティブなPokã©Monに添付することができます。次に、そのpokã©Monに1つのダメージカウンターを置きます。 Metagrossが特別な状態の影響を受ける場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "リンクブラスト",
+      "effect": "Metagrossと防御ポケモンのエネルギーが異なるエネルギーを持っている場合、この攻撃のベースダメージは70ではなく40です。",
+      "damage": 70
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.015Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

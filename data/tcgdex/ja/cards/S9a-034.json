@@ -1,0 +1,98 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-034",
+  "illustrator": "Atsushi Furusawa",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/034",
+  "localId": "034",
+  "name": "エルレイド",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    475
+  ],
+  "hp": 160,
+  "types": [
+    "Psychic"
+  ],
+  "description": "武人と 呼ばれる ポケモン。 なにかを 守るためで なければ 肘の 刀は 使わない。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "バディキャッチ",
+      "effect": "自分の番に1回使える。自分の山札からサポートを1枚選び、相手に見せて、手札に加える。そして山札を切る。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "らせんぎり",
+      "effect": "このポケモンについているエネルギーを1個選び、ベンチポケモンにつけ替える。",
+      "damage": 160
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.821Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 609744,
+      "avg": 0.19,
+      "low": 0.02,
+      "trend": 1.58,
+      "avg1": 0.06,
+      "avg7": 0.19,
+      "avg30": 5.34,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

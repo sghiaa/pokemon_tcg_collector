@@ -1,0 +1,58 @@
+{
+  "category": "Trainer",
+  "id": "M2-102",
+  "illustrator": "Studio Bora Inc.",
+  "localId": "102",
+  "name": "ポケモンいれかえ",
+  "rarity": "Ultra Rare",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 116
+    },
+    "id": "M2",
+    "name": "インフェルノX"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "effect": "自分のバトルポケモンをベンチポケモンと入れ替える。",
+  "trainerType": "Item",
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.936Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 850609,
+      "avg": 0.38,
+      "low": 0.05,
+      "trend": 0.46,
+      "avg1": 0.38,
+      "avg7": 0.5,
+      "avg30": 0.39,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

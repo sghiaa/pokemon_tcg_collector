@@ -1,0 +1,80 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-108",
+  "illustrator": "PLANETA Mochizuki",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/108",
+  "localId": "108",
+  "name": "レックウザVMAX",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 320,
+  "types": [
+    "Dragon"
+  ],
+  "stage": "VMAX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "そうくうのはどう",
+      "effect": "自分の番に1回使える。自分の手札をすべてトラッシュし、山札を3枚引く。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Lightning"
+      ],
+      "name": "ダイバースト",
+      "effect": "このポケモンについているまたはタイプのどちらかの基本エネルギーを好きなだけトラッシュし、その枚数×80ダメージ追加。",
+      "damage": "20＋"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "E",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687670,
+      "avg": 3.75,
+      "low": 1.2,
+      "trend": 1.44,
+      "avg1": 1.61,
+      "avg7": 2.27,
+      "avg30": 4.2,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-032",
+  "illustrator": "Oku",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/032",
+  "localId": "032",
+  "name": "オニゴーリ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    362
+  ],
+  "hp": 120,
+  "types": [
+    "Water"
+  ],
+  "description": "空気中の 水分を 一瞬で 凍らせることで 獲物が 逃げられないように する。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "ダメージビート",
+      "effect": "相手のバトルポケモンにのっているダメカンの数×20ダメージ。",
+      "damage": "20×"
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "クレイジーヘッズ",
+      "effect": "このポケモンについているエネルギーを1個選び、トラッシュする。",
+      "damage": 140
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

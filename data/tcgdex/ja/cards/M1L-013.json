@@ -1,0 +1,96 @@
+{
+  "category": "Pokemon",
+  "id": "M1L-013",
+  "illustrator": "5ban Graphics",
+  "localId": "013",
+  "name": "メガバクーダex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1L",
+    "name": "メガブレイブ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    323
+  ],
+  "hp": 340,
+  "types": [
+    "Fire"
+  ],
+  "evolveFrom": "ドンメル",
+  "description": "",
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "あぶりやき",
+      "effect": "相手のバトルポケモンがやけどなら、160ダメージ追加。",
+      "damage": "80+"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ボルケーノメテオ",
+      "effect": "このポケモンについているエネルギーを2個選び、トラッシュする。",
+      "damage": 280
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 4,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 840162,
+      "avg": 0.18,
+      "low": 0.02,
+      "trend": 0.17,
+      "avg1": 0.09,
+      "avg7": 0.2,
+      "avg30": 0.18,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

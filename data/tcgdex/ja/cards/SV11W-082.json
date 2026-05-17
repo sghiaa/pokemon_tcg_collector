@@ -1,0 +1,64 @@
+{
+  "category": "Trainer",
+  "id": "SV11W-082",
+  "illustrator": "Toyste Beach",
+  "localId": "082",
+  "name": "ブレイブバングル",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": true,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "pokeball",
+      "variantId": "3739bbtj3i910y5ynn9xc6ryf"
+    }
+  ],
+  "effect": "このカードをつけているポケモン（「ルールを持つポケモン」をのぞく）が使うワザの、相手のバトル場の「ポケモンex」へのダメージは「+30」される。",
+  "trainerType": "Tool",
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829085,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.06,
+      "avg1": 0.02,
+      "avg7": 0.05,
+      "avg30": 0.04,
+      "avg-holo": 0.32,
+      "low-holo": 0.03,
+      "trend-holo": 0.26,
+      "avg1-holo": 0.45,
+      "avg7-holo": 0.25,
+      "avg30-holo": 0.31
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-024",
+  "illustrator": "cochi8i",
+  "localId": "024",
+  "name": "バニプッチ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": true,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "pokeball",
+      "variantId": "3739bbtj3i910y5ynn9xc6ryf"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "masterball",
+      "variantId": "2asus05yghmpd1ud1sdmlq3as4e"
+    }
+  ],
+  "dexId": [
+    582
+  ],
+  "hp": 60,
+  "types": [
+    "Water"
+  ],
+  "description": "マイナス５０度の 息を 吐く。 雪の 結晶を 作って あたりに 雪を 降らせる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "たたく",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "アイスエッジ",
+      "effect": "コインを1回投げオモテなら、20ダメージ追加。",
+      "damage": "20+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "x2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.240Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829026,
+      "avg": 0.11,
+      "low": 0.02,
+      "trend": 0.12,
+      "avg1": 0.02,
+      "avg7": 0.08,
+      "avg30": 0.05,
+      "avg-holo": 0.36,
+      "low-holo": 0.04,
+      "trend-holo": 0.16,
+      "avg1-holo": 0.3,
+      "avg7-holo": 0.14,
+      "avg30-holo": 0.32
+    },
+    "tcgplayer": null
+  }
+}

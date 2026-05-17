@@ -1,0 +1,86 @@
+{
+  "category": "Pokemon",
+  "id": "E4-030",
+  "localId": "030",
+  "name": "政治",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 88,
+      "total": 91
+    },
+    "id": "E4",
+    "name": "裂けた大地"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    186
+  ],
+  "hp": 110,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "突然の成長",
+      "effect": "あなたの手から政治に任意の数の基本的なエネルギーカードを添付してください。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "カエルホップ",
+      "effect": "コインをひっくり返します。頭の場合、この攻撃は30ダメージに加えて20ダメージを与えます。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "エネルギースプラッシュ",
+      "effect": "ベンチ付きポケモンの1つまたは2つに政治的に取り付けられた2つの水エネルギーカードを移動します。 （同じポケモンまたはそれぞれ1つの両方を2つの異なるポケモンに置くことができます。）ベンチポケモンがない場合は、この効果を無視してください。",
+      "damage": 70
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.663Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

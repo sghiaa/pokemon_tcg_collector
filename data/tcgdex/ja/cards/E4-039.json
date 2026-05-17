@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "E4-039",
+  "localId": "039",
+  "name": "ライコウ",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 88,
+      "total": 91
+    },
+    "id": "E4",
+    "name": "裂けた大地"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    243
+  ],
+  "hp": 70,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "純粋な体",
+      "effect": "手からライコウに稲妻エネルギーカードを取り付けるには、ライコウに取り付けられたエネルギーカードを捨てる必要があります。 （稲妻エネルギーを取り付けてから、ライコウからエネルギーカードを捨てます。）"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "稲妻球",
+      "effect": "コインをひっくり返すことができます。頭の場合は、ライコウに取り付けられたすべての稲妻エネルギーカードを捨ててください。この攻撃は、この方法で破棄されたエネルギーカードごとに40のダメージと20のダメージを与えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.664Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

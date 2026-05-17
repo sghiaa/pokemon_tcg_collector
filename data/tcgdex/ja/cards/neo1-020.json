@@ -1,0 +1,69 @@
+{
+  "category": "Pokemon",
+  "id": "neo1-020",
+  "localId": "020",
+  "name": "キラバ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "neo1",
+    "name": "金、銀、新世界へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo1/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    156
+  ],
+  "hp": 70,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Fire"
+      ],
+      "name": "煙幕",
+      "effect": "防衛ポケモンが相手の次のターン中に攻撃を試みた場合、対戦相手はコインをひっくり返します。尾の場合、その攻撃は何もしません。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Fire"
+      ],
+      "name": "char",
+      "effect": "防御ポケモンにチャーカウンターがない場合は、コインをひっくり返します。頭の場合は、チャーカウンターを置きます。チャーカウンターでは、相手がターンするたびにコインをひっくり返す必要があります。尾の場合、そのチャーカウンターでポケモンに2つのダメージカウンターを入れます。 （Char Countersがプレイしている限り、ポケモンにとどまります。）",
+      "damage": 30
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

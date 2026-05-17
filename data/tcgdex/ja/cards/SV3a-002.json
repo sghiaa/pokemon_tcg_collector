@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV3a-002",
+  "illustrator": "Gemi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3a/002",
+  "localId": "002",
+  "name": "ラプラス",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 62,
+      "total": 92
+    },
+    "id": "SV3a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    131
+  ],
+  "hp": 110,
+  "types": [
+    "Water"
+  ],
+  "description": "寒さに 強く 氷の 海も 平気。 皮膚は スベスベで 少しだけ ひんやり しているよ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ふかもぐり",
+      "effect": "自分のトラッシュから基本エネルギーを3枚まで選び、相手に見せて、手札に加える。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "フリーズドライ",
+      "effect": "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.750Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 734241,
+      "avg": 0.06,
+      "low": 0.02,
+      "trend": 0.06,
+      "avg1": 0.05,
+      "avg7": 0.07,
+      "avg30": 0.07,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

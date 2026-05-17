@@ -1,0 +1,93 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-057",
+  "illustrator": "Mina Nakai",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/057",
+  "localId": "057",
+  "name": "オコリザル",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    57
+  ],
+  "hp": 120,
+  "types": [
+    "Fighting"
+  ],
+  "description": "だれかの 視線を 感じただけで 猛烈に 怒りだす。 そして 目が合った ものを 追いかけるのだ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "がなりたてる",
+      "effect": "このポケモンをこんらんにする。",
+      "damage": 40
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "げきこうスマッシュ",
+      "effect": "このポケモンがこんらんでないなら、このワザは失敗。",
+      "damage": 150
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719499,
+      "avg": 0.37,
+      "low": 0.02,
+      "trend": 0.31,
+      "avg1": 0.1,
+      "avg7": 0.1,
+      "avg30": 0.28,
+      "avg-holo": 1.72,
+      "low-holo": 0.3,
+      "trend-holo": 1.46,
+      "avg1-holo": 1.45,
+      "avg7-holo": 1.34,
+      "avg30-holo": 1.58
+    },
+    "tcgplayer": null
+  }
+}

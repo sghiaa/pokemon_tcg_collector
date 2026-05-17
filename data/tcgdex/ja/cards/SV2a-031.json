@@ -1,0 +1,93 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-031",
+  "illustrator": "Teeziro",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/031",
+  "localId": "031",
+  "name": "ニドクイン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    31
+  ],
+  "hp": 170,
+  "types": [
+    "Darkness"
+  ],
+  "description": "背中の 棘の 隙間に 子どもを 乗せて あやす。 そのときに 毒が 出ることは けっして ないのだ。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "クイーンプレス",
+      "effect": "次の相手の番、このポケモンはたねポケモンからワザのダメージを受けない。",
+      "damage": 90
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "つきたおし",
+      "damage": 160
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719473,
+      "avg": 0.88,
+      "low": 0.02,
+      "trend": 0.3,
+      "avg1": 0.1,
+      "avg7": 0.1,
+      "avg30": 0.57,
+      "avg-holo": 1.81,
+      "low-holo": 0.02,
+      "trend-holo": 1.98,
+      "avg1-holo": 0.49,
+      "avg7-holo": 2.12,
+      "avg30-holo": 1.9
+    },
+    "tcgplayer": null
+  }
+}

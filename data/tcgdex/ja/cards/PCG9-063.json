@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "PCG9-063",
+  "localId": "063",
+  "name": "トロピウス（デルタ種）",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 68,
+      "total": 68
+    },
+    "id": "PCG9",
+    "name": "さいはての攻防"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    357
+  ],
+  "hp": 70,
+  "types": [
+    "Metal"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "熱帯治癒",
+      "effect": "ターン中に、トロピウスを手からベンチに置くと、すべての特別な条件、投獄マーカー、およびPokã©Monから衝撃波マーカーを削除できます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Metal"
+      ],
+      "name": "粉砕",
+      "effect": "トロピウスに取り付けられたエネルギーの量を10回損傷します。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.954Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

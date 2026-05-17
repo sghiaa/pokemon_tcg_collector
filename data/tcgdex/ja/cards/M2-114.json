@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "M2-114",
+  "illustrator": "Kinu Nishimura",
+  "localId": "114",
+  "name": "メガミミロップex",
+  "rarity": "Special illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 116
+    },
+    "id": "M2",
+    "name": "インフェルノX"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    428
+  ],
+  "hp": 330,
+  "types": [
+    "Colorless"
+  ],
+  "evolveFrom": "ミミロル",
+  "description": "",
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "しっぷうづき",
+      "effect": "この番に、このポケモンがベンチからバトル場に出ていたなら、170ダメージ追加。",
+      "damage": "60+"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スパイクホッパー",
+      "effect": "このワザのダメージは、相手のバトルポケモンにかかっている効果を計算しない。",
+      "damage": 160
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.936Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 850622,
+      "avg": 8.31,
+      "low": 6,
+      "trend": 8.66,
+      "avg1": 8.93,
+      "avg7": 8.53,
+      "avg30": 8.44,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "SV5a-082",
+  "illustrator": "PLANETA Hiiragi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5a/082",
+  "localId": "082",
+  "name": "サケブシッポex",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 96
+    },
+    "id": "SV5a",
+    "name": "クリムゾンヘイズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 190,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Basic",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ぜっきょう",
+      "effect": "このワザは、後攻プレイヤーの最初の番にだけ使える。次の相手の番、相手は手札からサポートを出して使えない。"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "かみくだく",
+      "effect": "相手のバトルポケモンについているエネルギーを1個選び、トラッシュする。",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.022Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

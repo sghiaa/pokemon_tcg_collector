@@ -1,0 +1,43 @@
+{
+  "category": "Trainer",
+  "id": "SV2a-157",
+  "illustrator": "Toyste Beach",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/157",
+  "localId": "157",
+  "name": "安全ゴーグル",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "このカードをつけているたねポケモンの弱点は、すべてなくなる。",
+  "trainerType": "Tool",
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-078",
+  "illustrator": "Hasuno",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/078",
+  "localId": "078",
+  "name": "ブロロローム",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    966
+  ],
+  "hp": 140,
+  "types": [
+    "Metal"
+  ],
+  "description": "排気音で 激しく 威嚇する。 円筒形の 口から べろを 出して 毒液を まき散らす。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "まきかえす",
+      "effect": "前の相手の番に、ワザのダメージで、自分のポケモンがきぜつしていたなら、90ダメージ追加。",
+      "damage": "30+"
+    },
+    {
+      "cost": [
+        "Metal",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "つっぱしる",
+      "effect": "ウラが出るまでコインを投げ、オモテの数×100ダメージ。",
+      "damage": "100×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

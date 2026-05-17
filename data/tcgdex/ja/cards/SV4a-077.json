@@ -1,0 +1,62 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-077",
+  "illustrator": "Mina Nakai",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/077",
+  "localId": "077",
+  "name": "ピィ",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    173
+  ],
+  "hp": 30,
+  "types": [
+    "Psychic"
+  ],
+  "description": "お星さまのような シルエット。 その姿から 流れ星に乗って やって来ると 信じられている。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "name": "にぎにぎドロー",
+      "effect": "自分の手札が7枚になるように、山札を引く。"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 0,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.480Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "PCG3-030",
+  "localId": "030",
+  "name": "Delibird",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 84,
+      "total": 85
+    },
+    "id": "PCG3",
+    "name": "ロケット団の逆襲"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    225
+  ],
+  "hp": 70,
+  "types": [
+    "Water"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ギフト交換",
+      "effect": "ターン中（攻撃の前に）、DelibirdがアクティブなPokã©Monである場合、1枚のカードを手からデッキにシャッフルすることができます。次に、カードを描きます。 Delibirdが特別な状態の影響を受ける場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "お土産",
+      "effect": "3コインをフリップします。それらの1つがヘッドである場合、防御ポケモンに4つのダメージカウンターを入れます。 2つがヘッドの場合は、防御ポケモンから1つのダメージカウンターを取り外します。それらがすべてヘッドである場合、ディフェンディングポケモンに10のダメージカウンターを入れます。それらのすべてが尾の場合、防御ポケモンからすべてのダメージカウンターを削除します。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.234Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

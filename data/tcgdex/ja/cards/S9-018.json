@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "S9-018",
+  "illustrator": "otumami",
+  "image": "https://assets.tcgdex.net/ja/S/S9/018",
+  "localId": "018",
+  "name": "ファイヤー",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 127
+    },
+    "id": "S9",
+    "name": "スターバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    146
+  ],
+  "hp": 120,
+  "types": [
+    "Fire"
+  ],
+  "description": "羽ばたくと 翼の 炎が 赤く 美しく きらめく 伝説の 鳥ポケモンの １匹。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "れっかのつばさ",
+      "effect": "このポケモンにダメカンがのっているなら、70ダメージ追加。このワザのダメージは弱点を計算しない。",
+      "damage": "20＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.288Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 605869,
+      "avg": 0.11,
+      "low": 0.04,
+      "trend": 0.19,
+      "avg1": 0.07,
+      "avg7": 0.16,
+      "avg30": 0.15,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

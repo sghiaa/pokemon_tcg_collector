@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "E2-016",
+  "localId": "016",
+  "name": "アルカニン-016/092",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 92,
+      "total": 92
+    },
+    "id": "E2",
+    "name": "地図にない町"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    59
+  ],
+  "hp": 90,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "name": "極端な速度",
+      "effect": "あなたはそれに取り付けられた各エネルギーについてアルカニンを後退させるために無色の少ない支払いをします。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "火の打撃",
+      "effect": "この攻撃を使用すると、アルカニンに取り付けられた火災エネルギーカードを廃棄することができます。そうした場合は、廃棄した火災エネルギーカードの数に等しい数のコインをひっくり返します。この攻撃は、30のダメージに加えて、各ヘッドに対してさらに30のダメージを与えます。"
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "SV2D-083",
+  "illustrator": "Mina Nakai",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2D/083",
+  "localId": "083",
+  "name": "リキキリン",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2D",
+    "name": "クレイバースト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    981
+  ],
+  "hp": 140,
+  "types": [
+    "Colorless"
+  ],
+  "description": "頭と 尻尾の ２つの 脳波が 同期したことで エスパーパワーは キリンリキの １０倍 アップした。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "どっちかフェイス",
+      "effect": "自分または相手のどちらかを選び、選ばれたプレイヤーは、手札をすべて山札にもどして切る。その後、選ばれたプレイヤーは山札を4枚引く。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "パワービーム",
+      "damage": 130
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.256Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

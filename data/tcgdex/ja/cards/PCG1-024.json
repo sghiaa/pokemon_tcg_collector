@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "PCG1-024",
+  "localId": "024",
+  "name": "Moltres ex",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 82,
+      "total": 82
+    },
+    "id": "PCG1",
+    "name": "伝説の飛翔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    146
+  ],
+  "hp": 110,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "伝説的な上昇",
+      "effect": "ターン中に、Moltre Exを手からベンチに置くと、Moltre exでアクティブなPokã©Monの1を切り替えることができます。そうした場合、Pokã©Monに取り付けられた数の基本的な火エネルギーカードをMoltres exに移動することもできます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Colorless"
+      ],
+      "name": "炎をつぶします",
+      "effect": "Moltres Exに取り付けられたエネルギーカードを廃棄することができます。もしそうなら、防御するポケモンは混乱しています。",
+      "damage": 60
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.015Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "E5-032",
+  "localId": "032",
+  "name": "swinub",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 88,
+      "total": 91
+    },
+    "id": "E5",
+    "name": "神秘なる山"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st Edition"
+      ],
+      "variantId": "2fnyg4g532wu1466u4mbwpu2o1e"
+    }
+  ],
+  "dexId": [
+    220
+  ],
+  "hp": 50,
+  "types": [
+    "Water"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ラム",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "凍る息",
+      "effect": "コインをひっくり返します。頭の場合、防御ポケモンは麻痺しています。尾の場合、防御ポケモンは今眠っています。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.663Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

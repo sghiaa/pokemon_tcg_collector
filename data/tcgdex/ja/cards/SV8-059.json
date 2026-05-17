@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV8-059",
+  "illustrator": "Ebila",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8/059",
+  "localId": "059",
+  "name": "ハバタクカミ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "SV8",
+    "name": "超電ブレイカー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    987
+  ],
+  "hp": 90,
+  "types": [
+    "Psychic"
+  ],
+  "description": "とある 書物に 登場する ハバタクカミという 生物と 似た 特徴を 持つ ポケモン。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "まどわしうつす",
+      "effect": "自分のベンチの「古代」のポケモンを1匹選び、選んだポケモンにのっているダメカンをすべて、相手のバトルポケモンにのせ替える。"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Psychic"
+      ],
+      "name": "ムーンフォース",
+      "effect": "次の相手の番、このワザを受けたポケモンが使うワザのダメージは「-30」される。",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.567Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

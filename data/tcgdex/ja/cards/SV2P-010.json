@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "SV2P-010",
+  "illustrator": "Pani Kobayashi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2P/010",
+  "localId": "010",
+  "name": "アノクサ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2P",
+    "name": "スノーハザード"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    946
+  ],
+  "hp": 40,
+  "types": [
+    "Grass"
+  ],
+  "description": "成仏できない 魂が 風に 吹かれているうち 枯草を 巻き込んで ポケモンになった。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "かぜにのる",
+      "effect": "コインを1回投げオモテなら、このポケモンをベンチポケモンと入れ替える。",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.255Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

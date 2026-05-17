@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV7-026",
+  "illustrator": "Dsuke",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7/026",
+  "localId": "026",
+  "name": "カジリガメ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 135
+    },
+    "id": "SV7",
+    "name": "ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    834
+  ],
+  "hp": 140,
+  "types": [
+    "Water"
+  ],
+  "description": "岸辺に 潜み 獲物が 水を 飲みに 来たところを 首を 長く 伸ばして がぶりと 噛みつく。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "てっぺきシェル",
+      "effect": "このポケモンは、相手のポケモンから「200」以上のワザのダメージを受けない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ハードクランチ",
+      "effect": "相手のバトルポケモンにダメカンがのっているなら、80ダメージ追加。",
+      "damage": "80＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.514Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

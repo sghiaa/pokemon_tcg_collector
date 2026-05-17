@@ -1,0 +1,96 @@
+{
+  "category": "Pokemon",
+  "id": "PCG4-093",
+  "localId": "093",
+  "name": "ティラニターエクス",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "PCG4",
+    "name": "金の空、銀の海"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    248
+  ],
+  "hp": 160,
+  "types": [
+    "Darkness"
+  ],
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "粉砕",
+      "effect": "プレイ中のスタジアムカードを捨ててください。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "脱線",
+      "effect": "防御ポケモンに取り付けられた特別なエネルギーカードを捨てます。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "ミックスアップ",
+      "effect": "あなたの対戦相手は彼または彼女のデッキの一番上のカードを捨てます。",
+      "damage": 70
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Darkness",
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "コントロールを失う",
+      "effect": "デッキのトップ3カードを捨ててください。",
+      "damage": 120
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.569Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

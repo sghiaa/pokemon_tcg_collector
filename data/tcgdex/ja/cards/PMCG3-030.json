@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG3-030",
+  "localId": "030",
+  "name": "ハンター",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 48,
+      "total": 48
+    },
+    "id": "PMCG3",
+    "name": "化石の秘密"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    93
+  ],
+  "hp": 50,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "透明性",
+      "effect": "攻撃がハンターに何かをするときはいつでも、コインをひっくり返します。頭の場合は、ダメージを含む、その攻撃のすべての影響をhaunterに行うことを防ぎます。このパワーは機能しなくなり、ハンターは特別な状態の影響を受けます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "悪夢",
+      "effect": "防御ポケモンは今眠っています。",
+      "damage": 10
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.378Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

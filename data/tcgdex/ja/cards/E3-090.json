@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "E3-090",
+  "localId": "090",
+  "name": "ルギア",
+  "rarity": "Secret Rare",
+  "set": {
+    "cardCount": {
+      "official": 87,
+      "total": 90
+    },
+    "id": "E3",
+    "name": "海からの風"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    249
+  ],
+  "hp": 80,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "クリスタルタイプ",
+      "effect": "手からLugiaに火、水、またはサイキックベーシックエネルギーカードを取り付けると、ルギアのタイプ（色）はターンの終わりまでそのエネルギーカードのタイプと同じになります。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Fire"
+      ],
+      "name": "サイキック",
+      "effect": "この攻撃は、防御ポケモンに添付されているエネルギーカードの数の10倍のダメージを与えます。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Fire",
+        "Colorless"
+      ],
+      "name": "蒸気爆発",
+      "effect": "Lugiaに取り付けられたエネルギーカードを廃棄します。",
+      "damage": 50
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.588Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "PCG4-068",
+  "localId": "068",
+  "name": "Poliwrath",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "PCG4",
+    "name": "金の空、銀の海"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    62
+  ],
+  "hp": 120,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "スパイラルスワール",
+      "effect": "Poliwrathがあなたのアクティブなポカモンであり、相手の攻撃によるダメージによってノックアウトされた場合、攻撃するポケモンは今混乱しています。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "ビートダウン",
+      "effect": "防御ポケモンが暗闇のポケモンであるか、その名前が暗い場合、この攻撃は40ダメージと30のダメージを与えます。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ハイパースプラッシュ",
+      "effect": "防御ポケモンがステージ2の進化したポケモンである場合、この攻撃は60ダメージに加えて30ダメージを与えます。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.569Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

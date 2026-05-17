@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-121",
+  "illustrator": "miki kudo",
+  "localId": "121",
+  "name": "ムンナ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    517
+  ],
+  "hp": 70,
+  "types": [
+    "Psychic"
+  ],
+  "description": "ムンナに 夢を 食べられてしまうと 夢の 内容を 忘れてしまう。 つねに 空中に 浮かんでいる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ねむる",
+      "effect": "このポケモンをねむりにする。このポケモンのHPを「30」回復する。"
+    },
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "つぶやく",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "x2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829365,
+      "avg": 4.48,
+      "low": 3.95,
+      "trend": 5.03,
+      "avg1": 4.99,
+      "avg7": 5.29,
+      "avg30": 4.71,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

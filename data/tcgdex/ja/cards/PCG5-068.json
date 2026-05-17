@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "PCG5-068",
+  "localId": "068",
+  "name": "Altaria Ex",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG5",
+    "name": "まぼろしの森"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    334
+  ],
+  "hp": 100,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ミスト",
+      "effect": "ステージ2の進化したポカモン（あなたと対戦相手の両方）からの攻撃によってaltaria Exに与えられた損害は30減少します（脱力感と抵抗を適用した後）。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ダイビング",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Water",
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "ドラゴンミスト",
+      "effect": "この攻撃の損傷は、抵抗、ポケの提唱、ポケボディ、または防御ポケモンに対するその他の影響の影響を受けません。",
+      "damage": 70
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.315Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

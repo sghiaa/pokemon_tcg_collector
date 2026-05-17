@@ -1,0 +1,96 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-109",
+  "illustrator": "Shinji Kanda",
+  "localId": "109",
+  "name": "ガマゲロゲ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    537
+  ],
+  "hp": 170,
+  "types": [
+    "Water"
+  ],
+  "evolveFrom": "ガマガル",
+  "description": "頭の コブから 神経を マヒさせる 液体を 飛ばす。 振動で 相手を 苦しめる。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "りんしょう",
+      "effect": "自分の場の、ワザ「りんしょう」を持つポケモンの数×70ダメージ。",
+      "damage": "70x"
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ハイパーボイス",
+      "damage": 160
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829352,
+      "avg": 51.54,
+      "low": 36,
+      "trend": 53.07,
+      "avg1": 47.72,
+      "avg7": 48.19,
+      "avg30": 51.53,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

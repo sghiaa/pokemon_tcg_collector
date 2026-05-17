@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-041",
+  "illustrator": "Nisota Niso",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/041",
+  "localId": "041",
+  "name": "ゼラオラVMAX",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 320,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "VMAX",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Lightning"
+      ],
+      "name": "リアクトパルス",
+      "effect": "相手の場の特性を持つポケモンの数×60ダメージ。",
+      "damage": "60×"
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "ダイフィスト",
+      "effect": "このポケモンについているエネルギーを2個選び、トラッシュする。",
+      "damage": 240
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-104",
+  "illustrator": "Shinya Komatsu",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/104",
+  "localId": "104",
+  "name": "カラカラ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    104
+  ],
+  "hp": 70,
+  "types": [
+    "Fighting"
+  ],
+  "description": "死んだ 母親の 骨を 被る。 夢を 見て 泣くことも あるけど 涙を 流すたびに 強くなる。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "おうえんボーン",
+      "effect": "このポケモンがベンチにいるかぎり、自分の「ガラガラ」が使うワザの、相手のバトルポケモンへのダメージは「+30」される。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "にどたたき",
+      "effect": "コインを2回投げ、オモテの数×10ダメージ。",
+      "damage": "10×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719557,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.1,
+      "avg1": 0.15,
+      "avg7": 0.13,
+      "avg30": 0.05,
+      "avg-holo": 2.14,
+      "low-holo": 0.03,
+      "trend-holo": 2.81,
+      "avg1-holo": 0.35,
+      "avg7-holo": 1.45,
+      "avg30-holo": 2.38
+    },
+    "tcgplayer": null
+  }
+}

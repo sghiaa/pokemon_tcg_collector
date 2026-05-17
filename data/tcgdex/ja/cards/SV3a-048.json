@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "SV3a-048",
+  "illustrator": "Tonji Matsuno",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3a/048",
+  "localId": "048",
+  "name": "ザシアン",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 62,
+      "total": 92
+    },
+    "id": "SV3a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    888
+  ],
+  "hp": 120,
+  "types": [
+    "Metal"
+  ],
+  "description": "あらゆるものを 切り捨てるさまから 妖精王の剣 と 呼ばれ 敵味方に 恐れ崇められた。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Metal"
+      ],
+      "name": "てつのほうこう",
+      "effect": "自分のトラッシュから「基本エネルギー」を1枚選び、ベンチポケモンにつける。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Metal",
+        "Metal",
+        "Colorless"
+      ],
+      "name": "ブレイブキャリバー",
+      "effect": "次の自分の番、このポケモンはワザが使えない。",
+      "damage": 130
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.753Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

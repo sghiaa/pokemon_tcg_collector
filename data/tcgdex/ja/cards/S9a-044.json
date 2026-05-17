@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-044",
+  "illustrator": "Shin Nagasawa",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/044",
+  "localId": "044",
+  "name": "ヒスイ ジュナイパーV",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 220,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Basic",
+  "suffix": "V",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "やまがり",
+      "effect": "自分の山札から好きなカードを2枚まで選び、手札に加える。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "きんせつしゃげき",
+      "effect": "このワザのダメージは、相手のバトルポケモンにかかっている効果を計算しない。",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.821Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "PCG8-009",
+  "localId": "009",
+  "name": "スワロット",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 75,
+      "total": 75
+    },
+    "id": "PCG8",
+    "name": "きせきの結晶"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    317
+  ],
+  "hp": 80,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "選択して選択します",
+      "effect": "燃やされたり毒されたり、眠ったり混乱したりするかのいずれかを選択します。防御ポケモンは現在、両方の特別な条件の影響を受けています。"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "反応毒",
+      "effect": "50のダメージと、防御ポケモンに影響を与える特別な状態ごとに20のダメージをさらに20回かけます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:49.494Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

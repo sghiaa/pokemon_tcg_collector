@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "SV10-033",
+  "illustrator": "Nurikabe",
+  "image": "https://assets.tcgdex.net/ja/SV/SV10/033",
+  "localId": "033",
+  "name": "ロケット団のサンダー",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "SV10",
+    "name": "ロケット団の栄光"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    145
+  ],
+  "hp": 120,
+  "types": [
+    "Lightning"
+  ],
+  "description": "羽根を こすり合わせると たちまち 雷が 落ちると 言われている 伝説の 鳥ポケモン。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ジャミングウイング",
+      "effect": "のぞむなら、相手のバトルポケモンについているエネルギーを1個選び、相手のベンチポケモンにつけ替える。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "バッドサンダー",
+      "effect": "このポケモンに「ロケット団エネルギー」がついているなら、60ダメージ追加。",
+      "damage": "60＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.196Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

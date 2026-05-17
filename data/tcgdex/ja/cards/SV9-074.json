@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "SV9-074",
+  "illustrator": "rika",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9/074",
+  "localId": "074",
+  "name": "Nのレシラム",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 132
+    },
+    "id": "SV9",
+    "name": "バトルパートナーズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    643
+  ],
+  "hp": 130,
+  "types": [
+    "Dragon"
+  ],
+  "description": "人が 真実を 蔑ろにして 欲に まみれると 炎で 国を 焼きつくすと 神話に 描かれた。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Lightning"
+      ],
+      "name": "パワーレイジ",
+      "effect": "このポケモンにのっているダメカンの数×20ダメージ。",
+      "damage": "20×"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "イノセントフレイム",
+      "damage": 170
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.439Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

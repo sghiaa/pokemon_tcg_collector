@@ -1,0 +1,95 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-124",
+  "illustrator": "Kedamahadaitai Yawarakai",
+  "localId": "124",
+  "name": "ダブラン",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    578
+  ],
+  "hp": 70,
+  "types": [
+    "Psychic"
+  ],
+  "evolveFrom": "ユニラン",
+  "description": "２つに 分裂した 脳みそを 持っているため いきなり 違う 行動を とることが あるのだ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "さいぼうしんか",
+      "effect": "自分の場のポケモン1匹から進化するカードを、自分の山札から1枚選び、そのポケモンにのせて進化させる。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "しるをとばす",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "x2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829368,
+      "avg": 4.82,
+      "low": 4.5,
+      "trend": 5.34,
+      "avg1": 5.26,
+      "avg7": 5.29,
+      "avg30": 4.99,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

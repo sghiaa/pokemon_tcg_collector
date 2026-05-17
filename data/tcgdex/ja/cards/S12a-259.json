@@ -1,0 +1,69 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-259",
+  "illustrator": "AKIRA EGAWA",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/259",
+  "localId": "259",
+  "name": "オリジンパルキアVSTAR",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 280,
+  "types": [
+    "Water"
+  ],
+  "stage": "VMAX",
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Water"
+      ],
+      "name": "あくうのうねり",
+      "effect": "おたがいのベンチポケモンの数×20ダメージ追加。",
+      "damage": "60＋"
+    },
+    {
+      "name": "特性"
+    },
+    {
+      "name": "スターポータル",
+      "effect": "自分の番に使える。自分のトラッシュからエネルギーを3枚まで選び、自分のポケモンに好きなようにつける。［対戦中、自分はVSTARパワーを1回しか使えない。］"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

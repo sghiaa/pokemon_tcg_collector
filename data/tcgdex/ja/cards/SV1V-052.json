@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "SV1V-052",
+  "illustrator": "Naoyo Kimura",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1V/052",
+  "localId": "052",
+  "name": "ミカルゲ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1V",
+    "name": "バイオレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    442
+  ],
+  "hp": 70,
+  "types": [
+    "Darkness"
+  ],
+  "description": "１０８個の 魂で できている。 二度と 悪さを しないように 要石に 縛りつけられている。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "ちょうはつ",
+      "effect": "相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。"
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Darkness"
+      ],
+      "name": "ほろびのせんこく",
+      "effect": "コインを2回投げ、すべてオモテなら、相手のバトルポケモンをきぜつさせる。"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.655Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 693127,
+      "avg": 0.06,
+      "low": 0.02,
+      "trend": 0.05,
+      "avg1": 0.05,
+      "avg7": 0.05,
+      "avg30": 0.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

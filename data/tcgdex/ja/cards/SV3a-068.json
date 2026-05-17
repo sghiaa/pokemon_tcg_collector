@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "SV3a-068",
+  "illustrator": "Akira Komayama",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3a/068",
+  "localId": "068",
+  "name": "コレクレー",
+  "set": {
+    "cardCount": {
+      "official": 62,
+      "total": 92
+    },
+    "id": "SV3a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    999
+  ],
+  "hp": 70,
+  "types": [
+    "Psychic"
+  ],
+  "description": "およそ１５００年前 宝箱の中で 生まれた。 宝を 盗む 不埒者の 生気を 吸い取る。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "れんぞくコインなげ",
+      "effect": "ウラが出るまでコインを投げ、オモテの数×20ダメージ。",
+      "damage": "20×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.754Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "category": "Pokemon",
+  "id": "SV3a-071",
+  "illustrator": "Masako Tomii",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3a/071",
+  "localId": "071",
+  "name": "イベルタル",
+  "set": {
+    "cardCount": {
+      "official": 62,
+      "total": 92
+    },
+    "id": "SV3a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    717
+  ],
+  "hp": 130,
+  "types": [
+    "Darkness"
+  ],
+  "description": "寿命が つきるとき あらゆる 生き物の 命を 吸いつくし 繭の 姿に 戻るという。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ふりおろす",
+      "effect": "相手のバトルポケモンが進化ポケモンなら、60ダメージ追加。",
+      "damage": "30+"
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "ダークエッジ",
+      "effect": "このポケモンについているエネルギーを1個選び、トラッシュする。",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.754Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 734278,
+      "avg": 0.44,
+      "low": 0.02,
+      "trend": 0.31,
+      "avg1": 0.02,
+      "avg7": 0.44,
+      "avg30": 0.25,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

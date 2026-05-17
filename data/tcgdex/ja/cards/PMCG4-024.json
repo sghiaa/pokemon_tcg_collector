@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG4-024",
+  "localId": "024",
+  "name": "ダークブラストワイズ",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 65,
+      "total": 65
+    },
+    "id": "PMCG4",
+    "name": "ロケット団"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    9
+  ],
+  "hp": 70,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Water"
+      ],
+      "name": "ハイドロキャノン",
+      "effect": "30のダメージに加えて、ダークブラストワーズに付着した水エネルギーごとに20のダメージがさらに20件ありますが、この攻撃のエネルギーコストの支払いには使用されません。この方法で40以上のダメージを追加することはできません。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ロケットタックル",
+      "effect": "Dark Blastoiseはそれ自体に10ダメージを与えます。コインをひっくり返します。頭の場合は、相手の次のターン中に暗い爆風に与えられたすべてのダメージを防ぎます。 （攻撃の他の影響はまだ発生しています。）",
+      "damage": 40
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.724Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

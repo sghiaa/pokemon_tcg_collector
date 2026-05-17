@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-011",
+  "illustrator": "Ryuta Fuse",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/011",
+  "localId": "011",
+  "name": "ユキノオー",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    460
+  ],
+  "hp": 150,
+  "types": [
+    "Grass"
+  ],
+  "description": "万年雪が 積もる 山脈で 静かに 暮らす。 ブリザードを 発生させて 姿を 隠す。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "いてつくわざわい",
+      "effect": "このポケモンがいるかぎり、おたがいのポケモン全員のHPは、回復しない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Colorless"
+      ],
+      "name": "マグナムパンチ",
+      "damage": 110
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.480Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

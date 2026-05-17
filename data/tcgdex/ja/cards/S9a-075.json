@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-075",
+  "illustrator": "Eske Yoshinob",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/075",
+  "localId": "075",
+  "name": "スターミーV",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 190,
+  "types": [
+    "Water"
+  ],
+  "stage": "Basic",
+  "suffix": "V",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スピードスター",
+      "effect": "このワザのダメージは、弱点・抵抗力と、相手のバトルポケモンにかかっている効果を計算しない。",
+      "damage": 50
+    },
+    {
+      "cost": [
+        "Water",
+        "Water"
+      ],
+      "name": "エナジースパイラル",
+      "effect": "相手の場のポケモンについているエネルギーの数×50ダメージ。",
+      "damage": "50×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 0,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.821Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

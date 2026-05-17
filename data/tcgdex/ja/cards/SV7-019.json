@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "SV7-019",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7/019",
+  "localId": "019",
+  "name": "ラプラスex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 135
+    },
+    "id": "SV7",
+    "name": "ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 220,
+  "types": [
+    "Water"
+  ],
+  "stage": "Basic",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "パワースプラッシュ",
+      "effect": "このポケモンについているエネルギーの数×40ダメージ。",
+      "damage": "40×"
+    },
+    {
+      "cost": [
+        "Water",
+        "Psychic",
+        "Metal"
+      ],
+      "name": "ラリマーレイン",
+      "effect": "自分の山札を上から20枚見て、その中からエネルギーを好きなだけ選び、自分のポケモンに好きなようにつける。残りのカードは山札にもどして切る。"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.514Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 779033,
+      "avg": 0.64,
+      "low": 0.1,
+      "trend": 0.92,
+      "avg1": 0.45,
+      "avg7": 0.93,
+      "avg30": 0.68,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

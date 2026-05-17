@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV1S-034",
+  "illustrator": "You Iribi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1S/034",
+  "localId": "034",
+  "name": "バウッツェル",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1S",
+    "name": "スカーレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    927
+  ],
+  "hp": 90,
+  "types": [
+    "Psychic"
+  ],
+  "description": "体から 放つ 良い香りが 小麦の 成長を 助けるため 農村で 大切にされてきた。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "こんがりボディ",
+      "effect": "このポケモンは、相手のポケモンからワザのダメージを受けず、やけどにならない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "とびだしヘッド",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.654Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "PCG8-063",
+  "localId": "063",
+  "name": "マウィール",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 75,
+      "total": 75
+    },
+    "id": "PCG8",
+    "name": "きせきの結晶"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    303
+  ],
+  "hp": 60,
+  "types": [
+    "Metal"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "マイニング",
+      "effect": "デッキを検索して、トレーナーカードを検索し、相手に見せて、手に入れてください。そのカードがポケモンツールカードの場合、代わりにポケモンの1つに添付できます。その後、デッキをシャッフルします。"
+    },
+    {
+      "cost": [
+        "Metal",
+        "Colorless"
+      ],
+      "name": "噛む",
+      "effect": "防御ポケモンがポケモン-Exの場合、この攻撃は20ダメージに加えて30ダメージを与えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:49.495Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

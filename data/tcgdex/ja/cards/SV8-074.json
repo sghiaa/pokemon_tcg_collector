@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV8-074",
+  "illustrator": "NC Empire",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8/074",
+  "localId": "074",
+  "name": "タギングル",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "SV8",
+    "name": "超電ブレイカー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    945
+  ],
+  "hp": 100,
+  "types": [
+    "Darkness"
+  ],
+  "description": "タギングルが 描く 模様は 個体によって 異なり 生涯 同じ 模様を 描き続ける。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "いたずらペイント",
+      "effect": "相手のトラッシュからエネルギーを3枚まで選び、相手のポケモンに好きなようにつける。"
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Darkness"
+      ],
+      "name": "エナジーグラフィティ",
+      "effect": "相手のポケモン全員についているエネルギーの数×40ダメージ。",
+      "damage": "40×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.568Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

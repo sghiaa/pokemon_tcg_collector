@@ -1,0 +1,78 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-100",
+  "illustrator": "hncl",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/100",
+  "localId": "100",
+  "name": "トドロクツキ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    1005
+  ],
+  "hp": 140,
+  "types": [
+    "Darkness"
+  ],
+  "description": "謎の 多い 探検記の中で トドロクツキという 名で 記された 生物の 可能性が ある。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Darkness"
+      ],
+      "name": "あだうちやばね",
+      "effect": "自分のトラッシュにある「古代」のカードの枚数×10ダメージ追加。",
+      "damage": "70+"
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スピードウイング",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

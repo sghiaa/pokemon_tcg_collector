@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 4,
+    "reverse": 0,
+    "total": 4
+  },
+  "cards": [],
+  "id": "SM0",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "ピカチュウと新しい仲間たち",
+  "releaseDate": "2016-11-18",
+  "serie": {
+    "id": "SM",
+    "name": "サン＆ムーン"
+  }
+}

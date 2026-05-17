@@ -1,0 +1,93 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-222",
+  "illustrator": "Akira Komayama",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/222",
+  "localId": "222",
+  "name": "デオキシスVMAX",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 330,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "VMAX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "プロテクトDNA",
+      "effect": "このポケモンがいるかぎり、自分のポケモン全員が、相手の「ポケモンVSTAR」から受けるワザのダメージは「-30」される。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ダイドレイン",
+      "effect": "このポケモンのHPを「30」回復する。",
+      "damage": 160
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687784,
+      "avg": 20.05,
+      "low": 12,
+      "trend": 22.44,
+      "avg1": 18.25,
+      "avg7": 21.36,
+      "avg30": 21.66,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

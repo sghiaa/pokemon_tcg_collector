@@ -1,0 +1,98 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-149",
+  "illustrator": "hncl",
+  "localId": "149",
+  "name": "コバルオン",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    638
+  ],
+  "hp": 120,
+  "types": [
+    "Metal"
+  ],
+  "description": "ポケモンを 守るため 人間と 争った 伝説の ポケモン。 沈着 冷静な 性格。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Metal"
+      ],
+      "name": "ホーリーエッジ",
+      "effect": "相手のバトルポケモンについている特殊エネルギーを1個選び、トラッシュする。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Metal",
+        "Metal",
+        "Colorless"
+      ],
+      "name": "メタルアームズ",
+      "effect": "このポケモンに「ポケモンのどうぐ」がついているなら、40ダメージ追加。",
+      "damage": "80+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "x2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829408,
+      "avg": 5.28,
+      "low": 2.99,
+      "trend": 5.86,
+      "avg1": 6.5,
+      "avg7": 5.7,
+      "avg30": 5.28,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

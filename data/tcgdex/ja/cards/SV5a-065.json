@@ -1,0 +1,43 @@
+{
+  "category": "Trainer",
+  "id": "SV5a-065",
+  "illustrator": "MARINA Chikazawa",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5a/065",
+  "localId": "065",
+  "name": "公民館",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 96
+    },
+    "id": "SV5a",
+    "name": "クリムゾンヘイズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "この番、手札からサポートを出して使っていたプレイヤーは、自分の番ごとに1回、自分のポケモン全員のHPを、それぞれ「10」回復してよい。",
+  "trainerType": "Stadium",
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.021Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

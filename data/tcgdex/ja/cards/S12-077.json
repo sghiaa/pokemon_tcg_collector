@@ -1,0 +1,69 @@
+{
+  "category": "Pokemon",
+  "id": "S12-077",
+  "illustrator": "PLANETA Yamashita",
+  "image": "https://assets.tcgdex.net/ja/S/S12/077",
+  "localId": "077",
+  "name": "レジドラゴVSTAR",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 280,
+  "types": [
+    "Dragon"
+  ],
+  "stage": "VMAX",
+  "abilities": [
+    {
+      "type": "Ability"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Fire"
+      ],
+      "name": "りゅうむそう",
+      "effect": "自分のトラッシュにあるポケモンが持っているワザを1つ選び、このワザとして使う。"
+    },
+    {
+      "name": "特性"
+    },
+    {
+      "name": "レガシースター",
+      "effect": "自分の番に使える。自分の山札を上から7枚トラッシュする。その後、自分のトラッシュから好きなカードを2枚まで選び、相手に見せて、手札に加える。［対戦中、自分はVSTARパワーを1回しか使えない。］"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

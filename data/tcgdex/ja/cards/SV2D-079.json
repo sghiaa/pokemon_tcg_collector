@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "SV2D-079",
+  "illustrator": "Nurikabe",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2D/079",
+  "localId": "079",
+  "name": "バンギラス",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2D",
+    "name": "クレイバースト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    248
+  ],
+  "hp": 180,
+  "types": [
+    "Darkness"
+  ],
+  "description": "あたりの 地形を 変えるぐらい 朝飯前の 力持ち。 まわりを 気にしない ふてぶてしさ。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "けちらす",
+      "effect": "相手のベンチポケモンの数×30ダメージ追加。",
+      "damage": "30＋"
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Darkness"
+      ],
+      "name": "ドレッドマウンテン",
+      "effect": "自分の山札を上から4枚トラッシュする。",
+      "damage": 230
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.255Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 705356,
+      "avg": 0.42,
+      "low": 0.02,
+      "trend": 0.46,
+      "avg1": 0.3,
+      "avg7": 0.4,
+      "avg30": 0.31,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

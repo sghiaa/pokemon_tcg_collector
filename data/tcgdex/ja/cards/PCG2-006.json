@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "PCG2-006",
+  "localId": "006",
+  "name": "Wurmple",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 82,
+      "total": 82
+    },
+    "id": "PCG2",
+    "name": "蒼空の激突"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    },
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    }
+  ],
+  "dexId": [
+    265
+  ],
+  "hp": 50,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "上昇",
+      "effect": "Wurmpleから進化するカードをデッキで検索し、Wurmpleに置いてください。 （これは進化する翼としてカウントされます。）その後、デッキをシャッフルします。"
+    },
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "奇跡の本質",
+      "effect": "コインをひっくり返します。頭の場合は、1つの特別な条件を選択します。それぞれの防御ポケモンは現在、その特別な状態の影響を受けています。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.015Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

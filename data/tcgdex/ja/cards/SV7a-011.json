@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "SV7a-011",
+  "illustrator": "kawayoo",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7a/011",
+  "localId": "011",
+  "name": "ブラックキュレムex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 64,
+      "total": 94
+    },
+    "id": "SV7a",
+    "name": "楽園ドラゴーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 230,
+  "types": [
+    "Water"
+  ],
+  "stage": "Basic",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "アイスエイジ",
+      "effect": "相手のバトルポケモンがポケモンなら、そのポケモンをマヒにする。",
+      "damage": 90
+    },
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ブラックフロスト",
+      "effect": "このポケモンにも30ダメージ。",
+      "damage": 250
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.881Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-233",
+  "illustrator": "Taira Akitsu",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/233",
+  "localId": "233",
+  "name": "セビエ",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    996
+  ],
+  "hp": 70,
+  "types": [
+    "Water"
+  ],
+  "description": "背びれで 熱を 吸収して 氷エネルギーに 変換する。 高温ほど エネルギーが 溜まる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "もってくる",
+      "effect": "自分の山札を1枚引く。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "たたく",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.481Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

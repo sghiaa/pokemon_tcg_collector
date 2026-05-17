@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV1V-066",
+  "illustrator": "KIYOTAKA OSHIYAMA",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1V/066",
+  "localId": "066",
+  "name": "イッカネズミ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1V",
+    "name": "バイオレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    925
+  ],
+  "hp": 70,
+  "types": [
+    "Colorless"
+  ],
+  "description": "大きな ２匹が 子どもたちを 守りながら 戦う。 強い 相手には 全員で 立ち向かう。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ビンタ",
+      "damage": 40
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ファミリーアタック",
+      "effect": "自分の場の「イッカネズミ」の数×70ダメージ。",
+      "damage": "70×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.655Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

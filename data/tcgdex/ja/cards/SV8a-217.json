@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-217",
+  "illustrator": "YASHIRO Nanaco",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/217",
+  "localId": "217",
+  "name": "ブラッキーex",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 280,
+  "types": [
+    "Darkness"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ムーンミラージュ",
+      "effect": "相手のバトルポケモンをこんらんにする。",
+      "damage": 160
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Psychic",
+        "Darkness"
+      ],
+      "name": "オニキス",
+      "effect": "このポケモンについているエネルギーをすべてトラッシュし、自分のサイドを1枚とる。"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

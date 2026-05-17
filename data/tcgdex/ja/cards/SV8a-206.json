@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-206",
+  "illustrator": "Kamome Shirahama",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/206",
+  "localId": "206",
+  "name": "グレイシアex",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 270,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "フロストバレット",
+      "effect": "相手のベンチポケモン1匹にも、30ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
+      "damage": 110
+    },
+    {
+      "cost": [
+        "Grass",
+        "Water",
+        "Darkness"
+      ],
+      "name": "ユークレース",
+      "effect": "ダメカンが6個のっている相手のポケモンを1匹選び、きぜつさせる。"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

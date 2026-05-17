@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-096",
+  "localId": "096",
+  "name": "暗いウルサリング",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    217
+  ],
+  "hp": 60,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "挑発します",
+      "effect": "相手の手を見てください。彼または彼女がベビーポケモンや基本的なポケモンを持っている場合、それらの数を相手のベンチに置くことができます（部屋がある限り）。その後、相手はあなたの手を見ます。そこに赤ちゃんのポケモンや基本的なポケモンがある場合、相手は任意の数をベンチに置くことができます（部屋がある限り）。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "戦いの狂乱",
+      "effect": "遊びのポケモン（あなたと相手）について、コインをひっくり返します。各ヘッドについて、この攻撃はそのポケモンに20のダメージを与えます。この攻撃に衰弱と抵抗を適用しないでください。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

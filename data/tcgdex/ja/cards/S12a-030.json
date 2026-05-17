@@ -1,0 +1,69 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-030",
+  "illustrator": "Kagemaru Himeno",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/030",
+  "localId": "030",
+  "name": "ヒスイ バスラオ",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    550
+  ],
+  "hp": 50,
+  "types": [
+    "Water"
+  ],
+  "description": "温厚な 気質など 相違点 あれども バスラオの 特徴を 多く 有すゆえ そのリージョンフォームと 定義す。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "name": "むれをあつめる",
+      "effect": "自分の山札からたねポケモンを2枚まで選び、ベンチに出す。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "たいあたり",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

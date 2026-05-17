@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "SV7a-038",
+  "illustrator": "Dsuke",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7a/038",
+  "localId": "038",
+  "name": "サーフゴー",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 64,
+      "total": 94
+    },
+    "id": "SV7a",
+    "name": "楽園ドラゴーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    1000
+  ],
+  "hp": 130,
+  "types": [
+    "Metal"
+  ],
+  "description": "コインが 積みあがって 作られた 体は 頑丈。 コインを 連射して 敵を 圧倒する。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Metal"
+      ],
+      "name": "リッチストライク",
+      "effect": "この番、このポケモンが「コレクレー」から進化していたなら、90ダメージ追加。",
+      "damage": "30＋"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "サーフリターン",
+      "effect": "のぞむなら、このポケモンと、ついているすべてのカードを、自分の山札にもどして切る。",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "－30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.882Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

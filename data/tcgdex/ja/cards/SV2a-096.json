@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-096",
+  "illustrator": "Mousho",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/096",
+  "localId": "096",
+  "name": "スリープ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    96
+  ],
+  "hp": 80,
+  "types": [
+    "Psychic"
+  ],
+  "description": "食べた夢は 全部 覚えている。 子どもの 夢のほうが 美味しいので めったに 大人の 夢は食べない。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "しねんのずつき",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719549,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.05,
+      "avg7": 0.05,
+      "avg30": 0.08,
+      "avg-holo": 1.47,
+      "low-holo": 0.15,
+      "trend-holo": 2.21,
+      "avg1-holo": 0.4,
+      "avg7-holo": 1.77,
+      "avg30-holo": 1.19
+    },
+    "tcgplayer": null
+  }
+}

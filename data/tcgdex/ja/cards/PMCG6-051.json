@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-051",
+  "localId": "051",
+  "name": "サブリナの催眠",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    97
+  ],
+  "hp": 70,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "活気があります",
+      "effect": "任意のプレイヤーの破棄パイルで1つの基本的なポケモンを選択します。そのプレーヤーのベンチに置きます。そのポケモンの半分に等しいそのポケモンに多数のダメージカウンターを置きます（最も近い10に丸められます）。 （満杯のベンチにポケモンを置くことはできません。）"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Psychic"
+      ],
+      "name": "振り子の呪い",
+      "effect": "防御ポケモンのダメージカウンターの数に等しい多数のコインをひっくり返します。この攻撃は、ヘッド数の20倍のダメージを与えます。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.198Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

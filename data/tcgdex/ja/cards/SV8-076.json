@@ -1,0 +1,70 @@
+{
+  "category": "Pokemon",
+  "id": "SV8-076",
+  "illustrator": "Akino Fukuji",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8/076",
+  "localId": "076",
+  "name": "アローラ ディグダ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "SV8",
+    "name": "超電ブレイカー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    50
+  ],
+  "hp": 50,
+  "types": [
+    "Metal"
+  ],
+  "description": "金色の 髭は センサー機能を 持っている。 穴から だして 周りの 様子を うかがっている。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "name": "ふいをつく",
+      "effect": "コインを1回投げウラなら、このワザは失敗。",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.568Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV9-058",
+  "illustrator": "AKIRA EGAWA",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9/058",
+  "localId": "058",
+  "name": "バンギラス",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 132
+    },
+    "id": "SV9",
+    "name": "バトルパートナーズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    248
+  ],
+  "hp": 190,
+  "types": [
+    "Darkness"
+  ],
+  "description": "あたりの 地形を 変えるぐらい 朝飯前の 力持ち。 まわりを 気にしない ふてぶてしさ。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "いあつのがんこう",
+      "effect": "このポケモンがバトル場にいるかぎり、相手は手札からグッズを出して使えない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "クラックストンプ",
+      "effect": "相手の山札を上から2枚トラッシュする。",
+      "damage": 150
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.439Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 807645,
+      "avg": 0.17,
+      "low": 0.02,
+      "trend": 0.13,
+      "avg1": 0.07,
+      "avg7": 0.18,
+      "avg30": 0.11,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

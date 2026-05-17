@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "neo2-006",
+  "localId": "006",
+  "name": "メタポッド",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 56,
+      "total": 57
+    },
+    "id": "neo2",
+    "name": "遺跡をこえて...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo2/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    11
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "硬化します",
+      "effect": "対戦相手の次のターン中に、メタポッドに20回以下の損傷が行われたときはいつでも（脱力感と抵抗を適用した後）、その損傷を防ぎます。 （攻撃の他の影響はまだ発生します）。"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass"
+      ],
+      "name": "ハッチ",
+      "effect": "コインをひっくり返します。ヘッドの場合、メタポッドからすべてのダメージカウンターを削除します。次に、メタポッドから進化するカードをデッキで検索し、そのカードをメタポッドに取り付けます。これは進化するメタポッドとしてカウントされます。その後、デッキをシャッフルします。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

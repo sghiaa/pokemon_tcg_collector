@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "M1S-003",
+  "illustrator": "kamonabe",
+  "localId": "003",
+  "name": "チコリータ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1S",
+    "name": "メガシンフォニア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    152
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "description": "日差しを浴びるのが大好き。頭の葉っぱを使って暖かい場所を探す。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "はっぱカッター",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.750Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

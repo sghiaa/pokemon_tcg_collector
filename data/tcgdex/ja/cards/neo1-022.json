@@ -1,0 +1,57 @@
+{
+  "category": "Pokemon",
+  "id": "neo1-022",
+  "localId": "022",
+  "name": "マグビー",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "neo1",
+    "name": "金、銀、新世界へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo1/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    240
+  ],
+  "hp": 30,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Baby",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "スパッタ",
+      "effect": "すべてのポケモンパワーは、次のターンの終わりまで機能しなくなります。",
+      "damage": 10
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

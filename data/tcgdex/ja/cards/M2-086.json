@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "M2-086",
+  "illustrator": "tono",
+  "localId": "086",
+  "name": "ワンパチ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 116
+    },
+    "id": "M2",
+    "name": "インフェルノX"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    835
+  ],
+  "hp": 70,
+  "types": [
+    "Lightning"
+  ],
+  "description": "おやつに 釣られて 人の 仕事を  手伝う 食いしん坊。 パチパチと  電気を まとって ひた走る。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "じゃれつく",
+      "effect": "コインを1回投げオモテなら、20ダメージ追加。",
+      "damage": "20+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.936Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 850594,
+      "avg": 1.3,
+      "low": 0.5,
+      "trend": 1.21,
+      "avg1": 1.05,
+      "avg7": 1.16,
+      "avg30": 1.27,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

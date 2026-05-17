@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV9a-017",
+  "illustrator": "danciao",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9a/017",
+  "localId": "017",
+  "name": "ヒビキのバクフーン",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "SV9a",
+    "name": "熱風のアリーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    157
+  ],
+  "hp": 170,
+  "types": [
+    "Fire"
+  ],
+  "description": "燃えさかる 体毛を こすり合わせ 爆風を 起こして 攻撃する 大技を 隠し持っている。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "バディブラスト",
+      "effect": "自分のトラッシュにある「ヒビキの冒険」の枚数×60ダメージ追加。",
+      "damage": "40+"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Colorless"
+      ],
+      "name": "ばくねつほう",
+      "damage": 160
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.751Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

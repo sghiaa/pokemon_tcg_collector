@@ -1,0 +1,38 @@
+{
+  "category": "Trainer",
+  "id": "PMCG5-096",
+  "localId": "096",
+  "name": "ロケットのtrap",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "PMCG5",
+    "name": "リーダーズスタジアム"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.024Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

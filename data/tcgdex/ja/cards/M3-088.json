@@ -1,0 +1,95 @@
+{
+  "category": "Pokemon",
+  "id": "M3-088",
+  "illustrator": "Kinu Nishimura",
+  "localId": "088",
+  "name": "ダイノーズ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 117
+    },
+    "id": "M3",
+    "name": "ムニキスゼロ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    476
+  ],
+  "hp": 140,
+  "types": [
+    "Fighting"
+  ],
+  "evolveFrom": "ノズパス",
+  "description": "強い 磁力を 放っているので 近くにある 電化製品は 使いものに ならなくなってしまう。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Fighting"
+      ],
+      "name": "いわころがり",
+      "damage": 60
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "ノーズボンバー",
+      "effect": "このポケモンについているエネルギーを3個選び、トラッシュする。",
+      "damage": 260
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.975Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 868098,
+      "avg": 1.36,
+      "low": 0.49,
+      "trend": 1.39,
+      "avg1": 1.15,
+      "avg7": 1.45,
+      "avg30": 1.37,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

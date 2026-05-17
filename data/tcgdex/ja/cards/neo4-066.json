@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-066",
+  "localId": "066",
+  "name": "ダークジェンガー",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    94
+  ],
+  "hp": 70,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "深い眠り",
+      "effect": "ダークジェンガーがプレイしている限り、プレーヤーは各ターンの終わりに眠っているポクモンのそれぞれに2コインをひっくり返します。どちらかが尾の場合、そのポクモンはまだ眠っています。ダークジェンガーが眠っている、混乱し、麻痺している間、このパワーは機能しなくなります。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Psychic",
+        "Psychic"
+      ],
+      "name": "引き込みます",
+      "effect": "対戦相手がベンチポケモンを持っている場合、それらの1つを選択して、防御ポケモンに切り替えることができます（この攻撃の損傷またはその他の効果を行う前に）。いずれにせよ、ディフェンディングポケモンは今眠っています。",
+      "damage": 30
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

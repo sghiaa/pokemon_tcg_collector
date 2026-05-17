@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "E3-002",
+  "localId": "002",
+  "name": "暗闇",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 87,
+      "total": 90
+    },
+    "id": "E3",
+    "name": "海からの風"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    44
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "花粉を動かします",
+      "effect": "暗闇が遊んでいる限り、各プレイヤーのアクティブなPokmonの抵抗は損傷を10だけ減らすだけです。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "眠り眠り",
+      "effect": "防御するポケモンと暗闇の両方が眠っています（ダメージを与えた後）。",
+      "damage": 20
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.587Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

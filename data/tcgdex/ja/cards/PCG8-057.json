@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "PCG8-057",
+  "localId": "057",
+  "name": "Exploud Ex",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 75,
+      "total": 75
+    },
+    "id": "PCG8",
+    "name": "きせきの結晶"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    295
+  ],
+  "hp": 150,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "余分なノイズ",
+      "effect": "Exploud ExがアクティブなPokã©Monである限り、ターンの間に対戦相手の各Pokã©Mon-Exに1つのダメージカウンターを入れます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "脱線",
+      "effect": "防御ポケモンに取り付けられた特別なエネルギーカードを捨てます。",
+      "damage": 40
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ハイパーテール",
+      "effect": "防御するポケモンにポケーパーズまたはポケボディがある場合、この攻撃は60のダメージと20のダメージを与えます。"
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:49.494Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

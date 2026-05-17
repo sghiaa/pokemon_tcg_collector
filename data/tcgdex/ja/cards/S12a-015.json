@@ -1,0 +1,93 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-015",
+  "illustrator": "Kouki Saitou",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/015",
+  "localId": "015",
+  "name": "かがやくリザードン",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    6
+  ],
+  "hp": 160,
+  "types": [
+    "Fire"
+  ],
+  "description": "岩石も 焼けるような 灼熱の 炎を 吐いて 山火事を 起こすことが ある。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "エキサイトハート",
+      "effect": "相手がすでにとったサイドの枚数ぶん、このポケモンがワザを使うためのエネルギーは少なくなる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "かえんばく",
+      "effect": "次の自分の番、このポケモンは「かえんばく」が使えない。",
+      "damage": 250
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687493,
+      "avg": 3.49,
+      "low": 1.65,
+      "trend": 3.78,
+      "avg1": 2.38,
+      "avg7": 5.76,
+      "avg30": 3.04,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

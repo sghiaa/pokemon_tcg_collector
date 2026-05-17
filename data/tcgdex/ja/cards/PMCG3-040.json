@@ -1,0 +1,68 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG3-040",
+  "localId": "040",
+  "name": "カブトップス",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 48,
+      "total": 48
+    },
+    "id": "PMCG3",
+    "name": "化石の秘密"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    141
+  ],
+  "hp": 60,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Fighting"
+      ],
+      "name": "鋭い鎌",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Fighting",
+        "Fighting"
+      ],
+      "name": "吸収する",
+      "effect": "Kabutopsから多くのダメージカウンターを削除し、防御ポケモンに与えられたダメージの半分に等しい（衰弱と抵抗を適用した後）（最も近い10に丸められた）。 Kabutopsがそれよりも少ないダメージカウンターを持っている場合は、それらすべてを削除します。",
+      "damage": 40
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.378Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

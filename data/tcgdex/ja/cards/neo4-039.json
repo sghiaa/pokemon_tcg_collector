@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-039",
+  "localId": "039",
+  "name": "暗いferaligatr",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    160
+  ],
+  "hp": 80,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "怖い",
+      "effect": "暗いferaligatrがあなたのアクティブなポクモンである限り、相手の赤ちゃんのポクモンのパワーはすべて働くことを止め、相手の赤ちゃんのポクモンは攻撃できません。このパワーは、暗いフェラガトルが眠っている、混乱し、麻痺している間に機能しなくなります。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Water"
+      ],
+      "name": "押しつぶす打撃",
+      "effect": "防衛ポケモンにエネルギーカードが付いている場合は、コインをひっくり返します。頭の場合は、それらのカードの1枚を選択して破棄します。",
+      "damage": 50
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

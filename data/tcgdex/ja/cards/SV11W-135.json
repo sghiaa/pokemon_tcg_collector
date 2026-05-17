@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-135",
+  "illustrator": "matazo",
+  "localId": "135",
+  "name": "レパルダス",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    510
+  ],
+  "hp": 110,
+  "types": [
+    "Darkness"
+  ],
+  "evolveFrom": "チョロネコ",
+  "description": "神出鬼没な ポケモン。 美しい スタイルと 毛並みが 多くの トレーナーを ひきつける。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "はたきおとす",
+      "effect": "相手の手札からオモテを見ないで1枚選び、トラッシュする。",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "x2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829494,
+      "avg": 5.4,
+      "low": 5.15,
+      "trend": 5.95,
+      "avg1": 6.55,
+      "avg7": 5.82,
+      "avg30": 5.34,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

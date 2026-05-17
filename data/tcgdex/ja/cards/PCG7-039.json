@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "PCG7-039",
+  "localId": "039",
+  "name": "ペルシャ（デルタ種）",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 52,
+      "total": 52
+    },
+    "id": "PCG7",
+    "name": "ホロンの幻影"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    53
+  ],
+  "hp": 70,
+  "types": [
+    "Darkness"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "スクラッチと描画",
+      "effect": "ホロンがその名前に載っているスタジアムカードが機能している場合は、3枚のカードを描画します。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Metal",
+        "Colorless"
+      ],
+      "name": "欺く",
+      "effect": "対戦相手は彼または彼女のポケモンの1つを選択します。そのポケモンに4つのダメージカウンターを置きます。"
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.698Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

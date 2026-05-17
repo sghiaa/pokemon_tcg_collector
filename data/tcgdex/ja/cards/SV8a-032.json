@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-032",
+  "illustrator": "MINAMINAMI Take",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/032",
+  "localId": "032",
+  "name": "ワニノコ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    158
+  ],
+  "hp": 70,
+  "types": [
+    "Water"
+  ],
+  "description": "小さいながらも 暴れん坊。 目の前で 動くものが あれば とにかく かみついてくる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "かじりつく",
+      "effect": "次の相手の番、このワザを受けたポケモンは、にげられない。",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.004Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

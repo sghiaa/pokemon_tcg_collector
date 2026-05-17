@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-032",
+  "localId": "032",
+  "name": "ブレインのカリザード",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    6
+  ],
+  "hp": 100,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "炎を鳴らします",
+      "effect": "ブレインのカリザードに取り付けられたすべてのファイアエネルギーカードを捨ててください。 BlaineのCharizardに取り付けられたすべてのエネルギーカードが2つの火エネルギーを提供する場合、それらすべてを捨ててください。この攻撃は、この方法で廃棄された各火災エネルギーに対して20のダメージと20のダメージをもたらします。"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire"
+      ],
+      "name": "炎ジェット",
+      "effect": "コインをひっくり返します。頭の場合は、対戦相手のポケモンを1つ選択します。この攻撃は、そのポケモンに40のダメージを与えます。この攻撃に衰弱と抵抗を適用しないでください。 （衰弱と抵抗を適用した後に発生する他の効果はまだ起こります。）"
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

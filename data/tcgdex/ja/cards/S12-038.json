@@ -1,0 +1,98 @@
+{
+  "category": "Pokemon",
+  "id": "S12-038",
+  "illustrator": "Aya Kusube",
+  "image": "https://assets.tcgdex.net/ja/S/S12/038",
+  "localId": "038",
+  "name": "チャーレム",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    308
+  ],
+  "hp": 120,
+  "types": [
+    "Psychic"
+  ],
+  "description": "ヨガの 修行で 鍛えられた サイコパワーで 相手の 動きを 予測する ことが できるのだ。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "チャクラのめざめ",
+      "effect": "自分の手札の枚数が4枚なら、このポケモンがワザを使うためのエネルギーは、エネルギー3個ぶん少なくなる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "はりきりキック",
+      "effect": "相手の場に「ポケモンVMAX」がいるなら、90ダメージ追加。",
+      "damage": "80＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 680177,
+      "avg": 0.1,
+      "low": 0.02,
+      "trend": 0.13,
+      "avg1": 0.05,
+      "avg7": 0.08,
+      "avg30": 0.1,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

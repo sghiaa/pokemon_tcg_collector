@@ -1,0 +1,85 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-054",
+  "illustrator": "Uta",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/054",
+  "localId": "054",
+  "name": "シロデスナ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    770
+  ],
+  "hp": 150,
+  "types": [
+    "Psychic"
+  ],
+  "description": "生命エネルギーを 吸い取り 干からびた ものたちの 骨を 腕の へこみから 発射する。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "すなかけ",
+      "effect": "次の相手の番、このワザを受けたポケモンがワザを使うとき、相手はコインを1回投げる。ウラならそのワザは失敗。",
+      "damage": 60
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "サンドホロウ",
+      "damage": 150
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

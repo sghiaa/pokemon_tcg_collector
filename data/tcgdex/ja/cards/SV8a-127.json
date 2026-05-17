@@ -1,0 +1,80 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-127",
+  "illustrator": "Nakamura Ippan",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/127",
+  "localId": "127",
+  "name": "ホーホー",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    163
+  ],
+  "hp": 80,
+  "types": [
+    "Colorless"
+  ],
+  "description": "正確に 時を 告げることから 世界の ことわりを わきまえた 知恵の神様 とする 国もある。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ふみん",
+      "effect": "このポケモンはねむりにならない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "たいあたり",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

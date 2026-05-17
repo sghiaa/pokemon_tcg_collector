@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 76,
+    "reverse": 0,
+    "total": 76
+  },
+  "cards": [],
+  "id": "S3a",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "伝説の鼓動",
+  "releaseDate": "2020-07-10",
+  "serie": {
+    "id": "S",
+    "name": "剣と盾"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "M1L-065",
+  "illustrator": "mashu",
+  "localId": "065",
+  "name": "フシギソウ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1L",
+    "name": "メガブレイブ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    2
+  ],
+  "hp": 110,
+  "types": [
+    "Grass"
+  ],
+  "evolveFrom": "フシギダネ",
+  "description": "太陽の 光を 浴びるほど 体に 力が わいて 背中の つぼみが 育っていく。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Grass"
+      ],
+      "name": "はっぱカッター",
+      "damage": 60
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 840360,
+      "avg": 6.13,
+      "low": 4,
+      "trend": 5.69,
+      "avg1": 5.88,
+      "avg7": 5.94,
+      "avg30": 6.1,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

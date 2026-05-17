@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SVK-011",
+  "illustrator": "OKACHEKE",
+  "image": "https://assets.tcgdex.net/ja/SV/SVK/011",
+  "localId": "011",
+  "name": "ビーダル",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 44,
+      "total": 44
+    },
+    "id": "SVK",
+    "name": "デッキビルドBOX ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    400
+  ],
+  "hp": 120,
+  "types": [
+    "Colorless"
+  ],
+  "description": "川を 木の幹や 泥の ダムで せき止めて 住処を 作る。 働き者として 知られている。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "はたらくまえば",
+      "effect": "自分の番に1回使える。自分の手札が5枚になるように、山札を引く。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "テールスマッシュ",
+      "effect": "コインを1回投げウラなら、このワザは失敗。",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.050Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

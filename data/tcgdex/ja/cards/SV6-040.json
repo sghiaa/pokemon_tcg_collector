@@ -1,0 +1,68 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-040",
+  "illustrator": "Takumi Wada",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/040",
+  "localId": "040",
+  "name": "ルクシオ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    404
+  ],
+  "hp": 90,
+  "types": [
+    "Lightning"
+  ],
+  "description": "仲間と 尻尾を つなげると より 強力な 電撃を ツメから 出すことが できる。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Lightning"
+      ],
+      "name": "かじりつく",
+      "effect": "次の相手の番、このワザを受けたポケモンは、にげられない。",
+      "damage": 60
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

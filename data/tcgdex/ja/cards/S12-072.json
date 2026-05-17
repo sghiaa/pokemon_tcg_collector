@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "S12-072",
+  "illustrator": "Naoyo Kimura",
+  "image": "https://assets.tcgdex.net/ja/S/S12/072",
+  "localId": "072",
+  "name": "カイリュー",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    149
+  ],
+  "hp": 160,
+  "types": [
+    "Dragon"
+  ],
+  "description": "溺れている 人や ポケモンを 見つけると 助けずには いられない 心優しい ポケモン。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ドラゴンクロー",
+      "damage": 80
+    },
+    {
+      "cost": [
+        "Water",
+        "Lightning",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "エナジーハリケーン",
+      "effect": "自分の山札から基本エネルギーを3枚まで選び、自分のポケモンに好きなようにつける。そして山札を切る。",
+      "damage": 180
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 680211,
+      "avg": 0.51,
+      "low": 0.02,
+      "trend": 0.54,
+      "avg1": 0.99,
+      "avg7": 0.51,
+      "avg30": 0.46,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

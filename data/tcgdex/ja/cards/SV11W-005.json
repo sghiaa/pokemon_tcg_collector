@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-005",
+  "illustrator": "5ban Graphics",
+  "localId": "005",
+  "name": "エルフーンex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    547
+  ],
+  "hp": 230,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "エナジーギフト",
+      "effect": "自分の山札から基本エネルギーを3枚まで選び、自分のポケモンに好きなようにつける。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "ワンダーコットン",
+      "effect": "相手の手札を見て、その中にあるトレーナーズの枚数×50ダメージ。",
+      "damage": "50×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 0,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.240Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 828977,
+      "avg": 0.16,
+      "low": 0.02,
+      "trend": 0.05,
+      "avg1": 0.08,
+      "avg7": 0.08,
+      "avg30": 0.14,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

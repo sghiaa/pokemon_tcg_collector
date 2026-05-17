@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-007",
+  "illustrator": "Nisota Niso",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/007",
+  "localId": "007",
+  "name": "ハヤシガメ",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    388
+  ],
+  "hp": 100,
+  "types": [
+    "Grass"
+  ],
+  "description": "きれいな 水が わき出る 場所を 知っていて 仲間の ポケモンを 背中に 乗せて そこまで 運ぶ。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ひだまりのこうら",
+      "effect": "自分の番に1回使える。自分の山札からポケモンを1枚選び、相手に見せて、手札に加える。そして山札を切る。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "はっぱカッター",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687487,
+      "avg": 0.06,
+      "low": 0.02,
+      "trend": 0.06,
+      "avg1": 0.02,
+      "avg7": 0.05,
+      "avg30": 0.05,
+      "avg-holo": 0.74,
+      "low-holo": 0.03,
+      "trend-holo": 0.75,
+      "avg1-holo": 0.5,
+      "avg7-holo": 0.7,
+      "avg30-holo": 0.66
+    },
+    "tcgplayer": null
+  }
+}

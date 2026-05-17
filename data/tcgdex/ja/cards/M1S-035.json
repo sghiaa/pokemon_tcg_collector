@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "M1S-035",
+  "illustrator": "Nakamura Ippan",
+  "localId": "035",
+  "name": "エレザード",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1S",
+    "name": "メガシンフォニア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    695
+  ],
+  "hp": 120,
+  "types": [
+    "Lightning"
+  ],
+  "evolveFrom": "エリキテル",
+  "description": "襟巻を広げて太陽光を浴びると大都会で使われる電気を1匹で発電する。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "せんこうだん",
+      "effect": "相手のバトルポケモンをこんらんにする。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "ヘッドボルト",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.752Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

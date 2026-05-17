@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-006",
+  "illustrator": "Yukiko Baba",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/006",
+  "localId": "006",
+  "name": "ロゼリア",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    315
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "description": "花の 香りを かぐと 気持ちが リラックスする。 香りの 強い ロゼリアは 元気な 証拠。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "アロマスリープ",
+      "effect": "相手のバトルポケモンをねむりにする。"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.820Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 609715,
+      "avg": 0.05,
+      "low": 0.02,
+      "trend": 0.05,
+      "avg1": 0.06,
+      "avg7": 0.05,
+      "avg30": 0.04,
+      "avg-holo": 0.05,
+      "low-holo": 0.02,
+      "trend-holo": 0.17,
+      "avg1-holo": 0.19,
+      "avg7-holo": 0.16,
+      "avg30-holo": 0.14
+    },
+    "tcgplayer": null
+  }
+}

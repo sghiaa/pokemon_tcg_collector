@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "M1S-023",
+  "illustrator": "akagi",
+  "localId": "023",
+  "name": "インテレオン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1S",
+    "name": "メガシンフォニア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    818
+  ],
+  "hp": 150,
+  "types": [
+    "Water"
+  ],
+  "evolveFrom": "ジメレオン",
+  "description": "目の特殊なレンズを使って相手の体温などを感知して急所を見抜き攻撃する。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "しとめる",
+      "effect": "おたがいの場のポケモン（このポケモンをのぞく）の中から、残りHPが一番少ないポケモンを1匹選び、きぜつさせる。"
+    },
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "ウォーターショット",
+      "effect": "このポケモンについているエネルギーを1個選び、トラッシュする。",
+      "damage": 110
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.751Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

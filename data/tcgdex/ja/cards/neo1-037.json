@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "neo1-037",
+  "localId": "037",
+  "name": "チンチョウ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "neo1",
+    "name": "金、銀、新世界へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo1/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    170
+  ],
+  "hp": 50,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "超音速",
+      "effect": "コインをひっくり返します。頭の場合、防御ポケモンは混乱しています。"
+    },
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "フレイル",
+      "effect": "ダメージ数はチンチョウのダメージ数を10回ダメージします。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

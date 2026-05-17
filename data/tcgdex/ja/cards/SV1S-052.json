@@ -1,0 +1,93 @@
+{
+  "category": "Pokemon",
+  "id": "SV1S-052",
+  "illustrator": "Haru Akasaka",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1S/052",
+  "localId": "052",
+  "name": "ベトベトン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1S",
+    "name": "スカーレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    89
+  ],
+  "hp": 140,
+  "types": [
+    "Darkness"
+  ],
+  "description": "汚い ヘドロが 全身に まとわりつく。 足跡に 触っただけで 毒に 侵される。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "どくぶくろ",
+      "effect": "このポケモンがいるかぎり、相手のどくのポケモンは、進化・退化してもどくが回復しない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ポイズンアタック",
+      "effect": "相手のバトルポケモンをどくにする。",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.655Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 693019,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.05,
+      "avg7": 0.04,
+      "avg30": 0.06,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

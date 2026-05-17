@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-334",
+  "illustrator": "Eske Yoshinob",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/334",
+  "localId": "334",
+  "name": "オンバーンex",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 260,
+  "types": [
+    "Dragon"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "おんみつひこう",
+      "effect": "次の相手の番、このポケモンはたねポケモンからワザのダメージを受けない。",
+      "damage": 70
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Darkness"
+      ],
+      "name": "ドミネートエコー",
+      "effect": "次の相手の番、相手は手札から特殊エネルギーを出してつけられず、スタジアムも出せない。",
+      "damage": 140
+    }
+  ],
+  "retreat": 0,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.481Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

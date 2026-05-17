@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "SV3a-008",
+  "illustrator": "Ryuta Fuse",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3a/008",
+  "localId": "008",
+  "name": "パルキア",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 62,
+      "total": 92
+    },
+    "id": "SV3a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    484
+  ],
+  "hp": 130,
+  "types": [
+    "Water"
+  ],
+  "description": "空間を ゆがめる 能力を 持ち シンオウ地方の 神話では 神様として 描かれている。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "テレポートブレイク",
+      "effect": "のぞむなら、このポケモンをベンチポケモンと入れ替える。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "サイドカウンター",
+      "effect": "自分のサイドの残り枚数が、相手のサイドの残り枚数より多いなら、80ダメージ追加。",
+      "damage": "80+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.751Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 734247,
+      "avg": 0.23,
+      "low": 0.02,
+      "trend": 0.22,
+      "avg1": 0.02,
+      "avg7": 0.21,
+      "avg30": 0.21,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

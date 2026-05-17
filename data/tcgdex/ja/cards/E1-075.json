@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "E1-075",
+  "localId": "075",
+  "name": "マグビー",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 128,
+      "total": 128
+    },
+    "id": "E1",
+    "name": "基本拡張パック"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    },
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    }
+  ],
+  "dexId": [
+    240
+  ],
+  "hp": 30,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Baby",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "エネルギーキャッチ",
+      "effect": "コインをひっくり返します。頭の場合は、捨てられた山から基本的なエネルギーカードを手に入れてください。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.326Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

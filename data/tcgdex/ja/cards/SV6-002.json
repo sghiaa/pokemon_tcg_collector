@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-002",
+  "illustrator": "Ounishi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/002",
+  "localId": "002",
+  "name": "キマワリ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    192
+  ],
+  "hp": 100,
+  "types": [
+    "Grass"
+  ],
+  "description": "浴びた 日差しを エネルギーに 変換するため 昼間は ずっと 太陽の方を 向いている。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "ひざしがえし",
+      "effect": "相手のポケモン全員についているエネルギーの数×60ダメージ。",
+      "damage": "60×"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "メガドレイン",
+      "effect": "このポケモンのHPを「30」回復する。",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

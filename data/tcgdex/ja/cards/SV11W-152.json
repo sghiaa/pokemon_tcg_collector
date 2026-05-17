@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-152",
+  "illustrator": "Mousho",
+  "localId": "152",
+  "name": "ミルホッグ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    505
+  ],
+  "hp": 90,
+  "types": [
+    "Colorless"
+  ],
+  "evolveFrom": "ミネズミ",
+  "description": "ほほ袋に ためた 木の実の タネを 飛ばして 攻撃。 敵を 発見すると 尻尾を 立てる。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "きあいだめ",
+      "effect": "次の自分の番、このポケモンの「ひっさつまえば」のダメージは「240」になる。"
+    },
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ひっさつまえば",
+      "effect": "コインを1回投げウラなら、このワザは失敗。",
+      "damage": 80
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829511,
+      "avg": 2.74,
+      "low": 1.8,
+      "trend": 2.78,
+      "avg1": 3.02,
+      "avg7": 2.71,
+      "avg30": 2.69,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "PCG8-033",
+  "localId": "033",
+  "name": "アラカザムスター",
+  "rarity": "Shiny rare",
+  "set": {
+    "cardCount": {
+      "official": 75,
+      "total": 75
+    },
+    "id": "PCG8",
+    "name": "きせきの結晶"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    65
+  ],
+  "hp": 80,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "サイキックセレクト",
+      "effect": "廃棄の山から1枚のカードを手に入れます。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スキルコピー",
+      "effect": "あなたの手から基本的なポケモンまたは進化カードを捨ててください。そのカードの攻撃の1つを選択します。スキルコピーはその攻撃をコピーします。この攻撃は、Alakazam {{Star | This Pokemon}}がその攻撃を使用するのに必要なエネルギーを持っていない場合、何もしません。 （その攻撃に必要な他のことをまだしなければなりません。）Alakazam {{Star | This Pokemon}}その攻撃を実行します。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:49.494Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

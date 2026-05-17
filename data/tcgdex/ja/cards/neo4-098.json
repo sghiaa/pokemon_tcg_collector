@@ -1,0 +1,60 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-098",
+  "localId": "098",
+  "name": "輝くノクトウル",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    164
+  ],
+  "hp": 60,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "点滅する目",
+      "effect": "3コインをフリップします。正確に1がヘッドである場合、防御ポケモンは今眠っています。正確に2がヘッドである場合、防御ポケモンは混乱しています。 3つすべてがヘッドである場合、防御ポケモンは麻痺しています。",
+      "damage": 30
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.830Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

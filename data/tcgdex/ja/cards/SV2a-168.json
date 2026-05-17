@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-168",
+  "illustrator": "miki kudo",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/168",
+  "localId": "168",
+  "name": "ヒトカゲ",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    4
+  ],
+  "hp": 70,
+  "types": [
+    "Fire"
+  ],
+  "description": "生まれたときから しっぽに 炎が ともっている。 炎が 消えたとき その 命は 終わって しまう。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "まるやけ",
+      "effect": "場に出ているスタジアムをトラッシュする。"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire"
+      ],
+      "name": "ひをはく",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719446,
+      "avg": 0.16,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.02,
+      "avg7": 0.28,
+      "avg30": 1.11,
+      "avg-holo": 7.36,
+      "low-holo": 0.59,
+      "trend-holo": 6.72,
+      "avg1-holo": 1.95,
+      "avg7-holo": 1.46,
+      "avg30-holo": 6.52
+    },
+    "tcgplayer": null
+  }
+}

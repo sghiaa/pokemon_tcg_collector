@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-022",
+  "illustrator": "otumami",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/022",
+  "localId": "022",
+  "name": "オドリドリ",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    741
+  ],
+  "hp": 90,
+  "types": [
+    "Fire"
+  ],
+  "description": "くれないのミツを 吸った オドリドリ。 トレーナーが 指示を 間違えると 激しく 怒る 激情家 だ。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ねっけつレッスン",
+      "effect": "このポケモンがいるかぎり、自分の「フュージョン」のポケモン全員が、相手のポケモンから受けるワザのダメージは「-20」される。この効果は、この特性を持つポケモンが何匹いても、重ならない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "じょうねつのしずく",
+      "effect": "ダメカン5個を、相手のポケモンに好きなようにのせる。"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "E",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687502,
+      "avg": 0.05,
+      "low": 0.02,
+      "trend": 0.05,
+      "avg1": 0.02,
+      "avg7": 0.05,
+      "avg30": 0.04,
+      "avg-holo": 0.25,
+      "low-holo": 0.02,
+      "trend-holo": 0.27,
+      "avg1-holo": 0.25,
+      "avg7-holo": 0.31,
+      "avg30-holo": 0.3
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-172",
+  "illustrator": "Rianti Hidayat",
+  "localId": "172",
+  "name": "バッフロンex",
+  "rarity": "Special illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    626
+  ],
+  "hp": 220,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "suffix": "EX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "アフロガード",
+      "effect": "このポケモンが受けるワザのダメージは「-30」される。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ゴールドブレイク",
+      "effect": "相手のバトルポケモンが「ポケモンex」なら、100ダメージ追加。",
+      "damage": "100+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829531,
+      "avg": 9.25,
+      "low": 7.99,
+      "trend": 9.67,
+      "avg1": 9,
+      "avg7": 8.86,
+      "avg30": 9.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

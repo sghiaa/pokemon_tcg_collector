@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "PCG9-039",
+  "localId": "039",
+  "name": "クロイスター（デルタ種）",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 68,
+      "total": 68
+    },
+    "id": "PCG9",
+    "name": "さいはての攻防"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    },
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    }
+  ],
+  "dexId": [
+    91
+  ],
+  "hp": 70,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "固体シェル",
+      "effect": "攻撃のすべての影響を防ぎます。これは、相手のPokã©Monがカードに載っているベンチポカモンに行われます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "粉砕",
+      "effect": "10ダメージに加えて、クロイスターに付着した各エネルギーに対してさらに10ダメージを与えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.954Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-059",
+  "illustrator": "Kouki Saitou",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/059",
+  "localId": "059",
+  "name": "ドッコラー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    532
+  ],
+  "hp": 80,
+  "types": [
+    "Fighting"
+  ],
+  "description": "角材を 振り回して 戦う。 重い 角材を 苦もなく 持つようになると 進化は 近い。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "ぜんりょくパンチ",
+      "effect": "コインを1回投げウラなら、このワザは失敗。",
+      "damage": 40
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

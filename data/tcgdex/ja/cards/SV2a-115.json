@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-115",
+  "illustrator": "N-DESIGN Inc.",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/115",
+  "localId": "115",
+  "name": "ガルーラex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 230,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "トリプルドロー",
+      "effect": "自分の山札を3枚引く。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "マシンガンパンチ",
+      "effect": "コインを4回投げ、オモテの数×100ダメージ。",
+      "damage": "100×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719568,
+      "avg": 0.33,
+      "low": 0.02,
+      "trend": 0.33,
+      "avg1": 0.28,
+      "avg7": 0.39,
+      "avg30": 0.33,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-018",
+  "illustrator": "Kouki Saitou",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/018",
+  "localId": "018",
+  "name": "ヤバソチャ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    1013
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "description": "民家の 床下や 棚の奥など 冷暗所を 好む。 日没後 獲物を 探して 徘徊する。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "のろいのしずく",
+      "effect": "ダメカン4個を、相手のポケモンに好きなようにのせる。"
+    },
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "ぶちまけちゃ",
+      "effect": "自分の場のポケモンについているエネルギーを3枚までトラッシュし、その枚数×70ダメージ。",
+      "damage": "70×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.004Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

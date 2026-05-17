@@ -1,0 +1,80 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-299",
+  "illustrator": "GOSSAN",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/299",
+  "localId": "299",
+  "name": "ハッサム",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    212
+  ],
+  "hp": 140,
+  "types": [
+    "Metal"
+  ],
+  "description": "鋼鉄を 含んでいる ハサミで 捕らえたものは どんなに 硬くても コナゴナに 砕く。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Metal"
+      ],
+      "name": "パニッシュシザー",
+      "effect": "相手の場の特性を持つポケモンの数×50ダメージ追加。",
+      "damage": "10+"
+    },
+    {
+      "cost": [
+        "Metal",
+        "Metal"
+      ],
+      "name": "いあいぎり",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.481Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

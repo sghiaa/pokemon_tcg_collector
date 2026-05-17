@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "E2-049",
+  "localId": "049",
+  "name": "ニドギング-049/092",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 92,
+      "total": 92
+    },
+    "id": "E2",
+    "name": "地図にない町"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    34
+  ],
+  "hp": 110,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "name": "地球の怒り",
+      "effect": "ターン中に（攻撃の前に）</em> </em>、nidkingがアクティブなポクモンである場合、コインをひっくり返すことができます。頭の場合は、相手のベンチポクモンのそれぞれにダメージカウンターを置きます。ニドキングが特別な状態の影響を受ける場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "巨大なホーン",
+      "effect": "コインをひっくり返します。ヘッドの場合、この攻撃は50ダメージに加えて30ダメージを与えます。"
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.753Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

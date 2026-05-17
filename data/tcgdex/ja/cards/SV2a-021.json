@@ -1,0 +1,95 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-021",
+  "illustrator": "Gemi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/021",
+  "localId": "021",
+  "name": "オニスズメ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    21
+  ],
+  "hp": 50,
+  "types": [
+    "Colorless"
+  ],
+  "description": "羽が 短く 長い 距離を 飛べない。 せわしなく 動き まわって むしポケモンを ついばむ。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ぬけがけしんか",
+      "effect": "このポケモンは、後攻プレイヤーの最初の番なら、出したばかりでも進化できる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "スピードひこう",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719463,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.02,
+      "avg7": 0.05,
+      "avg30": 0.04,
+      "avg-holo": 0.37,
+      "low-holo": 0.02,
+      "trend-holo": 1.56,
+      "avg1-holo": 0.15,
+      "avg7-holo": 1.53,
+      "avg30-holo": 1.01
+    },
+    "tcgplayer": null
+  }
+}

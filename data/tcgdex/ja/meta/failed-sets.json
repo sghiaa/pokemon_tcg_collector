@@ -1,0 +1,32 @@
+[
+  {
+    "id": "SM1+",
+    "name": "サン＆ムーン",
+    "error": "TCGdex request failed for /sets/SM1+: 404 Not Found",
+    "fallback": "skipped"
+  },
+  {
+    "id": "sm2+",
+    "name": "新たな試練に直面",
+    "error": "TCGdex request failed for /sets/sm2+: 404 Not Found",
+    "fallback": "skipped"
+  },
+  {
+    "id": "SM3+",
+    "name": "ひかる伝説",
+    "error": "TCGdex request failed for /sets/SM3+: 404 Not Found",
+    "fallback": "skipped"
+  },
+  {
+    "id": "SM4+",
+    "name": "GXバトルブースト",
+    "error": "TCGdex request failed for /sets/SM4+: 404 Not Found",
+    "fallback": "skipped"
+  },
+  {
+    "id": "SM5+",
+    "name": "ウルトラフォース",
+    "error": "TCGdex request failed for /sets/SM5+: 404 Not Found",
+    "fallback": "skipped"
+  }
+]

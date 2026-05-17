@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-114",
+  "illustrator": "Akira Komayama",
+  "localId": "114",
+  "name": "デンチュラ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    596
+  ],
+  "hp": 90,
+  "types": [
+    "Lightning"
+  ],
+  "evolveFrom": "バチュル",
+  "description": "敵に 襲われると 電気を 帯びた 糸を たくさん 吐き出して 電気の バリアを 作る。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "ほうでん",
+      "effect": "このポケモンについているエネルギーをすべてトラッシュし、その枚数×50ダメージ。",
+      "damage": "50x"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829470,
+      "avg": 3.93,
+      "low": 3.5,
+      "trend": 4.34,
+      "avg1": 4.23,
+      "avg7": 4.15,
+      "avg30": 3.94,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

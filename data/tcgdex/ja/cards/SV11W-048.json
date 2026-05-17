@@ -1,0 +1,102 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-048",
+  "illustrator": "Haru Akasaka",
+  "localId": "048",
+  "name": "アーケオス",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": true,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "pokeball",
+      "variantId": "3739bbtj3i910y5ynn9xc6ryf"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "masterball",
+      "variantId": "2asus05yghmpd1ud1sdmlq3as4e"
+    }
+  ],
+  "dexId": [
+    567
+  ],
+  "hp": 140,
+  "types": [
+    "Fighting"
+  ],
+  "evolveFrom": "アーケン",
+  "description": "地上で 助走を つけてから 飛び立つ。 仲間と 協力して 獲物を しとめる 知能を 持つ。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "げんしのつばさ",
+      "effect": "このポケモンがバトル場にいるなら、自分の番に1回使える。相手の進化しているポケモンを1匹選び、「進化カード」を1枚はがして退化させる。はがしたカードは、相手の手札にもどす。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "いわおとし",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "x2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.240Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829051,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.06,
+      "avg7": 0.05,
+      "avg30": 0.05,
+      "avg-holo": 0.54,
+      "low-holo": 0.05,
+      "trend-holo": 0.63,
+      "avg1-holo": 1.02,
+      "avg7-holo": 0.72,
+      "avg30-holo": 0.62
+    },
+    "tcgplayer": null
+  }
+}

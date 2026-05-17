@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-113",
+  "illustrator": "osare",
+  "localId": "113",
+  "name": "クマシュン",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    613
+  ],
+  "hp": 70,
+  "types": [
+    "Water"
+  ],
+  "description": "具合が 悪くなると 鼻水が 水っぽくなり こおり技の 威力が 落ちてしまうのだ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "はなみずまみれ",
+      "effect": "次の相手の番、このワザを受けたポケモンは、ワザが使えない。",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829356,
+      "avg": 4.73,
+      "low": 4.15,
+      "trend": 4.92,
+      "avg1": 4.03,
+      "avg7": 4.64,
+      "avg30": 4.65,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

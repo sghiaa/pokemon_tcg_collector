@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "PCG2-049",
+  "localId": "049",
+  "name": "Hariyama ex",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 82,
+      "total": 82
+    },
+    "id": "PCG2",
+    "name": "蒼空の激突"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    297
+  ],
+  "hp": 110,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "指揮オーラ",
+      "effect": "Hariyama Exがあなたのアクティブなポカモンである限り、あなたの対戦相手は彼または彼女の手からスタジアムカードをプレイすることができません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "ノックオフ",
+      "effect": "対戦相手の手から1枚のカードを探して廃棄せずに選択してください。",
+      "damage": 40
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "ピボットスロー",
+      "effect": "対戦相手の次のターン中、攻撃によってHariyama Exに与えられた損害は10増加します（脱力感と抵抗を適用する前に）。",
+      "damage": 80
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.015Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV5a-017",
+  "illustrator": "Takumi Wada",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5a/017",
+  "localId": "017",
+  "name": "ゴウカザル",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 96
+    },
+    "id": "SV5a",
+    "name": "クリムゾンヘイズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    392
+  ],
+  "hp": 140,
+  "types": [
+    "Fire"
+  ],
+  "description": "頭で 燃える 炎の ように 激しい 性格の ポケモン。 素早さでは だれにも 負けない。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "かえんぶとう",
+      "effect": "自分の番に1回使える。自分の手札から「基本エネルギー」と「基本エネルギー」をそれぞれ1枚まで選び、自分のポケモンに好きなようにつける。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Colorless"
+      ],
+      "name": "バーンアウト",
+      "effect": "このポケモンについているエネルギーを1個選び、トラッシュする。",
+      "damage": 200
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.020Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 761477,
+      "avg": 0.16,
+      "low": 0.02,
+      "trend": 0.2,
+      "avg1": 0.1,
+      "avg7": 0.18,
+      "avg30": 0.12,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

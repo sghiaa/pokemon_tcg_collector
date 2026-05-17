@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-047",
+  "illustrator": "OKACHEKE",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/047",
+  "localId": "047",
+  "name": "ヒスイ ハリーセン",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    211
+  ],
+  "hp": 80,
+  "types": [
+    "Darkness"
+  ],
+  "description": "針より 毒 散らす 厄介者ゆえ 漁師には 忌み嫌われし 存在。 他の地方では 異なる姿で 生息す。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "name": "とげラッシュ",
+      "effect": "ウラが出るまでコインを投げ、オモテの数×10ダメージ。",
+      "damage": "10×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.821Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

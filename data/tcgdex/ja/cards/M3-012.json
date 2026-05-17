@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "M3-012",
+  "illustrator": "aky CG Works",
+  "localId": "012",
+  "name": "ジュナイパーex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 117
+    },
+    "id": "M3",
+    "name": "ムニキスゼロ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    724
+  ],
+  "hp": 320,
+  "types": [
+    "Grass"
+  ],
+  "evolveFrom": "フクスロー",
+  "description": "",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "スナイパーアイ",
+      "effect": "相手の手札が4枚なら、このポケモンはワザを使うためのエネルギーが、すべてなくなる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "クラッシュアロー",
+      "effect": "相手のバトルポケモンについているエネルギーを1個選び、トラッシュする。",
+      "damage": 240
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.975Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 867926,
+      "avg": 0.16,
+      "low": 0.02,
+      "trend": 0.3,
+      "avg1": 0.7,
+      "avg7": 0.27,
+      "avg30": 0.17,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

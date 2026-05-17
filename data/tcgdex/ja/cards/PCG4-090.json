@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "PCG4-090",
+  "localId": "090",
+  "name": "Lugia Ex",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "PCG4",
+    "name": "金の空、銀の海"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    249
+  ],
+  "hp": 100,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "銀の輝き",
+      "effect": "Lugia Exがあなたのアクティブなポカモンであり、相手の攻撃によって損傷を受けている場合（Lugia Exがノックアウトされたとしても）、コインをひっくり返します。頭の場合は、攻撃するポカモンに取り付けられたエネルギーカードを選択し、相手の手に返します。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Water",
+        "Lightning"
+      ],
+      "name": "エレメンタルブラスト",
+      "effect": "Lugia Exに取り付けられた火エネルギー、水エネルギー、稲妻エネルギーを廃棄します。",
+      "damage": 200
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.569Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

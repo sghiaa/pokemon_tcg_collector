@@ -1,0 +1,85 @@
+{
+  "category": "Pokemon",
+  "id": "M2-116",
+  "illustrator": "takuyoa",
+  "localId": "116",
+  "name": "メガリザードンXex",
+  "rarity": "Mega Hyper Rare",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 116
+    },
+    "id": "M2",
+    "name": "インフェルノX"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    6
+  ],
+  "hp": 360,
+  "types": [
+    "Fire"
+  ],
+  "evolveFrom": "メガリザードンYex",
+  "description": "",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Fire"
+      ],
+      "name": "インフェルノX",
+      "effect": "自分の場のポケモンについているエネルギーを好きなだけトラッシュし、その枚数×90ダメージ。",
+      "damage": "90x"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.936Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 850624,
+      "avg": 556.21,
+      "low": 189.95,
+      "trend": 582.62,
+      "avg1": 650,
+      "avg7": 622.83,
+      "avg30": 605.17,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

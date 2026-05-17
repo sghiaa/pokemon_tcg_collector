@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "SV2P-073",
+  "illustrator": "Atsuya Uki",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2P/073",
+  "localId": "073",
+  "name": "マリル",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2P",
+    "name": "スノーハザード"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    183
+  ],
+  "hp": 70,
+  "types": [
+    "Water"
+  ],
+  "description": "全身の 体毛は 水を 弾く 性質を 持ち 水浴び しても 乾いている。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "バブルドレイン",
+      "effect": "このポケモンのHPを「20」回復する。",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.255Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 705249,
+      "avg": 0.12,
+      "low": 0.02,
+      "trend": 0.09,
+      "avg1": 0.1,
+      "avg7": 0.12,
+      "avg30": 0.06,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

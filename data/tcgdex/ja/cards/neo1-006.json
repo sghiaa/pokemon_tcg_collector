@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "neo1-006",
+  "localId": "006",
+  "name": "サンカーン",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "neo1",
+    "name": "金、銀、新世界へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo1/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    191
+  ],
+  "hp": 40,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "成長",
+      "effect": "コインをひっくり返します。頭の場合は、手からサンカーンに2匹の草エネルギーカードを2枚取り付けることができます。"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Grass"
+      ],
+      "name": "メガドレイン",
+      "effect": "防御ポケモンに与えられたダメージの半分に等しいサンカーンから多数のダメージカウンターを削除します（脱力感と抵抗を適用した後）（最も近い10に丸められた）。 Sunkernのダメージカウンターがそれよりも少ない場合は、それらすべてを削除します。",
+      "damage": 30
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

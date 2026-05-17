@@ -1,0 +1,43 @@
+{
+  "category": "Trainer",
+  "id": "S9-097",
+  "illustrator": "GIDORA",
+  "image": "https://assets.tcgdex.net/ja/S/S9/097",
+  "localId": "097",
+  "name": "ボスの指令（アカギ）",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 127
+    },
+    "id": "S9",
+    "name": "スターバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。",
+  "trainerType": "Supporter",
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.289Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

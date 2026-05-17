@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "E2-039",
+  "localId": "039",
+  "name": "Elekid",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 92,
+      "total": 92
+    },
+    "id": "E2",
+    "name": "地図にない町"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    239
+  ],
+  "hp": 30,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Baby",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "エネルギーキック",
+      "effect": "コインをひっくり返します。頭の場合は、防御ポケモンに取り付けられたエネルギーカードを選択してください。相手はそのカードを他のポケモンの1つに移動します。 （相手がベンチポケモンを持っていない場合、この攻撃は何もしません。）"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

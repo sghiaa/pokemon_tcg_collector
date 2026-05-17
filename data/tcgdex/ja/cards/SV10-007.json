@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "SV10-007",
+  "illustrator": "buchi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV10/007",
+  "localId": "007",
+  "name": "ロケット団のサッチムシ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "SV10",
+    "name": "ロケット団の栄光"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    824
+  ],
+  "hp": 60,
+  "types": [
+    "Grass"
+  ],
+  "description": "畑で よく見かける ポケモン。 体に 生えた 毛で まわりで 起きていることを 感じとる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "サーチアイ",
+      "effect": "ウラになっている相手のサイドを1枚選び、そのカードのオモテを見て、もとにもどす。"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.196Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

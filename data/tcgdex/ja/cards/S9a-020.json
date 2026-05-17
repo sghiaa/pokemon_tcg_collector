@@ -1,0 +1,96 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-020",
+  "illustrator": "Uta",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/020",
+  "localId": "020",
+  "name": "マンムー",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    473
+  ],
+  "hp": 180,
+  "types": [
+    "Water"
+  ],
+  "description": "１万年前の 壁画にも 描かれている。 絶滅したと 考えられていた 時期もある。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ふぶき",
+      "effect": "相手のベンチポケモン全員にも、それぞれ10ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
+      "damage": 80
+    },
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ひょうざんプレス",
+      "effect": "このポケモンについているエネルギーを1個選び、トラッシュする。次の相手の番、このワザを受けたポケモンは、ワザが使えない。",
+      "damage": 170
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.820Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 609729,
+      "avg": 0.09,
+      "low": 0.02,
+      "trend": 0.08,
+      "avg1": 0.08,
+      "avg7": 0.08,
+      "avg30": 0.09,
+      "avg-holo": 0.22,
+      "low-holo": 0.05,
+      "trend-holo": 0.33,
+      "avg1-holo": 0.62,
+      "avg7-holo": 0.21,
+      "avg30-holo": 0.22
+    },
+    "tcgplayer": null
+  }
+}

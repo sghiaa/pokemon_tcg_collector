@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "E3-029",
+  "localId": "029",
+  "name": "テンタクルエル",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 87,
+      "total": 90
+    },
+    "id": "E3",
+    "name": "海からの風"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    73
+  ],
+  "hp": 70,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "奇妙な触手",
+      "effect": "ターン中（攻撃の前）に一度、防御するポクモンに添付されているエネルギーカードの数がアクティブなポクモンに取り付けられたエネルギーカードの数よりも少ない限り、相手の捨てられた山にエネルギーカードを選択して、防御するポクモンにそれを取り付けることができます。 Tentacruelが特別な状態の影響を受けている場合、この力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "毒物",
+      "effect": "コインをひっくり返します。頭の場合、防御ポケモンは現在毒されています。",
+      "damage": 20
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.587Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-135",
+  "illustrator": "sui",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/135",
+  "localId": "135",
+  "name": "サンダース",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    135
+  ],
+  "hp": 110,
+  "types": [
+    "Lightning"
+  ],
+  "description": "細胞が 出している 弱い 電気を ひとまとめにして 強力な 電撃を 放つ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "ちょくげきだん",
+      "effect": "相手のポケモン1匹に、30ダメージ。［ベンチは弱点・抵抗力を計算しない。］"
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "とうしのいかずち",
+      "effect": "相手のバトルポケモンが「ポケモンex・V」なら、90ダメージ追加。",
+      "damage": "90+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 0,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719588,
+      "avg": 1.44,
+      "low": 0.02,
+      "trend": 0.34,
+      "avg1": 0.03,
+      "avg7": 0.13,
+      "avg30": 1.23,
+      "avg-holo": 4.99,
+      "low-holo": 0.02,
+      "trend-holo": 6.34,
+      "avg1-holo": 1.99,
+      "avg7-holo": 6.2,
+      "avg30-holo": 4.39
+    },
+    "tcgplayer": null
+  }
+}

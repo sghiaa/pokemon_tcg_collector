@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-131",
+  "illustrator": "aky CG Works",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/131",
+  "localId": "131",
+  "name": "アヤシシV",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 220,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "suffix": "V",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "フロンティアロード",
+      "effect": "自分の番に、このポケモンがベンチからバトル場に出たとき、1回使える。自分の場のポケモンについているエネルギーを好きなだけ選び、このポケモンにつけ替える。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "バリアーラッシュ",
+      "effect": "このポケモンについているエネルギーの数×40ダメージ。",
+      "damage": "40×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

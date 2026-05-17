@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-007",
+  "illustrator": "kantaro",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/007",
+  "localId": "007",
+  "name": "ゼニガメ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    7
+  ],
+  "hp": 60,
+  "types": [
+    "Water"
+  ],
+  "description": "危なくなると 甲羅に 手足を 引っこめて 身を 守りながら 口から 水を 吹き出している。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "からにこもる",
+      "effect": "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージを受けない。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Water"
+      ],
+      "name": "ロケットずつき",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719449,
+      "avg": 2.53,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.09,
+      "avg7": 2.69,
+      "avg30": 2.98,
+      "avg-holo": 3.91,
+      "low-holo": 0.05,
+      "trend-holo": 1.24,
+      "avg1-holo": 1.8,
+      "avg7-holo": 1.25,
+      "avg30-holo": 3.17
+    },
+    "tcgplayer": null
+  }
+}

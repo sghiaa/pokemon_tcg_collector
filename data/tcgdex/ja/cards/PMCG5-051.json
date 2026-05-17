@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG5-051",
+  "localId": "051",
+  "name": "ブロックの入門",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "PMCG5",
+    "name": "リーダーズスタジアム"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    57
+  ],
+  "hp": 70,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "スクラム",
+      "effect": "Brockのプライムエーパーがちょうど10 hpの残りを持っている場合は、それをシャッフルし、すべてのカードがデッキに取り付けられています。  このパワーは、ブロックの入門が眠っている、混乱し、麻痺している間に機能しなくなります。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Fighting"
+      ],
+      "name": "メガ・スラッシュ",
+      "effect": "ブロックのプライムエーパーは、それ自体に20のダメージを与えます。スタジアムカードが再生されている場合は、捨ててください。",
+      "damage": 60
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

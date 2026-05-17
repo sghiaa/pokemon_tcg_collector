@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-094",
+  "localId": "094",
+  "name": "軽いドラゴナイト",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    149
+  ],
+  "hp": 100,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "奇跡的な風",
+      "effect": "軽いドラゴナイトがアクティブなポクモンである限り、各特別エネルギーカードは通常のタイプではなく無色のエネルギーを提供し、その他の効果は機能しなくなります。このパワーは、軽いドラゴナイトが眠っている、混乱し、麻痺している間に機能しなくなります。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "光波",
+      "effect": "対戦相手の次のターン中に、ダメージ以外のダメージ以外のすべての影響を防ぎます。",
+      "damage": 40
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

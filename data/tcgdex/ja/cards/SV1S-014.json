@@ -1,0 +1,93 @@
+{
+  "category": "Pokemon",
+  "id": "SV1S-014",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1S/014",
+  "localId": "014",
+  "name": "ギャラドスex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1S",
+    "name": "スカーレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 300,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Water"
+      ],
+      "name": "たきのぼり",
+      "damage": 100
+    },
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "タイラントテール",
+      "effect": "相手のバトルポケモンにダメカンがのっているなら、180ダメージ追加。",
+      "damage": "180+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.654Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 692980,
+      "avg": 0.43,
+      "low": 0.1,
+      "trend": 2.66,
+      "avg1": 0.75,
+      "avg7": 2.8,
+      "avg30": 0.79,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

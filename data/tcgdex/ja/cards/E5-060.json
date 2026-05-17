@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "E5-060",
+  "localId": "060",
+  "name": "ウィグリティフ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 88,
+      "total": 91
+    },
+    "id": "E5",
+    "name": "神秘なる山"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st Edition"
+      ],
+      "variantId": "2fnyg4g532wu1466u4mbwpu2o1e"
+    }
+  ],
+  "dexId": [
+    40
+  ],
+  "hp": 70,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "良い隣人",
+      "effect": "ターン中（攻撃の前に）一度、Wigglytuffがベンチにある場合、コインをひっくり返すことができます。ヘッドの場合、各プレイヤーはアクティブなPokmonから最大2つのダメージカウンターを削除します。このターンを既に別のWigglytuffのGood Neighbor Pok-Powerを使用している場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "波をします",
+      "effect": "コインをひっくり返します。頭の場合、この攻撃は、あなたがプレイしているポケモンの数を10回ダメージします。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.664Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

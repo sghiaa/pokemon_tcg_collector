@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 50,
+    "reverse": 0,
+    "total": 50
+  },
+  "cards": [],
+  "id": "SM2L",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "アローラの月光",
+  "releaseDate": "2017-03-17",
+  "serie": {
+    "id": "SM",
+    "name": "サン＆ムーン"
+  }
+}

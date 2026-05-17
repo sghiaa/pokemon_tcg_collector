@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-012",
+  "localId": "012",
+  "name": "暗いクロバット",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    169
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "サプライズバイト",
+      "effect": "あなたがあなたの手から暗いクロバットを演奏するとき、あなたはあなたの対戦相手のポクモンの1つを選択するかもしれません。このパワーは、そのポクモンに20のダメージを与えます。 <em>（衰弱と抵抗を適用しないでください。）</em>"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Grass"
+      ],
+      "name": "暗い排水",
+      "effect": "相手のポケモンごとにコインをひっくり返します。各ヘッドについて、この攻撃はそのポケモンに10ダメージを与えます。衰弱と抵抗を適用しないでください。 Dark Crobatから多くのダメージカウンターを削除します。 Dark Crobatのダメージカウンターがそれよりも少ない場合は、それらすべてを削除します。"
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 16,
+    "normal": 32,
+    "official": 48,
+    "reverse": 0,
+    "total": 48
+  },
+  "cards": [
+    {
+      "id": "PMCG2-001",
+      "localId": "001",
+      "name": "ニドランf"
+    },
+    {
+      "id": "PMCG2-002",
+      "localId": "002",
+      "name": "奇妙な"
+    },
+    {
+      "id": "PMCG2-003",
+      "localId": "003",
+      "name": "パラ"
+    },
+    {
+      "id": "PMCG2-004",
+      "localId": "004",
+      "name": "ヴェノナト"
+    },
+    {
+      "id": "PMCG2-005",
+      "localId": "005",
+      "name": "ベルスプラウト"
+    },
+    {
+      "id": "PMCG2-006",
+      "localId": "006",
+      "name": "exeggcute"
+    },
+    {
+      "id": "PMCG2-007",
+      "localId": "007",
+      "name": "蝶"
+    },
+    {
+      "id": "PMCG2-008",
+      "localId": "008",
+      "name": "ニドリーナ"
+    },
+    {
+      "id": "PMCG2-009",
+      "localId": "009",
+      "name": "暗闇"
+    },
+    {
+      "id": "PMCG2-010",
+      "localId": "010",
+      "name": "パラセクト"
+    },
+    {
+      "id": "PMCG2-011",
+      "localId": "011",
+      "name": "weepinbell"
+    },
+    {
+      "id": "PMCG2-012",
+      "localId": "012",
+      "name": "exeggutor"
+    },
+    {
+      "id": "PMCG2-013",
+      "localId": "013",
+      "name": "nidoqueen"
+    },
+    {
+      "id": "PMCG2-014",
+      "localId": "014",
+      "name": "vileplume"
+    },
+    {
+      "id": "PMCG2-015",
+      "localId": "015",
+      "name": "venomoth"
+    },
+    {
+      "id": "PMCG2-016",
+      "localId": "016",
+      "name": "Victreebel"
+    },
+    {
+      "id": "PMCG2-017",
+      "localId": "017",
+      "name": "スキスター"
+    },
+    {
+      "id": "PMCG2-018",
+      "localId": "018",
+      "name": "ピンシル"
+    },
+    {
+      "id": "PMCG2-019",
+      "localId": "019",
+      "name": "Rapidash"
+    },
+    {
+      "id": "PMCG2-020",
+      "localId": "020",
+      "name": "フレアロン"
+    },
+    {
+      "id": "PMCG2-021",
+      "localId": "021",
+      "name": "ゴールデン"
+    },
+    {
+      "id": "PMCG2-022",
+      "localId": "022",
+      "name": "航海"
+    },
+    {
+      "id": "PMCG2-023",
+      "localId": "023",
+      "name": "Vaporeon"
+    },
+    {
+      "id": "PMCG2-024",
+      "localId": "024",
+      "name": "ピカチュウ"
+    },
+    {
+      "id": "PMCG2-025",
+      "localId": "025",
+      "name": "電極"
+    },
+    {
+      "id": "PMCG2-026",
+      "localId": "026",
+      "name": "ジョルテオン"
+    },
+    {
+      "id": "PMCG2-027",
+      "localId": "027",
+      "name": "マイムさん"
+    },
+    {
+      "id": "PMCG2-028",
+      "localId": "028",
+      "name": "マンキー"
+    },
+    {
+      "id": "PMCG2-029",
+      "localId": "029",
+      "name": "キューボン"
+    },
+    {
+      "id": "PMCG2-030",
+      "localId": "030",
+      "name": "Rhyhorn"
+    },
+    {
+      "id": "PMCG2-031",
+      "localId": "031",
+      "name": "プライム"
+    },
+    {
+      "id": "PMCG2-032",
+      "localId": "032",
+      "name": "マロワク"
+    },
+    {
+      "id": "PMCG2-033",
+      "localId": "033",
+      "name": "ライドン"
+    },
+    {
+      "id": "PMCG2-034",
+      "localId": "034",
+      "name": "槍"
+    },
+    {
+      "id": "PMCG2-035",
+      "localId": "035",
+      "name": "jigglypuff"
+    },
+    {
+      "id": "PMCG2-036",
+      "localId": "036",
+      "name": "meowth"
+    },
+    {
+      "id": "PMCG2-037",
+      "localId": "037",
+      "name": "Eevee"
+    },
+    {
+      "id": "PMCG2-038",
+      "localId": "038",
+      "name": "恐れて"
+    },
+    {
+      "id": "PMCG2-039",
+      "localId": "039",
+      "name": "ペルシャ語"
+    },
+    {
+      "id": "PMCG2-040",
+      "localId": "040",
+      "name": "ドドリオ"
+    },
+    {
+      "id": "PMCG2-041",
+      "localId": "041",
+      "name": "リキトゥン"
+    },
+    {
+      "id": "PMCG2-042",
+      "localId": "042",
+      "name": "タウロス"
+    },
+    {
+      "id": "PMCG2-043",
+      "localId": "043",
+      "name": "pidgeot"
+    },
+    {
+      "id": "PMCG2-044",
+      "localId": "044",
+      "name": "Clefable"
+    },
+    {
+      "id": "PMCG2-045",
+      "localId": "045",
+      "name": "ウィグリティフ"
+    },
+    {
+      "id": "PMCG2-046",
+      "localId": "046",
+      "name": "カンガスハン"
+    },
+    {
+      "id": "PMCG2-047",
+      "localId": "047",
+      "name": "Snorlax"
+    },
+    {
+      "id": "PMCG2-048",
+      "localId": "048",
+      "name": "ポークボール"
+    }
+  ],
+  "id": "PMCG2",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "ポケモンジャングル",
+  "releaseDate": "1997-03-05",
+  "serie": {
+    "id": "PMCG",
+    "name": "ポケットモンスターカードゲーム"
+  }
+}

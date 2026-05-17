@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "SVLS-006",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/SV/SVLS/006",
+  "localId": "006",
+  "name": "ソウブレイズex",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 22,
+      "total": 22
+    },
+    "id": "SVLS",
+    "name": "スターターセット テラスタイプ：ステラ ソウブレイズex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 270,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "しんえんほむら",
+      "effect": "自分のトラッシュにあるエネルギーの枚数×20ダメージ追加。",
+      "damage": "30＋"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Psychic",
+        "Metal"
+      ],
+      "name": "アメジストレイジ",
+      "effect": "このポケモンについているエネルギーを、すべてトラッシュする。",
+      "damage": 280
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:45.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

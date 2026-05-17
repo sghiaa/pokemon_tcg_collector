@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "neo1-016",
+  "localId": "016",
+  "name": "ジャンプラフ",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "neo1",
+    "name": "金、銀、新世界へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo1/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    189
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "スリープパウダー",
+      "effect": "防御ポケモンは今眠っています。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "リーチシード",
+      "effect": "この攻撃が防御ポケモンに損傷を与えた場合（脱力感と抵抗を適用した後）、ジャンプラフから1つのダメージカウンターを削除します。",
+      "damage": 20
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

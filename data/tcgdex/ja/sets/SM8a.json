@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 52,
+    "reverse": 0,
+    "total": 52
+  },
+  "cards": [],
+  "id": "SM8a",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "ダークオーダー",
+  "releaseDate": "2018-10-05",
+  "serie": {
+    "id": "SM",
+    "name": "サン＆ムーン"
+  }
+}

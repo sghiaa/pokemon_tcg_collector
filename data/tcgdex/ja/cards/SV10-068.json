@@ -1,0 +1,78 @@
+{
+  "category": "Pokemon",
+  "id": "SV10-068",
+  "illustrator": "Uta",
+  "image": "https://assets.tcgdex.net/ja/SV/SV10/068",
+  "localId": "068",
+  "name": "ロケット団のベトベトン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "SV10",
+    "name": "ロケット団の栄光"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    89
+  ],
+  "hp": 150,
+  "types": [
+    "Darkness"
+  ],
+  "description": "汚い ヘドロが 全身に まとわりつく。 足跡に 触っただけで 毒に 侵される。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "ベトベトまみれ",
+      "effect": "相手のバトルポケモンをこんらんにする。次の相手の番、このワザを受けたポケモンは、にげられない。",
+      "damage": 40
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "ベノムハザード",
+      "effect": "相手のバトルポケモンが受けている特殊状態の数×100ダメージ。",
+      "damage": "100×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

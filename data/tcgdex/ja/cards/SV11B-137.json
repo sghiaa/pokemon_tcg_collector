@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-137",
+  "illustrator": "SIE NANAHARA",
+  "localId": "137",
+  "name": "ランドロス",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    645
+  ],
+  "hp": 130,
+  "types": [
+    "Fighting"
+  ],
+  "description": "ランドロスが 訪れる 土地は 作物が たくさん 実るため 畑の神様 と 言われている。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ほうさく",
+      "effect": "自分のトラッシュから「基本エネルギー」を1枚選び、このポケモンにつける。"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "じしん",
+      "effect": "自分のベンチポケモン全員にも、それぞれ10ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
+      "damage": 110
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829383,
+      "avg": 3.61,
+      "low": 1.99,
+      "trend": 3.81,
+      "avg1": 3.6,
+      "avg7": 3.71,
+      "avg30": 3.59,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

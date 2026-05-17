@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "M1L-078",
+  "illustrator": "takuyoa",
+  "localId": "078",
+  "name": "メガルカリオex",
+  "rarity": "Ultra Rare",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1L",
+    "name": "メガブレイブ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    448
+  ],
+  "hp": 340,
+  "types": [
+    "Fighting"
+  ],
+  "evolveFrom": "リオル",
+  "description": "",
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "はどうづき",
+      "effect": "自分のトラッシュから「基本エネルギー」を3枚まで選び、ベンチポケモンに好きなようにつける。",
+      "damage": 130
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting"
+      ],
+      "name": "メガブレイブ",
+      "effect": "次の自分の番、このポケモンは「メガブレイブ」が使えない。",
+      "damage": 270
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 840373,
+      "avg": 8.41,
+      "low": 4.44,
+      "trend": 9.24,
+      "avg1": 7.15,
+      "avg7": 11.57,
+      "avg30": 8.43,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

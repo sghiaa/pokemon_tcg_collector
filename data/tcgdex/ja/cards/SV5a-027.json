@@ -1,0 +1,98 @@
+{
+  "category": "Pokemon",
+  "id": "SV5a-027",
+  "illustrator": "GOSSAN",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5a/027",
+  "localId": "027",
+  "name": "サンダー",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 96
+    },
+    "id": "SV5a",
+    "name": "クリムゾンヘイズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    145
+  ],
+  "hp": 120,
+  "types": [
+    "Lightning"
+  ],
+  "description": "電気を 自在に 操る。 真っ黒な 雷雲の 中に 巣があると 言い伝えられている。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "でんじは",
+      "effect": "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。"
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "10まんボルト",
+      "effect": "このポケモンについているエネルギーを、すべてトラッシュする。",
+      "damage": 190
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.020Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 761487,
+      "avg": 0.22,
+      "low": 0.02,
+      "trend": 0.17,
+      "avg1": 0.05,
+      "avg7": 0.23,
+      "avg30": 0.17,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

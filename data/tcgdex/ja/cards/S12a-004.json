@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-004",
+  "illustrator": "Akira Komayama",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/004",
+  "localId": "004",
+  "name": "ヒスイ マルマイン",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    101
+  ],
+  "hp": 90,
+  "types": [
+    "Grass"
+  ],
+  "description": "体表の組織 ぼんぐりの成分と 極めて 近く 不思議。 苛立ちしときに 放つ 電流は 落雷 ２０回分に 匹敵す。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "name": "トリプルドロー",
+      "effect": "自分の山札を3枚引く。"
+    },
+    {
+      "name": "イライラボム",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

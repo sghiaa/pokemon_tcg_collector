@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV2P-009",
+  "illustrator": "Atsushi Furusawa",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2P/009",
+  "localId": "009",
+  "name": "アマージョ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2P",
+    "name": "スノーハザード"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    763
+  ],
+  "hp": 160,
+  "types": [
+    "Grass"
+  ],
+  "description": "気位が 高く 攻撃的だが ヘタの 冠に 触られると たちまち 大人しくなるという。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "じょおうのかかと",
+      "effect": "次の相手の番、このワザを受けたポケモンは、手札から出すポケモンに進化できない。",
+      "damage": 60
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass"
+      ],
+      "name": "スピニングキック",
+      "effect": "このポケモンにも20ダメージ。",
+      "damage": 160
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.255Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 705242,
+      "avg": 0.06,
+      "low": 0.02,
+      "trend": 0.08,
+      "avg1": 0.29,
+      "avg7": 0.09,
+      "avg30": 0.06,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

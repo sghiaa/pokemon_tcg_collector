@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "M1S-022",
+  "illustrator": "Souichirou Gunjima",
+  "localId": "022",
+  "name": "ジメレオン",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1S",
+    "name": "メガシンフォニア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    817
+  ],
+  "hp": 100,
+  "types": [
+    "Water"
+  ],
+  "evolveFrom": "メッソン",
+  "description": "粘液まみれの長い舌を目にも留まらない速さで伸ばし獲物を見事に仕留めてみせる。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "にどづき",
+      "effect": "コインを2回投げ、オモテの数×30ダメージ。",
+      "damage": "30×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.751Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

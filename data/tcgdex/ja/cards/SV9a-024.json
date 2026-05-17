@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "SV9a-024",
+  "illustrator": "Natsumi Yoshida",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9a/024",
+  "localId": "024",
+  "name": "カスミのスターミー",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "SV9a",
+    "name": "熱風のアリーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    121
+  ],
+  "hp": 100,
+  "types": [
+    "Water"
+  ],
+  "description": "体を 高速で 回転させ 海を 泳ぎながら 小さな プランクトンを 吸収する。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "サドンフラッシュ",
+      "effect": "この番に、このポケモンが「カスミのヒトデマン」から進化していたなら、80ダメージ追加。",
+      "damage": "60+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.751Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

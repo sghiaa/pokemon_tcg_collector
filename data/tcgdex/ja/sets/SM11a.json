@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 64,
+    "reverse": 0,
+    "total": 64
+  },
+  "cards": [],
+  "id": "SM11a",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "リミックスバウト",
+  "releaseDate": "2019-07-05",
+  "serie": {
+    "id": "SM",
+    "name": "サン＆ムーン"
+  }
+}

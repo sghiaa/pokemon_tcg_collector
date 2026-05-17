@@ -1,0 +1,81 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-261",
+  "illustrator": "AKIRA EGAWA",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/261",
+  "localId": "261",
+  "name": "ギラティナVSTAR",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 280,
+  "types": [
+    "Dragon"
+  ],
+  "stage": "VMAX",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "ロストインパクト",
+      "effect": "自分の場のポケモンについているエネルギーを2個選び、ロストゾーンに置く。",
+      "damage": 280
+    },
+    {
+      "cost": [
+        "Grass",
+        "Psychic"
+      ],
+      "name": "スターレクイエム",
+      "effect": "このワザは、自分のロストゾーンにカードが10枚以上あるときにしか使えない。相手のバトルポケモンをきぜつさせる。［対戦中、自分はVSTARパワーを1回しか使えない。］"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687673,
+      "avg": 0.95,
+      "low": 0.35,
+      "trend": 0.98,
+      "avg1": 0.85,
+      "avg7": 0.9,
+      "avg30": 0.97,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

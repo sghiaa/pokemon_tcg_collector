@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-297",
+  "illustrator": "otumami",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/297",
+  "localId": "297",
+  "name": "シルシュルー",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    944
+  ],
+  "hp": 50,
+  "types": [
+    "Darkness"
+  ],
+  "description": "温厚だが 怒らせると 毒が 染みこんだ 鋭い 前歯で 咬みつき 痺れさせてくるぞ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "きのみさがし",
+      "effect": "自分のトラッシュから基本エネルギーを1枚選び、相手に見せて、手札に加える。"
+    },
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "ひっかく",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.481Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

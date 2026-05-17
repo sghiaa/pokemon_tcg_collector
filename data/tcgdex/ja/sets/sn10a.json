@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 54,
+    "reverse": 0,
+    "total": 54
+  },
+  "cards": [],
+  "id": "sn10a",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "ジージーエンド",
+  "releaseDate": "2019-04-05",
+  "serie": {
+    "id": "SM",
+    "name": "サン＆ムーン"
+  }
+}

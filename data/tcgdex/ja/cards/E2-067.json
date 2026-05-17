@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "E2-067",
+  "localId": "067",
+  "name": "Umbreon -067/092",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 92,
+      "total": 92
+    },
+    "id": "E2",
+    "name": "地図にない町"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    197
+  ],
+  "hp": 80,
+  "types": [
+    "Darkness"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "name": "ダークムーン",
+      "effect": "Umbreonがあなたのアクティブなポクモンであり、それに闇のエネルギーが付いている限り、ターン<em>の間に（攻撃の前に）</em> </em>になると、相手の手を見ることができます。それから、Umbreonに取り付けられた暗闇のエネルギーの数まで多くのカードを選択し、それらを相手のデッキにシャッフルします。その後、相手は自分のデッキから同じ数のカードを描きます。 Umbreonが特別な状態の影響を受けている場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "シャドウバインド",
+      "effect": "防御するポケモンは、相手の次のターン中に退却することはできません。",
+      "damage": 30
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

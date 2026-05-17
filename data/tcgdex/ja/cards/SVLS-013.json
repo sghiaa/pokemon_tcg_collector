@@ -1,0 +1,42 @@
+{
+  "category": "Trainer",
+  "id": "SVLS-013",
+  "illustrator": "Toyste Beach",
+  "image": "https://assets.tcgdex.net/ja/SV/SVLS/013",
+  "localId": "013",
+  "name": "ネストボール",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 22,
+      "total": 22
+    },
+    "id": "SVLS",
+    "name": "スターターセット テラスタイプ：ステラ ソウブレイズex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "自分の山札からたねポケモンを1枚選び、ベンチに出す。そして山札を切る。",
+  "trainerType": "Item",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:45.198Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

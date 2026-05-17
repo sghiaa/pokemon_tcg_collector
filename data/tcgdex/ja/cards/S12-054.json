@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "S12-054",
+  "illustrator": "kodama",
+  "image": "https://assets.tcgdex.net/ja/S/S12/054",
+  "localId": "054",
+  "name": "ルガルガン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    745
+  ],
+  "hp": 120,
+  "types": [
+    "Fighting"
+  ],
+  "description": "向こう見ずな 性質。 自分が 傷つくことも まるで 気にせず 相手に むかって 襲いかかる。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "ミッドナイトファング",
+      "effect": "相手のバトルポケモンについているエネルギーの数×80ダメージぶん、このワザのダメージは小さくなる。",
+      "damage": "240－"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 680193,
+      "avg": 0.07,
+      "low": 0.02,
+      "trend": 0.08,
+      "avg1": 0.04,
+      "avg7": 0.09,
+      "avg30": 0.06,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

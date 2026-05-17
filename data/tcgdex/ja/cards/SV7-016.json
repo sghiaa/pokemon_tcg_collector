@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "SV7-016",
+  "illustrator": "Cona Nitanda",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7/016",
+  "localId": "016",
+  "name": "ヒバニー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 135
+    },
+    "id": "SV7",
+    "name": "ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    813
+  ],
+  "hp": 70,
+  "types": [
+    "Fire"
+  ],
+  "description": "炎エネルギーが 集まる 足の 肉球は 高温になり 相手に 大ダメージを 与える。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "でんこうせっか",
+      "effect": "コインを1回投げオモテなら、10ダメージ追加。",
+      "damage": "10＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.514Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

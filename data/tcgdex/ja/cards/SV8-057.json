@@ -1,0 +1,97 @@
+{
+  "category": "Pokemon",
+  "id": "SV8-057",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8/057",
+  "localId": "057",
+  "name": "シロデスナex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "SV8",
+    "name": "超電ブレイカー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 280,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "すなじごく",
+      "effect": "次の相手の番、このワザを受けたポケモンは、にげられない。",
+      "damage": 160
+    },
+    {
+      "cost": [
+        "Water",
+        "Psychic",
+        "Fighting"
+      ],
+      "name": "バライトジェイル",
+      "effect": "相手のベンチポケモン全員に、それぞれ残りHPが「100」になるように、ダメカンをのせる。"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.567Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 793491,
+      "avg": 0.21,
+      "low": 0.02,
+      "trend": 0.26,
+      "avg1": 0.13,
+      "avg7": 0.24,
+      "avg30": 0.22,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

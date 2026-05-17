@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "SV7-009",
+  "illustrator": "Yuka Tanaka",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7/009",
+  "localId": "009",
+  "name": "ワタシラガ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 135
+    },
+    "id": "SV7",
+    "name": "ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    830
+  ],
+  "hp": 90,
+  "types": [
+    "Grass"
+  ],
+  "description": "綿毛の 種は 栄養満点。 風に 乗せて 飛ばして 草木や ポケモンたちを 元気にさせる。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "そよかぜギフト",
+      "effect": "このポケモンと、ついているすべてのカードを、自分の山札にもどす。その後、山札から好きなカードを3枚まで選び、手札に加える。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "このは",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.514Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

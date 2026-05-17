@@ -1,0 +1,63 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG3-012",
+  "localId": "012",
+  "name": "シェルダー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 48,
+      "total": 48
+    },
+    "id": "PMCG3",
+    "name": "化石の秘密"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    90
+  ],
+  "hp": 30,
+  "types": [
+    "Water"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "超音速",
+      "effect": "コインをひっくり返します。頭の場合、防御ポケモンは混乱しています。"
+    },
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "シェルを隠します",
+      "effect": "コインをひっくり返します。頭の場合は、相手の次のターン中にシェルダーに与えられたすべてのダメージを防ぎます。 （攻撃の他の影響はまだ発生しています。）"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.377Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "PCG6-018",
+  "localId": "018",
+  "name": "フレレオン（デルタ種）",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG6",
+    "name": "ホロンの研究塔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    136
+  ],
+  "hp": 70,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "デルタ検索",
+      "effect": "デッキを検索してホロンエネルギーカードを調べ、フレアロンに添付してください。その後、デッキをシャッフルします。",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Fire",
+        "Metal",
+        "Colorless"
+      ],
+      "name": "火傷を返します",
+      "effect": "フレアロンに取り付けられたエネルギーカードを手に返すことができます。もしそうなら、防御するポケモンは燃やされます。",
+      "damage": 50
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.314Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "PCG8-023",
+  "localId": "023",
+  "name": "Swampert Ex",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 75,
+      "total": 75
+    },
+    "id": "PCG8",
+    "name": "きせきの結晶"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    260
+  ],
+  "hp": 150,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "エネルギーリサイクル",
+      "effect": "ターン中（攻撃の前）に（攻撃の前に）、廃棄パイルを3枚のエネルギーカードに検索し、好きなようにポカモンに取り付けることができます。もしそうなら、あなたの順番は終わります。 Swampert Exが特別な状態の影響を受けている場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ウルトラポンプ",
+      "effect": "手から2枚のカードを捨てることができます。そうした場合、この攻撃は60ダメージに20回のダメージを与え、対戦相手のベンチ付きポケモンの1人に20ダメージを与えます。 （ベンチポケモンに衰弱と抵抗を適用しないでください。）"
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:49.494Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

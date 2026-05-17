@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-084",
+  "illustrator": "Taira Akitsu",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/084",
+  "localId": "084",
+  "name": "ガブリアスV",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 200,
+  "types": [
+    "Dragon"
+  ],
+  "stage": "Basic",
+  "suffix": "V",
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "ドラゴンクロー",
+      "damage": 120
+    },
+    {
+      "cost": [
+        "Water",
+        "Fighting",
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "ソニックストライク",
+      "effect": "このポケモンについているエネルギーを3個トラッシュし、相手のポケモン1匹に、220ダメージ。［ベンチは弱点・抵抗力を計算しない。］"
+    }
+  ],
+  "retreat": 0,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.821Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

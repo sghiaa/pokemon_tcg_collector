@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 190,
+    "reverse": 0,
+    "total": 190
+  },
+  "cards": [],
+  "id": "S4a",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "シャイニースターV",
+  "releaseDate": "2020-11-20",
+  "serie": {
+    "id": "S",
+    "name": "剣と盾"
+  }
+}

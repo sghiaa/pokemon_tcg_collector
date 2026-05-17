@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SVLN-004",
+  "illustrator": "Orca",
+  "image": "https://assets.tcgdex.net/ja/SV/SVLN/004",
+  "localId": "004",
+  "name": "マリルリ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 22,
+      "total": 22
+    },
+    "id": "SVLN",
+    "name": "スターターセット テラスタイプ：ステラ ニンフィアex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    184
+  ],
+  "hp": 120,
+  "types": [
+    "Psychic"
+  ],
+  "description": "じっと 耳を すますと 激しい 流れの 川の 中に なにが いるのか 聞き分けられる。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "きらきらシャボン",
+      "effect": "自分の場に「テラスタル」のポケモンがいるなら、このポケモンが「すてみタックル」を使うためのエネルギーは、エネルギー1個になる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Psychic",
+        "Psychic",
+        "Psychic"
+      ],
+      "name": "すてみタックル",
+      "effect": "このポケモンにも50ダメージ。",
+      "damage": 230
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:45.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

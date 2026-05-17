@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "neo1-009",
+  "localId": "009",
+  "name": "Bayleef",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "neo1",
+    "name": "金、銀、新世界へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo1/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    153
+  ],
+  "hp": 80,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "甘い香り",
+      "effect": "コインをひっくり返します。ヘッドとポケモンのいずれかがダメージカウンターにそれらにある場合、それらの1つから2つのダメージカウンターを削除します（または1つしかない場合は1つ）。テールと対戦相手のポケモンのいずれかがダメージカウンターにそれらを持っている場合、それらの1つを選択し、そこから2つのダメージカウンターを削除します（または1つしかない場合）。"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Grass"
+      ],
+      "name": "ダブルレザーの葉",
+      "effect": "2つのコインをフリップします。この攻撃は、ヘッド数の40回のダメージ倍になります。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

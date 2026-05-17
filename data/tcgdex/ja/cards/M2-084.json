@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "M2-084",
+  "illustrator": "satoma",
+  "localId": "084",
+  "name": "ジュゴン",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 116
+    },
+    "id": "M2",
+    "name": "インフェルノX"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    87
+  ],
+  "hp": 130,
+  "types": [
+    "Water"
+  ],
+  "evolveFrom": "パウワウ",
+  "description": "水の 温度が 下がる 夜 食べものを 求め 泳ぎまわる。 昼間は 浅い 海底で 寝る。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "あついしぼう",
+      "effect": "このポケモンが、相手のまたはポケモンから受けるワザのダメージは「-30」される。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "たたきつける",
+      "effect": "コインを2回投げ、オモテの数×70ダメージ。",
+      "damage": "70x"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.936Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 850592,
+      "avg": 2,
+      "low": 0.95,
+      "trend": 2.19,
+      "avg1": 2.16,
+      "avg7": 2.03,
+      "avg30": 2.02,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

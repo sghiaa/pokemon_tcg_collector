@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-182",
+  "illustrator": "rika",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/182",
+  "localId": "182",
+  "name": "ハクリュー",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    148
+  ],
+  "hp": 100,
+  "types": [
+    "Dragon"
+  ],
+  "description": "全身から オーラが 出されると あたりの 天候が みるみるうちに 変わっていく という。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "たたく",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Water",
+        "Lightning"
+      ],
+      "name": "アクアスラッシュ",
+      "effect": "次の自分の番、このポケモンはワザが使えない。",
+      "damage": 90
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719601,
+      "avg": 0.06,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.04,
+      "avg7": 0.12,
+      "avg30": 1.13,
+      "avg-holo": 3.14,
+      "low-holo": 0.25,
+      "trend-holo": 3.42,
+      "avg1-holo": 1.99,
+      "avg7-holo": 3.27,
+      "avg30-holo": 4.19
+    },
+    "tcgplayer": null
+  }
+}

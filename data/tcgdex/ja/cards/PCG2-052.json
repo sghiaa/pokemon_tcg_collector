@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "PCG2-052",
+  "localId": "052",
+  "name": "ウィスカッシュ",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 82,
+      "total": 82
+    },
+    "id": "PCG2",
+    "name": "蒼空の激突"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    340
+  ],
+  "hp": 90,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "荒れ狂う震え",
+      "effect": "コインをひっくり返します。ヘッドの場合、この攻撃は、各防御ポケモンに対してウィスカッシュで各ダメージカウンターに対して10ダメージを与えます。テールの場合、この攻撃は、防御ポケモンのウィスカッシュで各ダメージカウンターに対して10ダメージを与えます。"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "波の減少",
+      "effect": "Whiscashのダメージカウンターごとに70のダメージを引いた10ダメージを引いた。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.015Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-059",
+  "illustrator": "Naoyo Kimura",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/059",
+  "localId": "059",
+  "name": "ニャルマー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    431
+  ],
+  "hp": 60,
+  "types": [
+    "Colorless"
+  ],
+  "description": "渦状の尻尾 及び 眼力にて 人を 惑わす。 隠し持つ 爪も 鋭利ゆえ 敵に回すと 極めて 厄介。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ねこだまし",
+      "effect": "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.821Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 609827,
+      "avg": 0.07,
+      "low": 0.02,
+      "trend": 0.05,
+      "avg1": 0.06,
+      "avg7": 0.06,
+      "avg30": 0.06,
+      "avg-holo": 0.14,
+      "low-holo": 0.02,
+      "trend-holo": 0.15,
+      "avg1-holo": 0.05,
+      "avg7-holo": 0.15,
+      "avg30-holo": 0.17
+    },
+    "tcgplayer": null
+  }
+}

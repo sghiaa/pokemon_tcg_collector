@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "SV5K-019",
+  "illustrator": "Orca",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5K/019",
+  "localId": "019",
+  "name": "ユキハミ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 71
+    },
+    "id": "SV5K",
+    "name": "ワイルドフォース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    872
+  ],
+  "hp": 50,
+  "types": [
+    "Water"
+  ],
+  "description": "エサは 地面に 積もった 雪。 柔らかな 新雪を 好み 山頂 目指して 食べ進む。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "こなゆき",
+      "effect": "相手のバトルポケモンをねむりにする。",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.457Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

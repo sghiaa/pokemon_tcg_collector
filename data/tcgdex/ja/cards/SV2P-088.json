@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "SV2P-088",
+  "illustrator": "Eske Yoshinob",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2P/088",
+  "localId": "088",
+  "name": "ダイオウドウex",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 99
+    },
+    "id": "SV2P",
+    "name": "スノーハザード"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 300,
+  "types": [
+    "Metal"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ブロンズボディ",
+      "effect": "このポケモンが受けるワザのダメージは「-30」される。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Metal",
+        "Metal",
+        "Colorless"
+      ],
+      "name": "ノーズクエイク",
+      "effect": "自分のベンチポケモン全員にも、それぞれ30ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
+      "damage": 260
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "－30"
+    }
+  ],
+  "retreat": 4,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.256Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-034",
+  "localId": "034",
+  "name": "ブレインのアルカニン",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    59
+  ],
+  "hp": 90,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ヒートタックル",
+      "effect": "ブレインのアルカニンは、それ自体に10ダメージを与えます。",
+      "damage": 40
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Fire",
+        "Fire"
+      ],
+      "name": "ファイアストーム",
+      "effect": "この攻撃を使用するために、ブレインのアルカニンに取り付けられた3つのファイアエネルギーカードを捨てます。",
+      "damage": 120
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

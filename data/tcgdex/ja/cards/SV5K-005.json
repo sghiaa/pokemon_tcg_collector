@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "SV5K-005",
+  "illustrator": "PLANETA Tsuji",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5K/005",
+  "localId": "005",
+  "name": "ドダイトスex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 71
+    },
+    "id": "SV5K",
+    "name": "ワイルドフォース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 340,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage2",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "もりのこうしん",
+      "effect": "自分の場のポケモンの数×30ダメージ。",
+      "damage": "30×"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ジャングルハンマー",
+      "effect": "このポケモンのHPを「50」回復する。",
+      "damage": 150
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.457Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 752747,
+      "avg": 0.29,
+      "low": 0.09,
+      "trend": 0.35,
+      "avg1": 0.41,
+      "avg7": 0.34,
+      "avg30": 0.32,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

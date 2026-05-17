@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "PCG4-091",
+  "localId": "091",
+  "name": "Umbreon ex",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "PCG4",
+    "name": "金の空、銀の海"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    197
+  ],
+  "hp": 110,
+  "types": [
+    "Darkness"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "暗いリング",
+      "effect": "ターン中（攻撃の前に）、あなたがあなたの手からUmbreon Exをプレイするとき、あなたのポカモンの1つを進化させるとき、あなたの対戦相手のベンチされたポカモンの1つのスイッチ1を防御するポカモンの1つと、対戦相手は、防御するポカモンを選択して切り替えます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ブラッククライ",
+      "effect": "防御するポケモンは、相手の次のターン中にポケパワーを退却したり、使用したりすることはできません。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "闇の牙",
+      "damage": 60
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.569Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

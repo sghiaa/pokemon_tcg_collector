@@ -1,0 +1,82 @@
+{
+  "category": "Pokemon",
+  "id": "PCG5-054",
+  "localId": "054",
+  "name": "カブトップス",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG5",
+    "name": "まぼろしの森"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    141
+  ],
+  "hp": 110,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "古代の殻",
+      "effect": "OmanyteまたはOmastarがプレイされている限り、攻撃によってKabutopsに与えられた損害は20増加します（脱力感と抵抗を適用した後）。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "エネルギーストリーム",
+      "effect": "廃棄の山を検索して、基本的なエネルギーカードを調べ、カブトップに添付してください。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "余分な爪",
+      "effect": "防御ポケモンがポケモン-Exの場合、この攻撃は50のダメージと30ダメージを与えます。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.315Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

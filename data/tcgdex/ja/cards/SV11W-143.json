@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-143",
+  "illustrator": "Kyoko Umemoto",
+  "localId": "143",
+  "name": "ジヘッド",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    634
+  ],
+  "hp": 110,
+  "types": [
+    "Darkness"
+  ],
+  "evolveFrom": "モノズ",
+  "description": "縄張りの エサを 食べつくすと ほかの 土地へ 移動する。 ２つの 頭は 仲が 悪い。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ダブルアタック",
+      "effect": "コインを2回投げ、オモテの数×40ダメージ。",
+      "damage": "40x"
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Darkness",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "しっこくのキバ",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "x2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829502,
+      "avg": 3.34,
+      "low": 2.15,
+      "trend": 3.44,
+      "avg1": 3.13,
+      "avg7": 3.25,
+      "avg30": 3.32,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

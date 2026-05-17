@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-013",
+  "localId": "013",
+  "name": "輝くセレビ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    251
+  ],
+  "hp": 50,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "癒しの水",
+      "effect": "輝くセレビに接続された水エネルギーカードの数に等しい1枚のベンチポケモンから多くのダメージカウンターを削除します。ポケモンのダメージカウンターがそれよりも少ない場合は、それらすべてを削除します。"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Psychic"
+      ],
+      "name": "奇跡の葉",
+      "effect": "防御ポケモンに取り付けられたエネルギーの数に等しい多数のコインをひっくり返します。 1つ以上の頭を手に入れると、防御するポケモンは眠っている、混乱し、毒されています（あなたの選択）。",
+      "damage": 10
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.830Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

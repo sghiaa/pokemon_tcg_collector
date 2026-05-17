@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-040",
+  "illustrator": "Keisin",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/040",
+  "localId": "040",
+  "name": "グレイシア",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    471
+  ],
+  "hp": 120,
+  "types": [
+    "Water"
+  ],
+  "description": "体温を 下げることで 全身の 体毛を 凍らせて 鋭く 尖った 針のようにして 飛ばす。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "しみいるれいき",
+      "effect": "次の相手の番の終わりに、このワザを受けたポケモンにダメカンを9個のせる。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "つららミサイル",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.004Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

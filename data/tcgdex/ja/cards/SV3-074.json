@@ -1,0 +1,93 @@
+{
+  "category": "Pokemon",
+  "id": "SV3-074",
+  "illustrator": "Bun Toujo",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3/074",
+  "localId": "074",
+  "name": "ダークライ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 108,
+      "total": 141
+    },
+    "id": "SV3",
+    "name": "黒炎の支配者"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    491
+  ],
+  "hp": 130,
+  "types": [
+    "Darkness"
+  ],
+  "description": "人々を 深い 眠りに 誘い 夢を 見せる 能力を 持つ。 新月の 夜に 活動する。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "くろいまどろみ",
+      "effect": "相手のバトルポケモンをねむりにする。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "ナイトサイクロン",
+      "effect": "このポケモンについているエネルギーをすべて、ベンチポケモンに好きなようにつけ替える。",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.645Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 724026,
+      "avg": 3.25,
+      "low": 0.02,
+      "trend": 3.11,
+      "avg1": 0.25,
+      "avg7": 0.28,
+      "avg30": 1.25,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

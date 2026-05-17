@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-040",
+  "localId": "040",
+  "name": "ジョバンニのジャラドス",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    130
+  ],
+  "hp": 90,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "嵐を召喚します",
+      "effect": "2つのコインをフリップします。両方がヘッドである場合、この攻撃はお互いのポケモン（あなた自身でさえ）に20のダメージを与えます。この攻撃に衰弱と抵抗を適用しないでください。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ドラゴン・トルネード",
+      "effect": "この攻撃が防御ポケモンをノックアウトしない限り、対戦相手のベンチ付きポケモンを1つ選択し、防御ポケモンに切り替えます。",
+      "damage": 40
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

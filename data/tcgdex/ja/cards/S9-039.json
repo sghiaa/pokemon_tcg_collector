@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "S9-039",
+  "illustrator": "Ayaka Yoshida",
+  "image": "https://assets.tcgdex.net/ja/S/S9/039",
+  "localId": "039",
+  "name": "レントラー",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 127
+    },
+    "id": "S9",
+    "name": "スターバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    405
+  ],
+  "hp": 150,
+  "types": [
+    "Lightning"
+  ],
+  "description": "透視能力を もつ ポケモン。 厚い 壁の 向こうに 隠れる 獲物を たちまち 見つけだす。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "エナジークラッシュ",
+      "effect": "相手の場のポケモンについているエネルギーの数×50ダメージ。",
+      "damage": "50×"
+    },
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "フラッシュインパクト",
+      "effect": "自分のベンチポケモン1匹にも、30ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
+      "damage": 110
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.288Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 605890,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.05,
+      "avg30": 0.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

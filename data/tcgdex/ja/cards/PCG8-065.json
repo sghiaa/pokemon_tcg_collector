@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "PCG8-065",
+  "localId": "065",
+  "name": "レイロン",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 75,
+      "total": 75
+    },
+    "id": "PCG8",
+    "name": "きせきの結晶"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    305
+  ],
+  "hp": 80,
+  "types": [
+    "Metal"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ro音",
+      "effect": "対戦相手は、ベンチ付きポケモンの1つで防御ポケモンを切り替えます。"
+    },
+    {
+      "cost": [
+        "Metal",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "金属電荷",
+      "effect": "ライロンに1つのダメージカウンターを置きます。",
+      "damage": 50
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:49.495Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

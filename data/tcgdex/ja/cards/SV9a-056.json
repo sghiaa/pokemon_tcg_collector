@@ -1,0 +1,43 @@
+{
+  "category": "Trainer",
+  "id": "SV9a-056",
+  "illustrator": "Eske Yoshinob",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9a/056",
+  "localId": "056",
+  "name": "せいなるはい",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "SV9a",
+    "name": "熱風のアリーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "自分のトラッシュからポケモンを5枚まで選び、相手に見せて、山札にもどして切る。",
+  "trainerType": "Item",
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.753Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

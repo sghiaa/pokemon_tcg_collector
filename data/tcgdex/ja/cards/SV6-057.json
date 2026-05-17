@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-057",
+  "illustrator": "Tetsu Kayama",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/057",
+  "localId": "057",
+  "name": "サンド",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    27
+  ],
+  "hp": 60,
+  "types": [
+    "Fighting"
+  ],
+  "description": "どんなに 高い ところから 落ちても 体を 丸めれば バウンドできて 助かるのだ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ころがる",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "ダブルひっかき",
+      "effect": "コインを2回投げ、オモテの数×20ダメージ。",
+      "damage": "20×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

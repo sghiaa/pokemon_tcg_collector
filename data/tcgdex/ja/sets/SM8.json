@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 95,
+    "reverse": 0,
+    "total": 95
+  },
+  "cards": [],
+  "id": "SM8",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "超爆インパクト",
+  "releaseDate": "2018-09-07",
+  "serie": {
+    "id": "SM",
+    "name": "サン＆ムーン"
+  }
+}

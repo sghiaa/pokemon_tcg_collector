@@ -1,0 +1,98 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-127",
+  "illustrator": "Aya Kusube",
+  "localId": "127",
+  "name": "オーベム",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    606
+  ],
+  "hp": 90,
+  "types": [
+    "Psychic"
+  ],
+  "evolveFrom": "リグレー",
+  "description": "相手の 記憶を 操作する。 ３色の 指を 点滅させて 仲間と 会話している らしい。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "めいそう",
+      "effect": "このポケモンのHPを「40」回復する。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "サイコキネシス",
+      "effect": "相手のバトルポケモンについているエネルギーの数×30ダメージ追加。",
+      "damage": "80+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "x2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829372,
+      "avg": 2.63,
+      "low": 1.74,
+      "trend": 2.57,
+      "avg1": 2.5,
+      "avg7": 2.61,
+      "avg30": 2.59,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

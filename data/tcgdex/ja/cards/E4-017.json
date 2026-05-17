@@ -1,0 +1,81 @@
+{
+  "category": "Pokemon",
+  "id": "E4-017",
+  "localId": "017",
+  "name": "フレアロン",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 88,
+      "total": 91
+    },
+    "id": "E4",
+    "name": "裂けた大地"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    136
+  ],
+  "hp": 70,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "自己癒し",
+      "effect": "手からフレレオンに火のエネルギーカードを取り付けるときはいつでも、フレアロンに影響を与えるすべての特別な条件を削除します。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "シング",
+      "effect": "防御ポケモンは現在燃やされています。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "燃焼ブースター",
+      "effect": "この攻撃を使用するために、フレアロンに取り付けられたエネルギーカードを廃棄します。廃棄されたカードが火災エネルギーカードの場合、この攻撃は40ダメージに加えて10ダメージを与えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.663Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

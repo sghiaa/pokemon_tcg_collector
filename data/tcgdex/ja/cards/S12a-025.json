@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-025",
+  "illustrator": "aoki",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/025",
+  "localId": "025",
+  "name": "レジアイス",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    378
+  ],
+  "hp": 130,
+  "types": [
+    "Water"
+  ],
+  "description": "マイナス２００度まで 冷えこむ 冷気を 操り 近づいたものを あっという間に 氷漬けにする。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "レジゲート",
+      "effect": "自分の山札からたねポケモンを1枚選び、ベンチに出す。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Colorless"
+      ],
+      "name": "ブリザードバインド",
+      "effect": "次の相手の番、このワザを受けた「ポケモンV」は、ワザが使えない。",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687505,
+      "avg": 0.05,
+      "low": 0.02,
+      "trend": 0.06,
+      "avg1": 0.02,
+      "avg7": 0.05,
+      "avg30": 0.04,
+      "avg-holo": 0.44,
+      "low-holo": 0.1,
+      "trend-holo": 0.39,
+      "avg1-holo": 0.45,
+      "avg7-holo": 0.51,
+      "avg30-holo": 0.38
+    },
+    "tcgplayer": null
+  }
+}

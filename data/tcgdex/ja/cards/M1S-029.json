@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "M1S-029",
+  "illustrator": "nagimiso",
+  "localId": "029",
+  "name": "ジバコイル",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1S",
+    "name": "メガシンフォニア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    462
+  ],
+  "hp": 160,
+  "types": [
+    "Lightning"
+  ],
+  "evolveFrom": "レアコイル",
+  "description": "怪電波を発信しながら空を飛びまわり未知の電波を受信しているという。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "アッパースパーク",
+      "effect": "この番に、このポケモンが「レアコイル」から進化していたなら、120ダメージ追加。",
+      "damage": "50+"
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Lightning"
+      ],
+      "name": "フラッシュボルト",
+      "effect": "次の自分の番、このポケモンは「フラッシュボルト」が使えない。",
+      "damage": 160
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.752Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

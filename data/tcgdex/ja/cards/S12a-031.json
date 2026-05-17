@@ -1,0 +1,71 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-031",
+  "illustrator": "AKIRA EGAWA",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/031",
+  "localId": "031",
+  "name": "ヒスイ イダイトウ",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    902
+  ],
+  "hp": 110,
+  "types": [
+    "Water"
+  ],
+  "description": "遡上の旅路にて 志半ばに 散った 輩の魂を まとう。 ヒスイ 流れし 河川においては 敵うもの 皆無なり。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "name": "みたまのぼり",
+      "effect": "自分のトラッシュにある基本エネルギーをすべて相手に見せ、その枚数×20ダメージ。その後、見せたエネルギーを山札にもどして切る。",
+      "damage": "20×"
+    },
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "ウォーターショット",
+      "effect": "このポケモンについているエネルギーを1個選び、トラッシュする。",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

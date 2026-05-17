@@ -1,0 +1,78 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-087",
+  "illustrator": "Shinji Kanda",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/087",
+  "localId": "087",
+  "name": "チヲハウハネ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    988
+  ],
+  "hp": 140,
+  "types": [
+    "Fighting"
+  ],
+  "description": "古い 本で チヲハウハネと 紹介されている 生物に 似た点が ある 謎のポケモン。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "てつつぶし",
+      "effect": "相手の場に「未来」のポケモンがいるなら、120ダメージ追加。",
+      "damage": "20+"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "スマッシュウイング",
+      "effect": "このポケモンについているエネルギーを2個選び、トラッシュする。",
+      "damage": 130
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

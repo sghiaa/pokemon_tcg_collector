@@ -1,0 +1,87 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-151",
+  "illustrator": "Yuya Oka",
+  "localId": "151",
+  "name": "オノンド",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    611
+  ],
+  "hp": 100,
+  "types": [
+    "Dragon"
+  ],
+  "evolveFrom": "キバゴ",
+  "description": "折れた キバは 生え変わらないので 戦いが 終わると 河原の 岩で キバを 丹念に 磨く。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "かみつく",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Metal"
+      ],
+      "name": "そこぢから",
+      "effect": "次の自分の番、このポケモンはワザが使えない。",
+      "damage": 90
+    }
+  ],
+  "weaknesses": [],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829410,
+      "avg": 4.44,
+      "low": 2.49,
+      "trend": 4.75,
+      "avg1": 4.54,
+      "avg7": 4.66,
+      "avg30": 4.5,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

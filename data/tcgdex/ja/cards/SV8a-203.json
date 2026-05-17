@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-203",
+  "illustrator": "akagi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/203",
+  "localId": "203",
+  "name": "ソウブレイズex",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 270,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "しんえんほむら",
+      "effect": "自分のトラッシュにあるエネルギーの枚数×20ダメージ追加。",
+      "damage": "30+"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Psychic",
+        "Metal"
+      ],
+      "name": "アメジストレイジ",
+      "effect": "このポケモンについているエネルギーを、すべてトラッシュする。",
+      "damage": 280
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

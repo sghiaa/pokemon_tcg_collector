@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "PCG8-004",
+  "localId": "004",
+  "name": "セレビの星",
+  "rarity": "Shiny rare",
+  "set": {
+    "cardCount": {
+      "official": 75,
+      "total": 75
+    },
+    "id": "PCG8",
+    "name": "きせきの結晶"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    },
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    }
+  ],
+  "dexId": [
+    251
+  ],
+  "hp": 60,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "タイムトラベル",
+      "effect": "セレビ{{星|このポカン}}が相手の攻撃による損傷によってノックアウトされると、コインをひっくり返すことができます。ヘッドの場合、セレビ{{星|このポカンモン}}はノックアウトされておらず、セレビに取り付けられたすべてのカードを破棄します{{star | thispokã©mon}}、およびデッキの底にセレビ{{star | thispokã©mon}}を置きます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "葉の色合い",
+      "effect": "セレビに付着したエネルギーの量を数えます{{星|このポケモン}}。相手のポケモンの1つに多くのダメージカウンターを置きます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:49.494Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

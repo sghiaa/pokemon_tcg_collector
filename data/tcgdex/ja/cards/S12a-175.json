@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-175",
+  "illustrator": "Saya Tsuruta",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/175",
+  "localId": "175",
+  "name": "ブーバーン",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    467
+  ],
+  "hp": 140,
+  "types": [
+    "Fire"
+  ],
+  "description": "大きく 息を 吸いこむと 腹の 中の 炎が 勢いを 増して 摂氏２０００度に 達する。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "メガトンパンチ",
+      "damage": 50
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Colorless"
+      ],
+      "name": "ボルトプロージョン",
+      "effect": "自分のベンチに「エレキブル」がいるなら、120ダメージ追加。",
+      "damage": "120＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687497,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.06,
+      "avg7": 0.04,
+      "avg30": 0.06,
+      "avg-holo": 1.78,
+      "low-holo": 0.15,
+      "trend-holo": 1.77,
+      "avg1-holo": 2,
+      "avg7-holo": 1.57,
+      "avg30-holo": 1.14
+    },
+    "tcgplayer": null
+  }
+}

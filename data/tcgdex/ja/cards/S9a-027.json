@@ -1,0 +1,98 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-027",
+  "illustrator": "Nagomi Nijo",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/027",
+  "localId": "027",
+  "name": "ルージュラ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    124
+  ],
+  "hp": 100,
+  "types": [
+    "Psychic"
+  ],
+  "description": "人間の 言葉のような 不思議な 鳴き声。 ルージュラに 歌わせる 曲を 作る 音楽家もいる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "よびだしダンス",
+      "effect": "相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。その後、新しく出てきたポケモンをこんらんにする。"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ちょうねんりき",
+      "damage": 80
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.821Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 609736,
+      "avg": 0.07,
+      "low": 0.02,
+      "trend": 0.07,
+      "avg1": 0.07,
+      "avg7": 0.07,
+      "avg30": 0.08,
+      "avg-holo": 0.09,
+      "low-holo": 0.02,
+      "trend-holo": 0.2,
+      "avg1-holo": 0.12,
+      "avg7-holo": 0.16,
+      "avg30-holo": 0.22
+    },
+    "tcgplayer": null
+  }
+}

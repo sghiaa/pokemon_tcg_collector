@@ -1,0 +1,81 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-077",
+  "illustrator": "Shigenori Negishi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/077",
+  "localId": "077",
+  "name": "ブロロン",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    965
+  ],
+  "hp": 70,
+  "types": [
+    "Metal"
+  ],
+  "description": "鋼の 体が 本体。 岩に 張りつき その成分を エネルギーに 変えて 活動する。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "メタルコーティング",
+      "effect": "自分のトラッシュから「基本エネルギー」を1枚選び、このポケモンにつける。"
+    },
+    {
+      "cost": [
+        "Metal",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ぶつかる",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

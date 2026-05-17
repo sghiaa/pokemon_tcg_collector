@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV10-060",
+  "illustrator": "hncl",
+  "image": "https://assets.tcgdex.net/ja/SV/SV10/060",
+  "localId": "060",
+  "name": "ロケット団のニドクイン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "SV10",
+    "name": "ロケット団の栄光"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    31
+  ],
+  "hp": 170,
+  "types": [
+    "Darkness"
+  ],
+  "description": "背中の 棘の 隙間に 子どもを 乗せて あやす。 そのときに 毒が 出ることは けっして ないのだ。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "ラブインパクト",
+      "effect": "自分のベンチに、名前に「ニドキング」とつくポケモンがいるなら、120ダメージ追加。",
+      "damage": "60＋"
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Darkness"
+      ],
+      "name": "メガトンキック",
+      "damage": 130
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.196Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

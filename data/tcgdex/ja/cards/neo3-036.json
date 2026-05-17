@@ -1,0 +1,63 @@
+{
+  "category": "Pokemon",
+  "id": "neo3-036",
+  "localId": "036",
+  "name": "セレビ",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 57,
+      "total": 57
+    },
+    "id": "neo3",
+    "name": "めざめる伝説",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo3/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    251
+  ],
+  "hp": 50,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "name": "タイムトラベル",
+      "effect": "対戦相手の攻撃がセレビをノックアウトする場合、コインをひっくり返します。頭の場合、セレビはノックアウトされず、それをシャッフルし、すべてのカードをデッキに取り付けます。セレビがすでに眠っている、混乱し、麻痺している場合、この力は機能しません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "サイキックダメージ",
+      "effect": "3コインをフリップします。各ヘッドについて、ディフェンディングポケモンに1つのダメージカウンターを置きます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-101",
+  "illustrator": "nagimiso",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/101",
+  "localId": "101",
+  "name": "マルマイン",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    101
+  ],
+  "hp": 90,
+  "types": [
+    "Lightning"
+  ],
+  "description": "電気エネルギーを 溜めこむほど 高速で 動けるようになるが そのぶん 爆発 しやすい。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "ボムボムチェイン",
+      "effect": "ダメージを与える前に、自分の場のポケモンについている「ポケモンのどうぐ」を好きなだけトラッシュし、その枚数×40ダメージ追加。",
+      "damage": "20+"
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "エレキボール",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719554,
+      "avg": 0.15,
+      "low": 0.02,
+      "trend": 0.13,
+      "avg1": 0.06,
+      "avg7": 0.18,
+      "avg30": 0.32,
+      "avg-holo": 1.44,
+      "low-holo": 0.02,
+      "trend-holo": 1.54,
+      "avg1-holo": 2.13,
+      "avg7-holo": 1.75,
+      "avg30-holo": 1.41
+    },
+    "tcgplayer": null
+  }
+}

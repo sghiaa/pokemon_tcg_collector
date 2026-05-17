@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "PCG4-006",
+  "localId": "006",
+  "name": "アリアドス",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "PCG4",
+    "name": "金の空、銀の海"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    168
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "反応毒",
+      "effect": "防御ポケモンに影響を与える特別な状態ごとに、10のダメージと30のダメージを与えます。"
+    },
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "スパイダートラップ",
+      "effect": "防御するポケモンは今眠っていて毒されています。この効果を適用する前に、対戦相手のベンチポケモンを1匹の防御ポケモンに切り替えることができます。もしそうなら、新しい防御ポケモンは眠って毒されています。対戦相手は、防御するポケモンを選択して切り替えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.568Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

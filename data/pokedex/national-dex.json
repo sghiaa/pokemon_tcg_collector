@@ -1,0 +1,6152 @@
+[
+  {
+    "id": 1,
+    "slug": "bulbasaur",
+    "name": "Bulbasaur",
+    "normalizedName": "bulbasaur"
+  },
+  {
+    "id": 2,
+    "slug": "ivysaur",
+    "name": "Ivysaur",
+    "normalizedName": "ivysaur"
+  },
+  {
+    "id": 3,
+    "slug": "venusaur",
+    "name": "Venusaur",
+    "normalizedName": "venusaur"
+  },
+  {
+    "id": 4,
+    "slug": "charmander",
+    "name": "Charmander",
+    "normalizedName": "charmander"
+  },
+  {
+    "id": 5,
+    "slug": "charmeleon",
+    "name": "Charmeleon",
+    "normalizedName": "charmeleon"
+  },
+  {
+    "id": 6,
+    "slug": "charizard",
+    "name": "Charizard",
+    "normalizedName": "charizard"
+  },
+  {
+    "id": 7,
+    "slug": "squirtle",
+    "name": "Squirtle",
+    "normalizedName": "squirtle"
+  },
+  {
+    "id": 8,
+    "slug": "wartortle",
+    "name": "Wartortle",
+    "normalizedName": "wartortle"
+  },
+  {
+    "id": 9,
+    "slug": "blastoise",
+    "name": "Blastoise",
+    "normalizedName": "blastoise"
+  },
+  {
+    "id": 10,
+    "slug": "caterpie",
+    "name": "Caterpie",
+    "normalizedName": "caterpie"
+  },
+  {
+    "id": 11,
+    "slug": "metapod",
+    "name": "Metapod",
+    "normalizedName": "metapod"
+  },
+  {
+    "id": 12,
+    "slug": "butterfree",
+    "name": "Butterfree",
+    "normalizedName": "butterfree"
+  },
+  {
+    "id": 13,
+    "slug": "weedle",
+    "name": "Weedle",
+    "normalizedName": "weedle"
+  },
+  {
+    "id": 14,
+    "slug": "kakuna",
+    "name": "Kakuna",
+    "normalizedName": "kakuna"
+  },
+  {
+    "id": 15,
+    "slug": "beedrill",
+    "name": "Beedrill",
+    "normalizedName": "beedrill"
+  },
+  {
+    "id": 16,
+    "slug": "pidgey",
+    "name": "Pidgey",
+    "normalizedName": "pidgey"
+  },
+  {
+    "id": 17,
+    "slug": "pidgeotto",
+    "name": "Pidgeotto",
+    "normalizedName": "pidgeotto"
+  },
+  {
+    "id": 18,
+    "slug": "pidgeot",
+    "name": "Pidgeot",
+    "normalizedName": "pidgeot"
+  },
+  {
+    "id": 19,
+    "slug": "rattata",
+    "name": "Rattata",
+    "normalizedName": "rattata"
+  },
+  {
+    "id": 20,
+    "slug": "raticate",
+    "name": "Raticate",
+    "normalizedName": "raticate"
+  },
+  {
+    "id": 21,
+    "slug": "spearow",
+    "name": "Spearow",
+    "normalizedName": "spearow"
+  },
+  {
+    "id": 22,
+    "slug": "fearow",
+    "name": "Fearow",
+    "normalizedName": "fearow"
+  },
+  {
+    "id": 23,
+    "slug": "ekans",
+    "name": "Ekans",
+    "normalizedName": "ekans"
+  },
+  {
+    "id": 24,
+    "slug": "arbok",
+    "name": "Arbok",
+    "normalizedName": "arbok"
+  },
+  {
+    "id": 25,
+    "slug": "pikachu",
+    "name": "Pikachu",
+    "normalizedName": "pikachu"
+  },
+  {
+    "id": 26,
+    "slug": "raichu",
+    "name": "Raichu",
+    "normalizedName": "raichu"
+  },
+  {
+    "id": 27,
+    "slug": "sandshrew",
+    "name": "Sandshrew",
+    "normalizedName": "sandshrew"
+  },
+  {
+    "id": 28,
+    "slug": "sandslash",
+    "name": "Sandslash",
+    "normalizedName": "sandslash"
+  },
+  {
+    "id": 29,
+    "slug": "nidoran-f",
+    "name": "Nidoran F",
+    "normalizedName": "nidoran f"
+  },
+  {
+    "id": 30,
+    "slug": "nidorina",
+    "name": "Nidorina",
+    "normalizedName": "nidorina"
+  },
+  {
+    "id": 31,
+    "slug": "nidoqueen",
+    "name": "Nidoqueen",
+    "normalizedName": "nidoqueen"
+  },
+  {
+    "id": 32,
+    "slug": "nidoran-m",
+    "name": "Nidoran M",
+    "normalizedName": "nidoran m"
+  },
+  {
+    "id": 33,
+    "slug": "nidorino",
+    "name": "Nidorino",
+    "normalizedName": "nidorino"
+  },
+  {
+    "id": 34,
+    "slug": "nidoking",
+    "name": "Nidoking",
+    "normalizedName": "nidoking"
+  },
+  {
+    "id": 35,
+    "slug": "clefairy",
+    "name": "Clefairy",
+    "normalizedName": "clefairy"
+  },
+  {
+    "id": 36,
+    "slug": "clefable",
+    "name": "Clefable",
+    "normalizedName": "clefable"
+  },
+  {
+    "id": 37,
+    "slug": "vulpix",
+    "name": "Vulpix",
+    "normalizedName": "vulpix"
+  },
+  {
+    "id": 38,
+    "slug": "ninetales",
+    "name": "Ninetales",
+    "normalizedName": "ninetales"
+  },
+  {
+    "id": 39,
+    "slug": "jigglypuff",
+    "name": "Jigglypuff",
+    "normalizedName": "jigglypuff"
+  },
+  {
+    "id": 40,
+    "slug": "wigglytuff",
+    "name": "Wigglytuff",
+    "normalizedName": "wigglytuff"
+  },
+  {
+    "id": 41,
+    "slug": "zubat",
+    "name": "Zubat",
+    "normalizedName": "zubat"
+  },
+  {
+    "id": 42,
+    "slug": "golbat",
+    "name": "Golbat",
+    "normalizedName": "golbat"
+  },
+  {
+    "id": 43,
+    "slug": "oddish",
+    "name": "Oddish",
+    "normalizedName": "oddish"
+  },
+  {
+    "id": 44,
+    "slug": "gloom",
+    "name": "Gloom",
+    "normalizedName": "gloom"
+  },
+  {
+    "id": 45,
+    "slug": "vileplume",
+    "name": "Vileplume",
+    "normalizedName": "vileplume"
+  },
+  {
+    "id": 46,
+    "slug": "paras",
+    "name": "Paras",
+    "normalizedName": "paras"
+  },
+  {
+    "id": 47,
+    "slug": "parasect",
+    "name": "Parasect",
+    "normalizedName": "parasect"
+  },
+  {
+    "id": 48,
+    "slug": "venonat",
+    "name": "Venonat",
+    "normalizedName": "venonat"
+  },
+  {
+    "id": 49,
+    "slug": "venomoth",
+    "name": "Venomoth",
+    "normalizedName": "venomoth"
+  },
+  {
+    "id": 50,
+    "slug": "diglett",
+    "name": "Diglett",
+    "normalizedName": "diglett"
+  },
+  {
+    "id": 51,
+    "slug": "dugtrio",
+    "name": "Dugtrio",
+    "normalizedName": "dugtrio"
+  },
+  {
+    "id": 52,
+    "slug": "meowth",
+    "name": "Meowth",
+    "normalizedName": "meowth"
+  },
+  {
+    "id": 53,
+    "slug": "persian",
+    "name": "Persian",
+    "normalizedName": "persian"
+  },
+  {
+    "id": 54,
+    "slug": "psyduck",
+    "name": "Psyduck",
+    "normalizedName": "psyduck"
+  },
+  {
+    "id": 55,
+    "slug": "golduck",
+    "name": "Golduck",
+    "normalizedName": "golduck"
+  },
+  {
+    "id": 56,
+    "slug": "mankey",
+    "name": "Mankey",
+    "normalizedName": "mankey"
+  },
+  {
+    "id": 57,
+    "slug": "primeape",
+    "name": "Primeape",
+    "normalizedName": "primeape"
+  },
+  {
+    "id": 58,
+    "slug": "growlithe",
+    "name": "Growlithe",
+    "normalizedName": "growlithe"
+  },
+  {
+    "id": 59,
+    "slug": "arcanine",
+    "name": "Arcanine",
+    "normalizedName": "arcanine"
+  },
+  {
+    "id": 60,
+    "slug": "poliwag",
+    "name": "Poliwag",
+    "normalizedName": "poliwag"
+  },
+  {
+    "id": 61,
+    "slug": "poliwhirl",
+    "name": "Poliwhirl",
+    "normalizedName": "poliwhirl"
+  },
+  {
+    "id": 62,
+    "slug": "poliwrath",
+    "name": "Poliwrath",
+    "normalizedName": "poliwrath"
+  },
+  {
+    "id": 63,
+    "slug": "abra",
+    "name": "Abra",
+    "normalizedName": "abra"
+  },
+  {
+    "id": 64,
+    "slug": "kadabra",
+    "name": "Kadabra",
+    "normalizedName": "kadabra"
+  },
+  {
+    "id": 65,
+    "slug": "alakazam",
+    "name": "Alakazam",
+    "normalizedName": "alakazam"
+  },
+  {
+    "id": 66,
+    "slug": "machop",
+    "name": "Machop",
+    "normalizedName": "machop"
+  },
+  {
+    "id": 67,
+    "slug": "machoke",
+    "name": "Machoke",
+    "normalizedName": "machoke"
+  },
+  {
+    "id": 68,
+    "slug": "machamp",
+    "name": "Machamp",
+    "normalizedName": "machamp"
+  },
+  {
+    "id": 69,
+    "slug": "bellsprout",
+    "name": "Bellsprout",
+    "normalizedName": "bellsprout"
+  },
+  {
+    "id": 70,
+    "slug": "weepinbell",
+    "name": "Weepinbell",
+    "normalizedName": "weepinbell"
+  },
+  {
+    "id": 71,
+    "slug": "victreebel",
+    "name": "Victreebel",
+    "normalizedName": "victreebel"
+  },
+  {
+    "id": 72,
+    "slug": "tentacool",
+    "name": "Tentacool",
+    "normalizedName": "tentacool"
+  },
+  {
+    "id": 73,
+    "slug": "tentacruel",
+    "name": "Tentacruel",
+    "normalizedName": "tentacruel"
+  },
+  {
+    "id": 74,
+    "slug": "geodude",
+    "name": "Geodude",
+    "normalizedName": "geodude"
+  },
+  {
+    "id": 75,
+    "slug": "graveler",
+    "name": "Graveler",
+    "normalizedName": "graveler"
+  },
+  {
+    "id": 76,
+    "slug": "golem",
+    "name": "Golem",
+    "normalizedName": "golem"
+  },
+  {
+    "id": 77,
+    "slug": "ponyta",
+    "name": "Ponyta",
+    "normalizedName": "ponyta"
+  },
+  {
+    "id": 78,
+    "slug": "rapidash",
+    "name": "Rapidash",
+    "normalizedName": "rapidash"
+  },
+  {
+    "id": 79,
+    "slug": "slowpoke",
+    "name": "Slowpoke",
+    "normalizedName": "slowpoke"
+  },
+  {
+    "id": 80,
+    "slug": "slowbro",
+    "name": "Slowbro",
+    "normalizedName": "slowbro"
+  },
+  {
+    "id": 81,
+    "slug": "magnemite",
+    "name": "Magnemite",
+    "normalizedName": "magnemite"
+  },
+  {
+    "id": 82,
+    "slug": "magneton",
+    "name": "Magneton",
+    "normalizedName": "magneton"
+  },
+  {
+    "id": 83,
+    "slug": "farfetchd",
+    "name": "Farfetchd",
+    "normalizedName": "farfetchd"
+  },
+  {
+    "id": 84,
+    "slug": "doduo",
+    "name": "Doduo",
+    "normalizedName": "doduo"
+  },
+  {
+    "id": 85,
+    "slug": "dodrio",
+    "name": "Dodrio",
+    "normalizedName": "dodrio"
+  },
+  {
+    "id": 86,
+    "slug": "seel",
+    "name": "Seel",
+    "normalizedName": "seel"
+  },
+  {
+    "id": 87,
+    "slug": "dewgong",
+    "name": "Dewgong",
+    "normalizedName": "dewgong"
+  },
+  {
+    "id": 88,
+    "slug": "grimer",
+    "name": "Grimer",
+    "normalizedName": "grimer"
+  },
+  {
+    "id": 89,
+    "slug": "muk",
+    "name": "Muk",
+    "normalizedName": "muk"
+  },
+  {
+    "id": 90,
+    "slug": "shellder",
+    "name": "Shellder",
+    "normalizedName": "shellder"
+  },
+  {
+    "id": 91,
+    "slug": "cloyster",
+    "name": "Cloyster",
+    "normalizedName": "cloyster"
+  },
+  {
+    "id": 92,
+    "slug": "gastly",
+    "name": "Gastly",
+    "normalizedName": "gastly"
+  },
+  {
+    "id": 93,
+    "slug": "haunter",
+    "name": "Haunter",
+    "normalizedName": "haunter"
+  },
+  {
+    "id": 94,
+    "slug": "gengar",
+    "name": "Gengar",
+    "normalizedName": "gengar"
+  },
+  {
+    "id": 95,
+    "slug": "onix",
+    "name": "Onix",
+    "normalizedName": "onix"
+  },
+  {
+    "id": 96,
+    "slug": "drowzee",
+    "name": "Drowzee",
+    "normalizedName": "drowzee"
+  },
+  {
+    "id": 97,
+    "slug": "hypno",
+    "name": "Hypno",
+    "normalizedName": "hypno"
+  },
+  {
+    "id": 98,
+    "slug": "krabby",
+    "name": "Krabby",
+    "normalizedName": "krabby"
+  },
+  {
+    "id": 99,
+    "slug": "kingler",
+    "name": "Kingler",
+    "normalizedName": "kingler"
+  },
+  {
+    "id": 100,
+    "slug": "voltorb",
+    "name": "Voltorb",
+    "normalizedName": "voltorb"
+  },
+  {
+    "id": 101,
+    "slug": "electrode",
+    "name": "Electrode",
+    "normalizedName": "electrode"
+  },
+  {
+    "id": 102,
+    "slug": "exeggcute",
+    "name": "Exeggcute",
+    "normalizedName": "exeggcute"
+  },
+  {
+    "id": 103,
+    "slug": "exeggutor",
+    "name": "Exeggutor",
+    "normalizedName": "exeggutor"
+  },
+  {
+    "id": 104,
+    "slug": "cubone",
+    "name": "Cubone",
+    "normalizedName": "cubone"
+  },
+  {
+    "id": 105,
+    "slug": "marowak",
+    "name": "Marowak",
+    "normalizedName": "marowak"
+  },
+  {
+    "id": 106,
+    "slug": "hitmonlee",
+    "name": "Hitmonlee",
+    "normalizedName": "hitmonlee"
+  },
+  {
+    "id": 107,
+    "slug": "hitmonchan",
+    "name": "Hitmonchan",
+    "normalizedName": "hitmonchan"
+  },
+  {
+    "id": 108,
+    "slug": "lickitung",
+    "name": "Lickitung",
+    "normalizedName": "lickitung"
+  },
+  {
+    "id": 109,
+    "slug": "koffing",
+    "name": "Koffing",
+    "normalizedName": "koffing"
+  },
+  {
+    "id": 110,
+    "slug": "weezing",
+    "name": "Weezing",
+    "normalizedName": "weezing"
+  },
+  {
+    "id": 111,
+    "slug": "rhyhorn",
+    "name": "Rhyhorn",
+    "normalizedName": "rhyhorn"
+  },
+  {
+    "id": 112,
+    "slug": "rhydon",
+    "name": "Rhydon",
+    "normalizedName": "rhydon"
+  },
+  {
+    "id": 113,
+    "slug": "chansey",
+    "name": "Chansey",
+    "normalizedName": "chansey"
+  },
+  {
+    "id": 114,
+    "slug": "tangela",
+    "name": "Tangela",
+    "normalizedName": "tangela"
+  },
+  {
+    "id": 115,
+    "slug": "kangaskhan",
+    "name": "Kangaskhan",
+    "normalizedName": "kangaskhan"
+  },
+  {
+    "id": 116,
+    "slug": "horsea",
+    "name": "Horsea",
+    "normalizedName": "horsea"
+  },
+  {
+    "id": 117,
+    "slug": "seadra",
+    "name": "Seadra",
+    "normalizedName": "seadra"
+  },
+  {
+    "id": 118,
+    "slug": "goldeen",
+    "name": "Goldeen",
+    "normalizedName": "goldeen"
+  },
+  {
+    "id": 119,
+    "slug": "seaking",
+    "name": "Seaking",
+    "normalizedName": "seaking"
+  },
+  {
+    "id": 120,
+    "slug": "staryu",
+    "name": "Staryu",
+    "normalizedName": "staryu"
+  },
+  {
+    "id": 121,
+    "slug": "starmie",
+    "name": "Starmie",
+    "normalizedName": "starmie"
+  },
+  {
+    "id": 122,
+    "slug": "mr-mime",
+    "name": "Mr Mime",
+    "normalizedName": "mr mime"
+  },
+  {
+    "id": 123,
+    "slug": "scyther",
+    "name": "Scyther",
+    "normalizedName": "scyther"
+  },
+  {
+    "id": 124,
+    "slug": "jynx",
+    "name": "Jynx",
+    "normalizedName": "jynx"
+  },
+  {
+    "id": 125,
+    "slug": "electabuzz",
+    "name": "Electabuzz",
+    "normalizedName": "electabuzz"
+  },
+  {
+    "id": 126,
+    "slug": "magmar",
+    "name": "Magmar",
+    "normalizedName": "magmar"
+  },
+  {
+    "id": 127,
+    "slug": "pinsir",
+    "name": "Pinsir",
+    "normalizedName": "pinsir"
+  },
+  {
+    "id": 128,
+    "slug": "tauros",
+    "name": "Tauros",
+    "normalizedName": "tauros"
+  },
+  {
+    "id": 129,
+    "slug": "magikarp",
+    "name": "Magikarp",
+    "normalizedName": "magikarp"
+  },
+  {
+    "id": 130,
+    "slug": "gyarados",
+    "name": "Gyarados",
+    "normalizedName": "gyarados"
+  },
+  {
+    "id": 131,
+    "slug": "lapras",
+    "name": "Lapras",
+    "normalizedName": "lapras"
+  },
+  {
+    "id": 132,
+    "slug": "ditto",
+    "name": "Ditto",
+    "normalizedName": "ditto"
+  },
+  {
+    "id": 133,
+    "slug": "eevee",
+    "name": "Eevee",
+    "normalizedName": "eevee"
+  },
+  {
+    "id": 134,
+    "slug": "vaporeon",
+    "name": "Vaporeon",
+    "normalizedName": "vaporeon"
+  },
+  {
+    "id": 135,
+    "slug": "jolteon",
+    "name": "Jolteon",
+    "normalizedName": "jolteon"
+  },
+  {
+    "id": 136,
+    "slug": "flareon",
+    "name": "Flareon",
+    "normalizedName": "flareon"
+  },
+  {
+    "id": 137,
+    "slug": "porygon",
+    "name": "Porygon",
+    "normalizedName": "porygon"
+  },
+  {
+    "id": 138,
+    "slug": "omanyte",
+    "name": "Omanyte",
+    "normalizedName": "omanyte"
+  },
+  {
+    "id": 139,
+    "slug": "omastar",
+    "name": "Omastar",
+    "normalizedName": "omastar"
+  },
+  {
+    "id": 140,
+    "slug": "kabuto",
+    "name": "Kabuto",
+    "normalizedName": "kabuto"
+  },
+  {
+    "id": 141,
+    "slug": "kabutops",
+    "name": "Kabutops",
+    "normalizedName": "kabutops"
+  },
+  {
+    "id": 142,
+    "slug": "aerodactyl",
+    "name": "Aerodactyl",
+    "normalizedName": "aerodactyl"
+  },
+  {
+    "id": 143,
+    "slug": "snorlax",
+    "name": "Snorlax",
+    "normalizedName": "snorlax"
+  },
+  {
+    "id": 144,
+    "slug": "articuno",
+    "name": "Articuno",
+    "normalizedName": "articuno"
+  },
+  {
+    "id": 145,
+    "slug": "zapdos",
+    "name": "Zapdos",
+    "normalizedName": "zapdos"
+  },
+  {
+    "id": 146,
+    "slug": "moltres",
+    "name": "Moltres",
+    "normalizedName": "moltres"
+  },
+  {
+    "id": 147,
+    "slug": "dratini",
+    "name": "Dratini",
+    "normalizedName": "dratini"
+  },
+  {
+    "id": 148,
+    "slug": "dragonair",
+    "name": "Dragonair",
+    "normalizedName": "dragonair"
+  },
+  {
+    "id": 149,
+    "slug": "dragonite",
+    "name": "Dragonite",
+    "normalizedName": "dragonite"
+  },
+  {
+    "id": 150,
+    "slug": "mewtwo",
+    "name": "Mewtwo",
+    "normalizedName": "mewtwo"
+  },
+  {
+    "id": 151,
+    "slug": "mew",
+    "name": "Mew",
+    "normalizedName": "mew"
+  },
+  {
+    "id": 152,
+    "slug": "chikorita",
+    "name": "Chikorita",
+    "normalizedName": "chikorita"
+  },
+  {
+    "id": 153,
+    "slug": "bayleef",
+    "name": "Bayleef",
+    "normalizedName": "bayleef"
+  },
+  {
+    "id": 154,
+    "slug": "meganium",
+    "name": "Meganium",
+    "normalizedName": "meganium"
+  },
+  {
+    "id": 155,
+    "slug": "cyndaquil",
+    "name": "Cyndaquil",
+    "normalizedName": "cyndaquil"
+  },
+  {
+    "id": 156,
+    "slug": "quilava",
+    "name": "Quilava",
+    "normalizedName": "quilava"
+  },
+  {
+    "id": 157,
+    "slug": "typhlosion",
+    "name": "Typhlosion",
+    "normalizedName": "typhlosion"
+  },
+  {
+    "id": 158,
+    "slug": "totodile",
+    "name": "Totodile",
+    "normalizedName": "totodile"
+  },
+  {
+    "id": 159,
+    "slug": "croconaw",
+    "name": "Croconaw",
+    "normalizedName": "croconaw"
+  },
+  {
+    "id": 160,
+    "slug": "feraligatr",
+    "name": "Feraligatr",
+    "normalizedName": "feraligatr"
+  },
+  {
+    "id": 161,
+    "slug": "sentret",
+    "name": "Sentret",
+    "normalizedName": "sentret"
+  },
+  {
+    "id": 162,
+    "slug": "furret",
+    "name": "Furret",
+    "normalizedName": "furret"
+  },
+  {
+    "id": 163,
+    "slug": "hoothoot",
+    "name": "Hoothoot",
+    "normalizedName": "hoothoot"
+  },
+  {
+    "id": 164,
+    "slug": "noctowl",
+    "name": "Noctowl",
+    "normalizedName": "noctowl"
+  },
+  {
+    "id": 165,
+    "slug": "ledyba",
+    "name": "Ledyba",
+    "normalizedName": "ledyba"
+  },
+  {
+    "id": 166,
+    "slug": "ledian",
+    "name": "Ledian",
+    "normalizedName": "ledian"
+  },
+  {
+    "id": 167,
+    "slug": "spinarak",
+    "name": "Spinarak",
+    "normalizedName": "spinarak"
+  },
+  {
+    "id": 168,
+    "slug": "ariados",
+    "name": "Ariados",
+    "normalizedName": "ariados"
+  },
+  {
+    "id": 169,
+    "slug": "crobat",
+    "name": "Crobat",
+    "normalizedName": "crobat"
+  },
+  {
+    "id": 170,
+    "slug": "chinchou",
+    "name": "Chinchou",
+    "normalizedName": "chinchou"
+  },
+  {
+    "id": 171,
+    "slug": "lanturn",
+    "name": "Lanturn",
+    "normalizedName": "lanturn"
+  },
+  {
+    "id": 172,
+    "slug": "pichu",
+    "name": "Pichu",
+    "normalizedName": "pichu"
+  },
+  {
+    "id": 173,
+    "slug": "cleffa",
+    "name": "Cleffa",
+    "normalizedName": "cleffa"
+  },
+  {
+    "id": 174,
+    "slug": "igglybuff",
+    "name": "Igglybuff",
+    "normalizedName": "igglybuff"
+  },
+  {
+    "id": 175,
+    "slug": "togepi",
+    "name": "Togepi",
+    "normalizedName": "togepi"
+  },
+  {
+    "id": 176,
+    "slug": "togetic",
+    "name": "Togetic",
+    "normalizedName": "togetic"
+  },
+  {
+    "id": 177,
+    "slug": "natu",
+    "name": "Natu",
+    "normalizedName": "natu"
+  },
+  {
+    "id": 178,
+    "slug": "xatu",
+    "name": "Xatu",
+    "normalizedName": "xatu"
+  },
+  {
+    "id": 179,
+    "slug": "mareep",
+    "name": "Mareep",
+    "normalizedName": "mareep"
+  },
+  {
+    "id": 180,
+    "slug": "flaaffy",
+    "name": "Flaaffy",
+    "normalizedName": "flaaffy"
+  },
+  {
+    "id": 181,
+    "slug": "ampharos",
+    "name": "Ampharos",
+    "normalizedName": "ampharos"
+  },
+  {
+    "id": 182,
+    "slug": "bellossom",
+    "name": "Bellossom",
+    "normalizedName": "bellossom"
+  },
+  {
+    "id": 183,
+    "slug": "marill",
+    "name": "Marill",
+    "normalizedName": "marill"
+  },
+  {
+    "id": 184,
+    "slug": "azumarill",
+    "name": "Azumarill",
+    "normalizedName": "azumarill"
+  },
+  {
+    "id": 185,
+    "slug": "sudowoodo",
+    "name": "Sudowoodo",
+    "normalizedName": "sudowoodo"
+  },
+  {
+    "id": 186,
+    "slug": "politoed",
+    "name": "Politoed",
+    "normalizedName": "politoed"
+  },
+  {
+    "id": 187,
+    "slug": "hoppip",
+    "name": "Hoppip",
+    "normalizedName": "hoppip"
+  },
+  {
+    "id": 188,
+    "slug": "skiploom",
+    "name": "Skiploom",
+    "normalizedName": "skiploom"
+  },
+  {
+    "id": 189,
+    "slug": "jumpluff",
+    "name": "Jumpluff",
+    "normalizedName": "jumpluff"
+  },
+  {
+    "id": 190,
+    "slug": "aipom",
+    "name": "Aipom",
+    "normalizedName": "aipom"
+  },
+  {
+    "id": 191,
+    "slug": "sunkern",
+    "name": "Sunkern",
+    "normalizedName": "sunkern"
+  },
+  {
+    "id": 192,
+    "slug": "sunflora",
+    "name": "Sunflora",
+    "normalizedName": "sunflora"
+  },
+  {
+    "id": 193,
+    "slug": "yanma",
+    "name": "Yanma",
+    "normalizedName": "yanma"
+  },
+  {
+    "id": 194,
+    "slug": "wooper",
+    "name": "Wooper",
+    "normalizedName": "wooper"
+  },
+  {
+    "id": 195,
+    "slug": "quagsire",
+    "name": "Quagsire",
+    "normalizedName": "quagsire"
+  },
+  {
+    "id": 196,
+    "slug": "espeon",
+    "name": "Espeon",
+    "normalizedName": "espeon"
+  },
+  {
+    "id": 197,
+    "slug": "umbreon",
+    "name": "Umbreon",
+    "normalizedName": "umbreon"
+  },
+  {
+    "id": 198,
+    "slug": "murkrow",
+    "name": "Murkrow",
+    "normalizedName": "murkrow"
+  },
+  {
+    "id": 199,
+    "slug": "slowking",
+    "name": "Slowking",
+    "normalizedName": "slowking"
+  },
+  {
+    "id": 200,
+    "slug": "misdreavus",
+    "name": "Misdreavus",
+    "normalizedName": "misdreavus"
+  },
+  {
+    "id": 201,
+    "slug": "unown",
+    "name": "Unown",
+    "normalizedName": "unown"
+  },
+  {
+    "id": 202,
+    "slug": "wobbuffet",
+    "name": "Wobbuffet",
+    "normalizedName": "wobbuffet"
+  },
+  {
+    "id": 203,
+    "slug": "girafarig",
+    "name": "Girafarig",
+    "normalizedName": "girafarig"
+  },
+  {
+    "id": 204,
+    "slug": "pineco",
+    "name": "Pineco",
+    "normalizedName": "pineco"
+  },
+  {
+    "id": 205,
+    "slug": "forretress",
+    "name": "Forretress",
+    "normalizedName": "forretress"
+  },
+  {
+    "id": 206,
+    "slug": "dunsparce",
+    "name": "Dunsparce",
+    "normalizedName": "dunsparce"
+  },
+  {
+    "id": 207,
+    "slug": "gligar",
+    "name": "Gligar",
+    "normalizedName": "gligar"
+  },
+  {
+    "id": 208,
+    "slug": "steelix",
+    "name": "Steelix",
+    "normalizedName": "steelix"
+  },
+  {
+    "id": 209,
+    "slug": "snubbull",
+    "name": "Snubbull",
+    "normalizedName": "snubbull"
+  },
+  {
+    "id": 210,
+    "slug": "granbull",
+    "name": "Granbull",
+    "normalizedName": "granbull"
+  },
+  {
+    "id": 211,
+    "slug": "qwilfish",
+    "name": "Qwilfish",
+    "normalizedName": "qwilfish"
+  },
+  {
+    "id": 212,
+    "slug": "scizor",
+    "name": "Scizor",
+    "normalizedName": "scizor"
+  },
+  {
+    "id": 213,
+    "slug": "shuckle",
+    "name": "Shuckle",
+    "normalizedName": "shuckle"
+  },
+  {
+    "id": 214,
+    "slug": "heracross",
+    "name": "Heracross",
+    "normalizedName": "heracross"
+  },
+  {
+    "id": 215,
+    "slug": "sneasel",
+    "name": "Sneasel",
+    "normalizedName": "sneasel"
+  },
+  {
+    "id": 216,
+    "slug": "teddiursa",
+    "name": "Teddiursa",
+    "normalizedName": "teddiursa"
+  },
+  {
+    "id": 217,
+    "slug": "ursaring",
+    "name": "Ursaring",
+    "normalizedName": "ursaring"
+  },
+  {
+    "id": 218,
+    "slug": "slugma",
+    "name": "Slugma",
+    "normalizedName": "slugma"
+  },
+  {
+    "id": 219,
+    "slug": "magcargo",
+    "name": "Magcargo",
+    "normalizedName": "magcargo"
+  },
+  {
+    "id": 220,
+    "slug": "swinub",
+    "name": "Swinub",
+    "normalizedName": "swinub"
+  },
+  {
+    "id": 221,
+    "slug": "piloswine",
+    "name": "Piloswine",
+    "normalizedName": "piloswine"
+  },
+  {
+    "id": 222,
+    "slug": "corsola",
+    "name": "Corsola",
+    "normalizedName": "corsola"
+  },
+  {
+    "id": 223,
+    "slug": "remoraid",
+    "name": "Remoraid",
+    "normalizedName": "remoraid"
+  },
+  {
+    "id": 224,
+    "slug": "octillery",
+    "name": "Octillery",
+    "normalizedName": "octillery"
+  },
+  {
+    "id": 225,
+    "slug": "delibird",
+    "name": "Delibird",
+    "normalizedName": "delibird"
+  },
+  {
+    "id": 226,
+    "slug": "mantine",
+    "name": "Mantine",
+    "normalizedName": "mantine"
+  },
+  {
+    "id": 227,
+    "slug": "skarmory",
+    "name": "Skarmory",
+    "normalizedName": "skarmory"
+  },
+  {
+    "id": 228,
+    "slug": "houndour",
+    "name": "Houndour",
+    "normalizedName": "houndour"
+  },
+  {
+    "id": 229,
+    "slug": "houndoom",
+    "name": "Houndoom",
+    "normalizedName": "houndoom"
+  },
+  {
+    "id": 230,
+    "slug": "kingdra",
+    "name": "Kingdra",
+    "normalizedName": "kingdra"
+  },
+  {
+    "id": 231,
+    "slug": "phanpy",
+    "name": "Phanpy",
+    "normalizedName": "phanpy"
+  },
+  {
+    "id": 232,
+    "slug": "donphan",
+    "name": "Donphan",
+    "normalizedName": "donphan"
+  },
+  {
+    "id": 233,
+    "slug": "porygon2",
+    "name": "Porygon2",
+    "normalizedName": "porygon2"
+  },
+  {
+    "id": 234,
+    "slug": "stantler",
+    "name": "Stantler",
+    "normalizedName": "stantler"
+  },
+  {
+    "id": 235,
+    "slug": "smeargle",
+    "name": "Smeargle",
+    "normalizedName": "smeargle"
+  },
+  {
+    "id": 236,
+    "slug": "tyrogue",
+    "name": "Tyrogue",
+    "normalizedName": "tyrogue"
+  },
+  {
+    "id": 237,
+    "slug": "hitmontop",
+    "name": "Hitmontop",
+    "normalizedName": "hitmontop"
+  },
+  {
+    "id": 238,
+    "slug": "smoochum",
+    "name": "Smoochum",
+    "normalizedName": "smoochum"
+  },
+  {
+    "id": 239,
+    "slug": "elekid",
+    "name": "Elekid",
+    "normalizedName": "elekid"
+  },
+  {
+    "id": 240,
+    "slug": "magby",
+    "name": "Magby",
+    "normalizedName": "magby"
+  },
+  {
+    "id": 241,
+    "slug": "miltank",
+    "name": "Miltank",
+    "normalizedName": "miltank"
+  },
+  {
+    "id": 242,
+    "slug": "blissey",
+    "name": "Blissey",
+    "normalizedName": "blissey"
+  },
+  {
+    "id": 243,
+    "slug": "raikou",
+    "name": "Raikou",
+    "normalizedName": "raikou"
+  },
+  {
+    "id": 244,
+    "slug": "entei",
+    "name": "Entei",
+    "normalizedName": "entei"
+  },
+  {
+    "id": 245,
+    "slug": "suicune",
+    "name": "Suicune",
+    "normalizedName": "suicune"
+  },
+  {
+    "id": 246,
+    "slug": "larvitar",
+    "name": "Larvitar",
+    "normalizedName": "larvitar"
+  },
+  {
+    "id": 247,
+    "slug": "pupitar",
+    "name": "Pupitar",
+    "normalizedName": "pupitar"
+  },
+  {
+    "id": 248,
+    "slug": "tyranitar",
+    "name": "Tyranitar",
+    "normalizedName": "tyranitar"
+  },
+  {
+    "id": 249,
+    "slug": "lugia",
+    "name": "Lugia",
+    "normalizedName": "lugia"
+  },
+  {
+    "id": 250,
+    "slug": "ho-oh",
+    "name": "Ho Oh",
+    "normalizedName": "ho oh"
+  },
+  {
+    "id": 251,
+    "slug": "celebi",
+    "name": "Celebi",
+    "normalizedName": "celebi"
+  },
+  {
+    "id": 252,
+    "slug": "treecko",
+    "name": "Treecko",
+    "normalizedName": "treecko"
+  },
+  {
+    "id": 253,
+    "slug": "grovyle",
+    "name": "Grovyle",
+    "normalizedName": "grovyle"
+  },
+  {
+    "id": 254,
+    "slug": "sceptile",
+    "name": "Sceptile",
+    "normalizedName": "sceptile"
+  },
+  {
+    "id": 255,
+    "slug": "torchic",
+    "name": "Torchic",
+    "normalizedName": "torchic"
+  },
+  {
+    "id": 256,
+    "slug": "combusken",
+    "name": "Combusken",
+    "normalizedName": "combusken"
+  },
+  {
+    "id": 257,
+    "slug": "blaziken",
+    "name": "Blaziken",
+    "normalizedName": "blaziken"
+  },
+  {
+    "id": 258,
+    "slug": "mudkip",
+    "name": "Mudkip",
+    "normalizedName": "mudkip"
+  },
+  {
+    "id": 259,
+    "slug": "marshtomp",
+    "name": "Marshtomp",
+    "normalizedName": "marshtomp"
+  },
+  {
+    "id": 260,
+    "slug": "swampert",
+    "name": "Swampert",
+    "normalizedName": "swampert"
+  },
+  {
+    "id": 261,
+    "slug": "poochyena",
+    "name": "Poochyena",
+    "normalizedName": "poochyena"
+  },
+  {
+    "id": 262,
+    "slug": "mightyena",
+    "name": "Mightyena",
+    "normalizedName": "mightyena"
+  },
+  {
+    "id": 263,
+    "slug": "zigzagoon",
+    "name": "Zigzagoon",
+    "normalizedName": "zigzagoon"
+  },
+  {
+    "id": 264,
+    "slug": "linoone",
+    "name": "Linoone",
+    "normalizedName": "linoone"
+  },
+  {
+    "id": 265,
+    "slug": "wurmple",
+    "name": "Wurmple",
+    "normalizedName": "wurmple"
+  },
+  {
+    "id": 266,
+    "slug": "silcoon",
+    "name": "Silcoon",
+    "normalizedName": "silcoon"
+  },
+  {
+    "id": 267,
+    "slug": "beautifly",
+    "name": "Beautifly",
+    "normalizedName": "beautifly"
+  },
+  {
+    "id": 268,
+    "slug": "cascoon",
+    "name": "Cascoon",
+    "normalizedName": "cascoon"
+  },
+  {
+    "id": 269,
+    "slug": "dustox",
+    "name": "Dustox",
+    "normalizedName": "dustox"
+  },
+  {
+    "id": 270,
+    "slug": "lotad",
+    "name": "Lotad",
+    "normalizedName": "lotad"
+  },
+  {
+    "id": 271,
+    "slug": "lombre",
+    "name": "Lombre",
+    "normalizedName": "lombre"
+  },
+  {
+    "id": 272,
+    "slug": "ludicolo",
+    "name": "Ludicolo",
+    "normalizedName": "ludicolo"
+  },
+  {
+    "id": 273,
+    "slug": "seedot",
+    "name": "Seedot",
+    "normalizedName": "seedot"
+  },
+  {
+    "id": 274,
+    "slug": "nuzleaf",
+    "name": "Nuzleaf",
+    "normalizedName": "nuzleaf"
+  },
+  {
+    "id": 275,
+    "slug": "shiftry",
+    "name": "Shiftry",
+    "normalizedName": "shiftry"
+  },
+  {
+    "id": 276,
+    "slug": "taillow",
+    "name": "Taillow",
+    "normalizedName": "taillow"
+  },
+  {
+    "id": 277,
+    "slug": "swellow",
+    "name": "Swellow",
+    "normalizedName": "swellow"
+  },
+  {
+    "id": 278,
+    "slug": "wingull",
+    "name": "Wingull",
+    "normalizedName": "wingull"
+  },
+  {
+    "id": 279,
+    "slug": "pelipper",
+    "name": "Pelipper",
+    "normalizedName": "pelipper"
+  },
+  {
+    "id": 280,
+    "slug": "ralts",
+    "name": "Ralts",
+    "normalizedName": "ralts"
+  },
+  {
+    "id": 281,
+    "slug": "kirlia",
+    "name": "Kirlia",
+    "normalizedName": "kirlia"
+  },
+  {
+    "id": 282,
+    "slug": "gardevoir",
+    "name": "Gardevoir",
+    "normalizedName": "gardevoir"
+  },
+  {
+    "id": 283,
+    "slug": "surskit",
+    "name": "Surskit",
+    "normalizedName": "surskit"
+  },
+  {
+    "id": 284,
+    "slug": "masquerain",
+    "name": "Masquerain",
+    "normalizedName": "masquerain"
+  },
+  {
+    "id": 285,
+    "slug": "shroomish",
+    "name": "Shroomish",
+    "normalizedName": "shroomish"
+  },
+  {
+    "id": 286,
+    "slug": "breloom",
+    "name": "Breloom",
+    "normalizedName": "breloom"
+  },
+  {
+    "id": 287,
+    "slug": "slakoth",
+    "name": "Slakoth",
+    "normalizedName": "slakoth"
+  },
+  {
+    "id": 288,
+    "slug": "vigoroth",
+    "name": "Vigoroth",
+    "normalizedName": "vigoroth"
+  },
+  {
+    "id": 289,
+    "slug": "slaking",
+    "name": "Slaking",
+    "normalizedName": "slaking"
+  },
+  {
+    "id": 290,
+    "slug": "nincada",
+    "name": "Nincada",
+    "normalizedName": "nincada"
+  },
+  {
+    "id": 291,
+    "slug": "ninjask",
+    "name": "Ninjask",
+    "normalizedName": "ninjask"
+  },
+  {
+    "id": 292,
+    "slug": "shedinja",
+    "name": "Shedinja",
+    "normalizedName": "shedinja"
+  },
+  {
+    "id": 293,
+    "slug": "whismur",
+    "name": "Whismur",
+    "normalizedName": "whismur"
+  },
+  {
+    "id": 294,
+    "slug": "loudred",
+    "name": "Loudred",
+    "normalizedName": "loudred"
+  },
+  {
+    "id": 295,
+    "slug": "exploud",
+    "name": "Exploud",
+    "normalizedName": "exploud"
+  },
+  {
+    "id": 296,
+    "slug": "makuhita",
+    "name": "Makuhita",
+    "normalizedName": "makuhita"
+  },
+  {
+    "id": 297,
+    "slug": "hariyama",
+    "name": "Hariyama",
+    "normalizedName": "hariyama"
+  },
+  {
+    "id": 298,
+    "slug": "azurill",
+    "name": "Azurill",
+    "normalizedName": "azurill"
+  },
+  {
+    "id": 299,
+    "slug": "nosepass",
+    "name": "Nosepass",
+    "normalizedName": "nosepass"
+  },
+  {
+    "id": 300,
+    "slug": "skitty",
+    "name": "Skitty",
+    "normalizedName": "skitty"
+  },
+  {
+    "id": 301,
+    "slug": "delcatty",
+    "name": "Delcatty",
+    "normalizedName": "delcatty"
+  },
+  {
+    "id": 302,
+    "slug": "sableye",
+    "name": "Sableye",
+    "normalizedName": "sableye"
+  },
+  {
+    "id": 303,
+    "slug": "mawile",
+    "name": "Mawile",
+    "normalizedName": "mawile"
+  },
+  {
+    "id": 304,
+    "slug": "aron",
+    "name": "Aron",
+    "normalizedName": "aron"
+  },
+  {
+    "id": 305,
+    "slug": "lairon",
+    "name": "Lairon",
+    "normalizedName": "lairon"
+  },
+  {
+    "id": 306,
+    "slug": "aggron",
+    "name": "Aggron",
+    "normalizedName": "aggron"
+  },
+  {
+    "id": 307,
+    "slug": "meditite",
+    "name": "Meditite",
+    "normalizedName": "meditite"
+  },
+  {
+    "id": 308,
+    "slug": "medicham",
+    "name": "Medicham",
+    "normalizedName": "medicham"
+  },
+  {
+    "id": 309,
+    "slug": "electrike",
+    "name": "Electrike",
+    "normalizedName": "electrike"
+  },
+  {
+    "id": 310,
+    "slug": "manectric",
+    "name": "Manectric",
+    "normalizedName": "manectric"
+  },
+  {
+    "id": 311,
+    "slug": "plusle",
+    "name": "Plusle",
+    "normalizedName": "plusle"
+  },
+  {
+    "id": 312,
+    "slug": "minun",
+    "name": "Minun",
+    "normalizedName": "minun"
+  },
+  {
+    "id": 313,
+    "slug": "volbeat",
+    "name": "Volbeat",
+    "normalizedName": "volbeat"
+  },
+  {
+    "id": 314,
+    "slug": "illumise",
+    "name": "Illumise",
+    "normalizedName": "illumise"
+  },
+  {
+    "id": 315,
+    "slug": "roselia",
+    "name": "Roselia",
+    "normalizedName": "roselia"
+  },
+  {
+    "id": 316,
+    "slug": "gulpin",
+    "name": "Gulpin",
+    "normalizedName": "gulpin"
+  },
+  {
+    "id": 317,
+    "slug": "swalot",
+    "name": "Swalot",
+    "normalizedName": "swalot"
+  },
+  {
+    "id": 318,
+    "slug": "carvanha",
+    "name": "Carvanha",
+    "normalizedName": "carvanha"
+  },
+  {
+    "id": 319,
+    "slug": "sharpedo",
+    "name": "Sharpedo",
+    "normalizedName": "sharpedo"
+  },
+  {
+    "id": 320,
+    "slug": "wailmer",
+    "name": "Wailmer",
+    "normalizedName": "wailmer"
+  },
+  {
+    "id": 321,
+    "slug": "wailord",
+    "name": "Wailord",
+    "normalizedName": "wailord"
+  },
+  {
+    "id": 322,
+    "slug": "numel",
+    "name": "Numel",
+    "normalizedName": "numel"
+  },
+  {
+    "id": 323,
+    "slug": "camerupt",
+    "name": "Camerupt",
+    "normalizedName": "camerupt"
+  },
+  {
+    "id": 324,
+    "slug": "torkoal",
+    "name": "Torkoal",
+    "normalizedName": "torkoal"
+  },
+  {
+    "id": 325,
+    "slug": "spoink",
+    "name": "Spoink",
+    "normalizedName": "spoink"
+  },
+  {
+    "id": 326,
+    "slug": "grumpig",
+    "name": "Grumpig",
+    "normalizedName": "grumpig"
+  },
+  {
+    "id": 327,
+    "slug": "spinda",
+    "name": "Spinda",
+    "normalizedName": "spinda"
+  },
+  {
+    "id": 328,
+    "slug": "trapinch",
+    "name": "Trapinch",
+    "normalizedName": "trapinch"
+  },
+  {
+    "id": 329,
+    "slug": "vibrava",
+    "name": "Vibrava",
+    "normalizedName": "vibrava"
+  },
+  {
+    "id": 330,
+    "slug": "flygon",
+    "name": "Flygon",
+    "normalizedName": "flygon"
+  },
+  {
+    "id": 331,
+    "slug": "cacnea",
+    "name": "Cacnea",
+    "normalizedName": "cacnea"
+  },
+  {
+    "id": 332,
+    "slug": "cacturne",
+    "name": "Cacturne",
+    "normalizedName": "cacturne"
+  },
+  {
+    "id": 333,
+    "slug": "swablu",
+    "name": "Swablu",
+    "normalizedName": "swablu"
+  },
+  {
+    "id": 334,
+    "slug": "altaria",
+    "name": "Altaria",
+    "normalizedName": "altaria"
+  },
+  {
+    "id": 335,
+    "slug": "zangoose",
+    "name": "Zangoose",
+    "normalizedName": "zangoose"
+  },
+  {
+    "id": 336,
+    "slug": "seviper",
+    "name": "Seviper",
+    "normalizedName": "seviper"
+  },
+  {
+    "id": 337,
+    "slug": "lunatone",
+    "name": "Lunatone",
+    "normalizedName": "lunatone"
+  },
+  {
+    "id": 338,
+    "slug": "solrock",
+    "name": "Solrock",
+    "normalizedName": "solrock"
+  },
+  {
+    "id": 339,
+    "slug": "barboach",
+    "name": "Barboach",
+    "normalizedName": "barboach"
+  },
+  {
+    "id": 340,
+    "slug": "whiscash",
+    "name": "Whiscash",
+    "normalizedName": "whiscash"
+  },
+  {
+    "id": 341,
+    "slug": "corphish",
+    "name": "Corphish",
+    "normalizedName": "corphish"
+  },
+  {
+    "id": 342,
+    "slug": "crawdaunt",
+    "name": "Crawdaunt",
+    "normalizedName": "crawdaunt"
+  },
+  {
+    "id": 343,
+    "slug": "baltoy",
+    "name": "Baltoy",
+    "normalizedName": "baltoy"
+  },
+  {
+    "id": 344,
+    "slug": "claydol",
+    "name": "Claydol",
+    "normalizedName": "claydol"
+  },
+  {
+    "id": 345,
+    "slug": "lileep",
+    "name": "Lileep",
+    "normalizedName": "lileep"
+  },
+  {
+    "id": 346,
+    "slug": "cradily",
+    "name": "Cradily",
+    "normalizedName": "cradily"
+  },
+  {
+    "id": 347,
+    "slug": "anorith",
+    "name": "Anorith",
+    "normalizedName": "anorith"
+  },
+  {
+    "id": 348,
+    "slug": "armaldo",
+    "name": "Armaldo",
+    "normalizedName": "armaldo"
+  },
+  {
+    "id": 349,
+    "slug": "feebas",
+    "name": "Feebas",
+    "normalizedName": "feebas"
+  },
+  {
+    "id": 350,
+    "slug": "milotic",
+    "name": "Milotic",
+    "normalizedName": "milotic"
+  },
+  {
+    "id": 351,
+    "slug": "castform",
+    "name": "Castform",
+    "normalizedName": "castform"
+  },
+  {
+    "id": 352,
+    "slug": "kecleon",
+    "name": "Kecleon",
+    "normalizedName": "kecleon"
+  },
+  {
+    "id": 353,
+    "slug": "shuppet",
+    "name": "Shuppet",
+    "normalizedName": "shuppet"
+  },
+  {
+    "id": 354,
+    "slug": "banette",
+    "name": "Banette",
+    "normalizedName": "banette"
+  },
+  {
+    "id": 355,
+    "slug": "duskull",
+    "name": "Duskull",
+    "normalizedName": "duskull"
+  },
+  {
+    "id": 356,
+    "slug": "dusclops",
+    "name": "Dusclops",
+    "normalizedName": "dusclops"
+  },
+  {
+    "id": 357,
+    "slug": "tropius",
+    "name": "Tropius",
+    "normalizedName": "tropius"
+  },
+  {
+    "id": 358,
+    "slug": "chimecho",
+    "name": "Chimecho",
+    "normalizedName": "chimecho"
+  },
+  {
+    "id": 359,
+    "slug": "absol",
+    "name": "Absol",
+    "normalizedName": "absol"
+  },
+  {
+    "id": 360,
+    "slug": "wynaut",
+    "name": "Wynaut",
+    "normalizedName": "wynaut"
+  },
+  {
+    "id": 361,
+    "slug": "snorunt",
+    "name": "Snorunt",
+    "normalizedName": "snorunt"
+  },
+  {
+    "id": 362,
+    "slug": "glalie",
+    "name": "Glalie",
+    "normalizedName": "glalie"
+  },
+  {
+    "id": 363,
+    "slug": "spheal",
+    "name": "Spheal",
+    "normalizedName": "spheal"
+  },
+  {
+    "id": 364,
+    "slug": "sealeo",
+    "name": "Sealeo",
+    "normalizedName": "sealeo"
+  },
+  {
+    "id": 365,
+    "slug": "walrein",
+    "name": "Walrein",
+    "normalizedName": "walrein"
+  },
+  {
+    "id": 366,
+    "slug": "clamperl",
+    "name": "Clamperl",
+    "normalizedName": "clamperl"
+  },
+  {
+    "id": 367,
+    "slug": "huntail",
+    "name": "Huntail",
+    "normalizedName": "huntail"
+  },
+  {
+    "id": 368,
+    "slug": "gorebyss",
+    "name": "Gorebyss",
+    "normalizedName": "gorebyss"
+  },
+  {
+    "id": 369,
+    "slug": "relicanth",
+    "name": "Relicanth",
+    "normalizedName": "relicanth"
+  },
+  {
+    "id": 370,
+    "slug": "luvdisc",
+    "name": "Luvdisc",
+    "normalizedName": "luvdisc"
+  },
+  {
+    "id": 371,
+    "slug": "bagon",
+    "name": "Bagon",
+    "normalizedName": "bagon"
+  },
+  {
+    "id": 372,
+    "slug": "shelgon",
+    "name": "Shelgon",
+    "normalizedName": "shelgon"
+  },
+  {
+    "id": 373,
+    "slug": "salamence",
+    "name": "Salamence",
+    "normalizedName": "salamence"
+  },
+  {
+    "id": 374,
+    "slug": "beldum",
+    "name": "Beldum",
+    "normalizedName": "beldum"
+  },
+  {
+    "id": 375,
+    "slug": "metang",
+    "name": "Metang",
+    "normalizedName": "metang"
+  },
+  {
+    "id": 376,
+    "slug": "metagross",
+    "name": "Metagross",
+    "normalizedName": "metagross"
+  },
+  {
+    "id": 377,
+    "slug": "regirock",
+    "name": "Regirock",
+    "normalizedName": "regirock"
+  },
+  {
+    "id": 378,
+    "slug": "regice",
+    "name": "Regice",
+    "normalizedName": "regice"
+  },
+  {
+    "id": 379,
+    "slug": "registeel",
+    "name": "Registeel",
+    "normalizedName": "registeel"
+  },
+  {
+    "id": 380,
+    "slug": "latias",
+    "name": "Latias",
+    "normalizedName": "latias"
+  },
+  {
+    "id": 381,
+    "slug": "latios",
+    "name": "Latios",
+    "normalizedName": "latios"
+  },
+  {
+    "id": 382,
+    "slug": "kyogre",
+    "name": "Kyogre",
+    "normalizedName": "kyogre"
+  },
+  {
+    "id": 383,
+    "slug": "groudon",
+    "name": "Groudon",
+    "normalizedName": "groudon"
+  },
+  {
+    "id": 384,
+    "slug": "rayquaza",
+    "name": "Rayquaza",
+    "normalizedName": "rayquaza"
+  },
+  {
+    "id": 385,
+    "slug": "jirachi",
+    "name": "Jirachi",
+    "normalizedName": "jirachi"
+  },
+  {
+    "id": 386,
+    "slug": "deoxys",
+    "name": "Deoxys",
+    "normalizedName": "deoxys"
+  },
+  {
+    "id": 387,
+    "slug": "turtwig",
+    "name": "Turtwig",
+    "normalizedName": "turtwig"
+  },
+  {
+    "id": 388,
+    "slug": "grotle",
+    "name": "Grotle",
+    "normalizedName": "grotle"
+  },
+  {
+    "id": 389,
+    "slug": "torterra",
+    "name": "Torterra",
+    "normalizedName": "torterra"
+  },
+  {
+    "id": 390,
+    "slug": "chimchar",
+    "name": "Chimchar",
+    "normalizedName": "chimchar"
+  },
+  {
+    "id": 391,
+    "slug": "monferno",
+    "name": "Monferno",
+    "normalizedName": "monferno"
+  },
+  {
+    "id": 392,
+    "slug": "infernape",
+    "name": "Infernape",
+    "normalizedName": "infernape"
+  },
+  {
+    "id": 393,
+    "slug": "piplup",
+    "name": "Piplup",
+    "normalizedName": "piplup"
+  },
+  {
+    "id": 394,
+    "slug": "prinplup",
+    "name": "Prinplup",
+    "normalizedName": "prinplup"
+  },
+  {
+    "id": 395,
+    "slug": "empoleon",
+    "name": "Empoleon",
+    "normalizedName": "empoleon"
+  },
+  {
+    "id": 396,
+    "slug": "starly",
+    "name": "Starly",
+    "normalizedName": "starly"
+  },
+  {
+    "id": 397,
+    "slug": "staravia",
+    "name": "Staravia",
+    "normalizedName": "staravia"
+  },
+  {
+    "id": 398,
+    "slug": "staraptor",
+    "name": "Staraptor",
+    "normalizedName": "staraptor"
+  },
+  {
+    "id": 399,
+    "slug": "bidoof",
+    "name": "Bidoof",
+    "normalizedName": "bidoof"
+  },
+  {
+    "id": 400,
+    "slug": "bibarel",
+    "name": "Bibarel",
+    "normalizedName": "bibarel"
+  },
+  {
+    "id": 401,
+    "slug": "kricketot",
+    "name": "Kricketot",
+    "normalizedName": "kricketot"
+  },
+  {
+    "id": 402,
+    "slug": "kricketune",
+    "name": "Kricketune",
+    "normalizedName": "kricketune"
+  },
+  {
+    "id": 403,
+    "slug": "shinx",
+    "name": "Shinx",
+    "normalizedName": "shinx"
+  },
+  {
+    "id": 404,
+    "slug": "luxio",
+    "name": "Luxio",
+    "normalizedName": "luxio"
+  },
+  {
+    "id": 405,
+    "slug": "luxray",
+    "name": "Luxray",
+    "normalizedName": "luxray"
+  },
+  {
+    "id": 406,
+    "slug": "budew",
+    "name": "Budew",
+    "normalizedName": "budew"
+  },
+  {
+    "id": 407,
+    "slug": "roserade",
+    "name": "Roserade",
+    "normalizedName": "roserade"
+  },
+  {
+    "id": 408,
+    "slug": "cranidos",
+    "name": "Cranidos",
+    "normalizedName": "cranidos"
+  },
+  {
+    "id": 409,
+    "slug": "rampardos",
+    "name": "Rampardos",
+    "normalizedName": "rampardos"
+  },
+  {
+    "id": 410,
+    "slug": "shieldon",
+    "name": "Shieldon",
+    "normalizedName": "shieldon"
+  },
+  {
+    "id": 411,
+    "slug": "bastiodon",
+    "name": "Bastiodon",
+    "normalizedName": "bastiodon"
+  },
+  {
+    "id": 412,
+    "slug": "burmy",
+    "name": "Burmy",
+    "normalizedName": "burmy"
+  },
+  {
+    "id": 413,
+    "slug": "wormadam",
+    "name": "Wormadam",
+    "normalizedName": "wormadam"
+  },
+  {
+    "id": 414,
+    "slug": "mothim",
+    "name": "Mothim",
+    "normalizedName": "mothim"
+  },
+  {
+    "id": 415,
+    "slug": "combee",
+    "name": "Combee",
+    "normalizedName": "combee"
+  },
+  {
+    "id": 416,
+    "slug": "vespiquen",
+    "name": "Vespiquen",
+    "normalizedName": "vespiquen"
+  },
+  {
+    "id": 417,
+    "slug": "pachirisu",
+    "name": "Pachirisu",
+    "normalizedName": "pachirisu"
+  },
+  {
+    "id": 418,
+    "slug": "buizel",
+    "name": "Buizel",
+    "normalizedName": "buizel"
+  },
+  {
+    "id": 419,
+    "slug": "floatzel",
+    "name": "Floatzel",
+    "normalizedName": "floatzel"
+  },
+  {
+    "id": 420,
+    "slug": "cherubi",
+    "name": "Cherubi",
+    "normalizedName": "cherubi"
+  },
+  {
+    "id": 421,
+    "slug": "cherrim",
+    "name": "Cherrim",
+    "normalizedName": "cherrim"
+  },
+  {
+    "id": 422,
+    "slug": "shellos",
+    "name": "Shellos",
+    "normalizedName": "shellos"
+  },
+  {
+    "id": 423,
+    "slug": "gastrodon",
+    "name": "Gastrodon",
+    "normalizedName": "gastrodon"
+  },
+  {
+    "id": 424,
+    "slug": "ambipom",
+    "name": "Ambipom",
+    "normalizedName": "ambipom"
+  },
+  {
+    "id": 425,
+    "slug": "drifloon",
+    "name": "Drifloon",
+    "normalizedName": "drifloon"
+  },
+  {
+    "id": 426,
+    "slug": "drifblim",
+    "name": "Drifblim",
+    "normalizedName": "drifblim"
+  },
+  {
+    "id": 427,
+    "slug": "buneary",
+    "name": "Buneary",
+    "normalizedName": "buneary"
+  },
+  {
+    "id": 428,
+    "slug": "lopunny",
+    "name": "Lopunny",
+    "normalizedName": "lopunny"
+  },
+  {
+    "id": 429,
+    "slug": "mismagius",
+    "name": "Mismagius",
+    "normalizedName": "mismagius"
+  },
+  {
+    "id": 430,
+    "slug": "honchkrow",
+    "name": "Honchkrow",
+    "normalizedName": "honchkrow"
+  },
+  {
+    "id": 431,
+    "slug": "glameow",
+    "name": "Glameow",
+    "normalizedName": "glameow"
+  },
+  {
+    "id": 432,
+    "slug": "purugly",
+    "name": "Purugly",
+    "normalizedName": "purugly"
+  },
+  {
+    "id": 433,
+    "slug": "chingling",
+    "name": "Chingling",
+    "normalizedName": "chingling"
+  },
+  {
+    "id": 434,
+    "slug": "stunky",
+    "name": "Stunky",
+    "normalizedName": "stunky"
+  },
+  {
+    "id": 435,
+    "slug": "skuntank",
+    "name": "Skuntank",
+    "normalizedName": "skuntank"
+  },
+  {
+    "id": 436,
+    "slug": "bronzor",
+    "name": "Bronzor",
+    "normalizedName": "bronzor"
+  },
+  {
+    "id": 437,
+    "slug": "bronzong",
+    "name": "Bronzong",
+    "normalizedName": "bronzong"
+  },
+  {
+    "id": 438,
+    "slug": "bonsly",
+    "name": "Bonsly",
+    "normalizedName": "bonsly"
+  },
+  {
+    "id": 439,
+    "slug": "mime-jr",
+    "name": "Mime Jr",
+    "normalizedName": "mime jr"
+  },
+  {
+    "id": 440,
+    "slug": "happiny",
+    "name": "Happiny",
+    "normalizedName": "happiny"
+  },
+  {
+    "id": 441,
+    "slug": "chatot",
+    "name": "Chatot",
+    "normalizedName": "chatot"
+  },
+  {
+    "id": 442,
+    "slug": "spiritomb",
+    "name": "Spiritomb",
+    "normalizedName": "spiritomb"
+  },
+  {
+    "id": 443,
+    "slug": "gible",
+    "name": "Gible",
+    "normalizedName": "gible"
+  },
+  {
+    "id": 444,
+    "slug": "gabite",
+    "name": "Gabite",
+    "normalizedName": "gabite"
+  },
+  {
+    "id": 445,
+    "slug": "garchomp",
+    "name": "Garchomp",
+    "normalizedName": "garchomp"
+  },
+  {
+    "id": 446,
+    "slug": "munchlax",
+    "name": "Munchlax",
+    "normalizedName": "munchlax"
+  },
+  {
+    "id": 447,
+    "slug": "riolu",
+    "name": "Riolu",
+    "normalizedName": "riolu"
+  },
+  {
+    "id": 448,
+    "slug": "lucario",
+    "name": "Lucario",
+    "normalizedName": "lucario"
+  },
+  {
+    "id": 449,
+    "slug": "hippopotas",
+    "name": "Hippopotas",
+    "normalizedName": "hippopotas"
+  },
+  {
+    "id": 450,
+    "slug": "hippowdon",
+    "name": "Hippowdon",
+    "normalizedName": "hippowdon"
+  },
+  {
+    "id": 451,
+    "slug": "skorupi",
+    "name": "Skorupi",
+    "normalizedName": "skorupi"
+  },
+  {
+    "id": 452,
+    "slug": "drapion",
+    "name": "Drapion",
+    "normalizedName": "drapion"
+  },
+  {
+    "id": 453,
+    "slug": "croagunk",
+    "name": "Croagunk",
+    "normalizedName": "croagunk"
+  },
+  {
+    "id": 454,
+    "slug": "toxicroak",
+    "name": "Toxicroak",
+    "normalizedName": "toxicroak"
+  },
+  {
+    "id": 455,
+    "slug": "carnivine",
+    "name": "Carnivine",
+    "normalizedName": "carnivine"
+  },
+  {
+    "id": 456,
+    "slug": "finneon",
+    "name": "Finneon",
+    "normalizedName": "finneon"
+  },
+  {
+    "id": 457,
+    "slug": "lumineon",
+    "name": "Lumineon",
+    "normalizedName": "lumineon"
+  },
+  {
+    "id": 458,
+    "slug": "mantyke",
+    "name": "Mantyke",
+    "normalizedName": "mantyke"
+  },
+  {
+    "id": 459,
+    "slug": "snover",
+    "name": "Snover",
+    "normalizedName": "snover"
+  },
+  {
+    "id": 460,
+    "slug": "abomasnow",
+    "name": "Abomasnow",
+    "normalizedName": "abomasnow"
+  },
+  {
+    "id": 461,
+    "slug": "weavile",
+    "name": "Weavile",
+    "normalizedName": "weavile"
+  },
+  {
+    "id": 462,
+    "slug": "magnezone",
+    "name": "Magnezone",
+    "normalizedName": "magnezone"
+  },
+  {
+    "id": 463,
+    "slug": "lickilicky",
+    "name": "Lickilicky",
+    "normalizedName": "lickilicky"
+  },
+  {
+    "id": 464,
+    "slug": "rhyperior",
+    "name": "Rhyperior",
+    "normalizedName": "rhyperior"
+  },
+  {
+    "id": 465,
+    "slug": "tangrowth",
+    "name": "Tangrowth",
+    "normalizedName": "tangrowth"
+  },
+  {
+    "id": 466,
+    "slug": "electivire",
+    "name": "Electivire",
+    "normalizedName": "electivire"
+  },
+  {
+    "id": 467,
+    "slug": "magmortar",
+    "name": "Magmortar",
+    "normalizedName": "magmortar"
+  },
+  {
+    "id": 468,
+    "slug": "togekiss",
+    "name": "Togekiss",
+    "normalizedName": "togekiss"
+  },
+  {
+    "id": 469,
+    "slug": "yanmega",
+    "name": "Yanmega",
+    "normalizedName": "yanmega"
+  },
+  {
+    "id": 470,
+    "slug": "leafeon",
+    "name": "Leafeon",
+    "normalizedName": "leafeon"
+  },
+  {
+    "id": 471,
+    "slug": "glaceon",
+    "name": "Glaceon",
+    "normalizedName": "glaceon"
+  },
+  {
+    "id": 472,
+    "slug": "gliscor",
+    "name": "Gliscor",
+    "normalizedName": "gliscor"
+  },
+  {
+    "id": 473,
+    "slug": "mamoswine",
+    "name": "Mamoswine",
+    "normalizedName": "mamoswine"
+  },
+  {
+    "id": 474,
+    "slug": "porygon-z",
+    "name": "Porygon Z",
+    "normalizedName": "porygon z"
+  },
+  {
+    "id": 475,
+    "slug": "gallade",
+    "name": "Gallade",
+    "normalizedName": "gallade"
+  },
+  {
+    "id": 476,
+    "slug": "probopass",
+    "name": "Probopass",
+    "normalizedName": "probopass"
+  },
+  {
+    "id": 477,
+    "slug": "dusknoir",
+    "name": "Dusknoir",
+    "normalizedName": "dusknoir"
+  },
+  {
+    "id": 478,
+    "slug": "froslass",
+    "name": "Froslass",
+    "normalizedName": "froslass"
+  },
+  {
+    "id": 479,
+    "slug": "rotom",
+    "name": "Rotom",
+    "normalizedName": "rotom"
+  },
+  {
+    "id": 480,
+    "slug": "uxie",
+    "name": "Uxie",
+    "normalizedName": "uxie"
+  },
+  {
+    "id": 481,
+    "slug": "mesprit",
+    "name": "Mesprit",
+    "normalizedName": "mesprit"
+  },
+  {
+    "id": 482,
+    "slug": "azelf",
+    "name": "Azelf",
+    "normalizedName": "azelf"
+  },
+  {
+    "id": 483,
+    "slug": "dialga",
+    "name": "Dialga",
+    "normalizedName": "dialga"
+  },
+  {
+    "id": 484,
+    "slug": "palkia",
+    "name": "Palkia",
+    "normalizedName": "palkia"
+  },
+  {
+    "id": 485,
+    "slug": "heatran",
+    "name": "Heatran",
+    "normalizedName": "heatran"
+  },
+  {
+    "id": 486,
+    "slug": "regigigas",
+    "name": "Regigigas",
+    "normalizedName": "regigigas"
+  },
+  {
+    "id": 487,
+    "slug": "giratina",
+    "name": "Giratina",
+    "normalizedName": "giratina"
+  },
+  {
+    "id": 488,
+    "slug": "cresselia",
+    "name": "Cresselia",
+    "normalizedName": "cresselia"
+  },
+  {
+    "id": 489,
+    "slug": "phione",
+    "name": "Phione",
+    "normalizedName": "phione"
+  },
+  {
+    "id": 490,
+    "slug": "manaphy",
+    "name": "Manaphy",
+    "normalizedName": "manaphy"
+  },
+  {
+    "id": 491,
+    "slug": "darkrai",
+    "name": "Darkrai",
+    "normalizedName": "darkrai"
+  },
+  {
+    "id": 492,
+    "slug": "shaymin",
+    "name": "Shaymin",
+    "normalizedName": "shaymin"
+  },
+  {
+    "id": 493,
+    "slug": "arceus",
+    "name": "Arceus",
+    "normalizedName": "arceus"
+  },
+  {
+    "id": 494,
+    "slug": "victini",
+    "name": "Victini",
+    "normalizedName": "victini"
+  },
+  {
+    "id": 495,
+    "slug": "snivy",
+    "name": "Snivy",
+    "normalizedName": "snivy"
+  },
+  {
+    "id": 496,
+    "slug": "servine",
+    "name": "Servine",
+    "normalizedName": "servine"
+  },
+  {
+    "id": 497,
+    "slug": "serperior",
+    "name": "Serperior",
+    "normalizedName": "serperior"
+  },
+  {
+    "id": 498,
+    "slug": "tepig",
+    "name": "Tepig",
+    "normalizedName": "tepig"
+  },
+  {
+    "id": 499,
+    "slug": "pignite",
+    "name": "Pignite",
+    "normalizedName": "pignite"
+  },
+  {
+    "id": 500,
+    "slug": "emboar",
+    "name": "Emboar",
+    "normalizedName": "emboar"
+  },
+  {
+    "id": 501,
+    "slug": "oshawott",
+    "name": "Oshawott",
+    "normalizedName": "oshawott"
+  },
+  {
+    "id": 502,
+    "slug": "dewott",
+    "name": "Dewott",
+    "normalizedName": "dewott"
+  },
+  {
+    "id": 503,
+    "slug": "samurott",
+    "name": "Samurott",
+    "normalizedName": "samurott"
+  },
+  {
+    "id": 504,
+    "slug": "patrat",
+    "name": "Patrat",
+    "normalizedName": "patrat"
+  },
+  {
+    "id": 505,
+    "slug": "watchog",
+    "name": "Watchog",
+    "normalizedName": "watchog"
+  },
+  {
+    "id": 506,
+    "slug": "lillipup",
+    "name": "Lillipup",
+    "normalizedName": "lillipup"
+  },
+  {
+    "id": 507,
+    "slug": "herdier",
+    "name": "Herdier",
+    "normalizedName": "herdier"
+  },
+  {
+    "id": 508,
+    "slug": "stoutland",
+    "name": "Stoutland",
+    "normalizedName": "stoutland"
+  },
+  {
+    "id": 509,
+    "slug": "purrloin",
+    "name": "Purrloin",
+    "normalizedName": "purrloin"
+  },
+  {
+    "id": 510,
+    "slug": "liepard",
+    "name": "Liepard",
+    "normalizedName": "liepard"
+  },
+  {
+    "id": 511,
+    "slug": "pansage",
+    "name": "Pansage",
+    "normalizedName": "pansage"
+  },
+  {
+    "id": 512,
+    "slug": "simisage",
+    "name": "Simisage",
+    "normalizedName": "simisage"
+  },
+  {
+    "id": 513,
+    "slug": "pansear",
+    "name": "Pansear",
+    "normalizedName": "pansear"
+  },
+  {
+    "id": 514,
+    "slug": "simisear",
+    "name": "Simisear",
+    "normalizedName": "simisear"
+  },
+  {
+    "id": 515,
+    "slug": "panpour",
+    "name": "Panpour",
+    "normalizedName": "panpour"
+  },
+  {
+    "id": 516,
+    "slug": "simipour",
+    "name": "Simipour",
+    "normalizedName": "simipour"
+  },
+  {
+    "id": 517,
+    "slug": "munna",
+    "name": "Munna",
+    "normalizedName": "munna"
+  },
+  {
+    "id": 518,
+    "slug": "musharna",
+    "name": "Musharna",
+    "normalizedName": "musharna"
+  },
+  {
+    "id": 519,
+    "slug": "pidove",
+    "name": "Pidove",
+    "normalizedName": "pidove"
+  },
+  {
+    "id": 520,
+    "slug": "tranquill",
+    "name": "Tranquill",
+    "normalizedName": "tranquill"
+  },
+  {
+    "id": 521,
+    "slug": "unfezant",
+    "name": "Unfezant",
+    "normalizedName": "unfezant"
+  },
+  {
+    "id": 522,
+    "slug": "blitzle",
+    "name": "Blitzle",
+    "normalizedName": "blitzle"
+  },
+  {
+    "id": 523,
+    "slug": "zebstrika",
+    "name": "Zebstrika",
+    "normalizedName": "zebstrika"
+  },
+  {
+    "id": 524,
+    "slug": "roggenrola",
+    "name": "Roggenrola",
+    "normalizedName": "roggenrola"
+  },
+  {
+    "id": 525,
+    "slug": "boldore",
+    "name": "Boldore",
+    "normalizedName": "boldore"
+  },
+  {
+    "id": 526,
+    "slug": "gigalith",
+    "name": "Gigalith",
+    "normalizedName": "gigalith"
+  },
+  {
+    "id": 527,
+    "slug": "woobat",
+    "name": "Woobat",
+    "normalizedName": "woobat"
+  },
+  {
+    "id": 528,
+    "slug": "swoobat",
+    "name": "Swoobat",
+    "normalizedName": "swoobat"
+  },
+  {
+    "id": 529,
+    "slug": "drilbur",
+    "name": "Drilbur",
+    "normalizedName": "drilbur"
+  },
+  {
+    "id": 530,
+    "slug": "excadrill",
+    "name": "Excadrill",
+    "normalizedName": "excadrill"
+  },
+  {
+    "id": 531,
+    "slug": "audino",
+    "name": "Audino",
+    "normalizedName": "audino"
+  },
+  {
+    "id": 532,
+    "slug": "timburr",
+    "name": "Timburr",
+    "normalizedName": "timburr"
+  },
+  {
+    "id": 533,
+    "slug": "gurdurr",
+    "name": "Gurdurr",
+    "normalizedName": "gurdurr"
+  },
+  {
+    "id": 534,
+    "slug": "conkeldurr",
+    "name": "Conkeldurr",
+    "normalizedName": "conkeldurr"
+  },
+  {
+    "id": 535,
+    "slug": "tympole",
+    "name": "Tympole",
+    "normalizedName": "tympole"
+  },
+  {
+    "id": 536,
+    "slug": "palpitoad",
+    "name": "Palpitoad",
+    "normalizedName": "palpitoad"
+  },
+  {
+    "id": 537,
+    "slug": "seismitoad",
+    "name": "Seismitoad",
+    "normalizedName": "seismitoad"
+  },
+  {
+    "id": 538,
+    "slug": "throh",
+    "name": "Throh",
+    "normalizedName": "throh"
+  },
+  {
+    "id": 539,
+    "slug": "sawk",
+    "name": "Sawk",
+    "normalizedName": "sawk"
+  },
+  {
+    "id": 540,
+    "slug": "sewaddle",
+    "name": "Sewaddle",
+    "normalizedName": "sewaddle"
+  },
+  {
+    "id": 541,
+    "slug": "swadloon",
+    "name": "Swadloon",
+    "normalizedName": "swadloon"
+  },
+  {
+    "id": 542,
+    "slug": "leavanny",
+    "name": "Leavanny",
+    "normalizedName": "leavanny"
+  },
+  {
+    "id": 543,
+    "slug": "venipede",
+    "name": "Venipede",
+    "normalizedName": "venipede"
+  },
+  {
+    "id": 544,
+    "slug": "whirlipede",
+    "name": "Whirlipede",
+    "normalizedName": "whirlipede"
+  },
+  {
+    "id": 545,
+    "slug": "scolipede",
+    "name": "Scolipede",
+    "normalizedName": "scolipede"
+  },
+  {
+    "id": 546,
+    "slug": "cottonee",
+    "name": "Cottonee",
+    "normalizedName": "cottonee"
+  },
+  {
+    "id": 547,
+    "slug": "whimsicott",
+    "name": "Whimsicott",
+    "normalizedName": "whimsicott"
+  },
+  {
+    "id": 548,
+    "slug": "petilil",
+    "name": "Petilil",
+    "normalizedName": "petilil"
+  },
+  {
+    "id": 549,
+    "slug": "lilligant",
+    "name": "Lilligant",
+    "normalizedName": "lilligant"
+  },
+  {
+    "id": 550,
+    "slug": "basculin",
+    "name": "Basculin",
+    "normalizedName": "basculin"
+  },
+  {
+    "id": 551,
+    "slug": "sandile",
+    "name": "Sandile",
+    "normalizedName": "sandile"
+  },
+  {
+    "id": 552,
+    "slug": "krokorok",
+    "name": "Krokorok",
+    "normalizedName": "krokorok"
+  },
+  {
+    "id": 553,
+    "slug": "krookodile",
+    "name": "Krookodile",
+    "normalizedName": "krookodile"
+  },
+  {
+    "id": 554,
+    "slug": "darumaka",
+    "name": "Darumaka",
+    "normalizedName": "darumaka"
+  },
+  {
+    "id": 555,
+    "slug": "darmanitan",
+    "name": "Darmanitan",
+    "normalizedName": "darmanitan"
+  },
+  {
+    "id": 556,
+    "slug": "maractus",
+    "name": "Maractus",
+    "normalizedName": "maractus"
+  },
+  {
+    "id": 557,
+    "slug": "dwebble",
+    "name": "Dwebble",
+    "normalizedName": "dwebble"
+  },
+  {
+    "id": 558,
+    "slug": "crustle",
+    "name": "Crustle",
+    "normalizedName": "crustle"
+  },
+  {
+    "id": 559,
+    "slug": "scraggy",
+    "name": "Scraggy",
+    "normalizedName": "scraggy"
+  },
+  {
+    "id": 560,
+    "slug": "scrafty",
+    "name": "Scrafty",
+    "normalizedName": "scrafty"
+  },
+  {
+    "id": 561,
+    "slug": "sigilyph",
+    "name": "Sigilyph",
+    "normalizedName": "sigilyph"
+  },
+  {
+    "id": 562,
+    "slug": "yamask",
+    "name": "Yamask",
+    "normalizedName": "yamask"
+  },
+  {
+    "id": 563,
+    "slug": "cofagrigus",
+    "name": "Cofagrigus",
+    "normalizedName": "cofagrigus"
+  },
+  {
+    "id": 564,
+    "slug": "tirtouga",
+    "name": "Tirtouga",
+    "normalizedName": "tirtouga"
+  },
+  {
+    "id": 565,
+    "slug": "carracosta",
+    "name": "Carracosta",
+    "normalizedName": "carracosta"
+  },
+  {
+    "id": 566,
+    "slug": "archen",
+    "name": "Archen",
+    "normalizedName": "archen"
+  },
+  {
+    "id": 567,
+    "slug": "archeops",
+    "name": "Archeops",
+    "normalizedName": "archeops"
+  },
+  {
+    "id": 568,
+    "slug": "trubbish",
+    "name": "Trubbish",
+    "normalizedName": "trubbish"
+  },
+  {
+    "id": 569,
+    "slug": "garbodor",
+    "name": "Garbodor",
+    "normalizedName": "garbodor"
+  },
+  {
+    "id": 570,
+    "slug": "zorua",
+    "name": "Zorua",
+    "normalizedName": "zorua"
+  },
+  {
+    "id": 571,
+    "slug": "zoroark",
+    "name": "Zoroark",
+    "normalizedName": "zoroark"
+  },
+  {
+    "id": 572,
+    "slug": "minccino",
+    "name": "Minccino",
+    "normalizedName": "minccino"
+  },
+  {
+    "id": 573,
+    "slug": "cinccino",
+    "name": "Cinccino",
+    "normalizedName": "cinccino"
+  },
+  {
+    "id": 574,
+    "slug": "gothita",
+    "name": "Gothita",
+    "normalizedName": "gothita"
+  },
+  {
+    "id": 575,
+    "slug": "gothorita",
+    "name": "Gothorita",
+    "normalizedName": "gothorita"
+  },
+  {
+    "id": 576,
+    "slug": "gothitelle",
+    "name": "Gothitelle",
+    "normalizedName": "gothitelle"
+  },
+  {
+    "id": 577,
+    "slug": "solosis",
+    "name": "Solosis",
+    "normalizedName": "solosis"
+  },
+  {
+    "id": 578,
+    "slug": "duosion",
+    "name": "Duosion",
+    "normalizedName": "duosion"
+  },
+  {
+    "id": 579,
+    "slug": "reuniclus",
+    "name": "Reuniclus",
+    "normalizedName": "reuniclus"
+  },
+  {
+    "id": 580,
+    "slug": "ducklett",
+    "name": "Ducklett",
+    "normalizedName": "ducklett"
+  },
+  {
+    "id": 581,
+    "slug": "swanna",
+    "name": "Swanna",
+    "normalizedName": "swanna"
+  },
+  {
+    "id": 582,
+    "slug": "vanillite",
+    "name": "Vanillite",
+    "normalizedName": "vanillite"
+  },
+  {
+    "id": 583,
+    "slug": "vanillish",
+    "name": "Vanillish",
+    "normalizedName": "vanillish"
+  },
+  {
+    "id": 584,
+    "slug": "vanilluxe",
+    "name": "Vanilluxe",
+    "normalizedName": "vanilluxe"
+  },
+  {
+    "id": 585,
+    "slug": "deerling",
+    "name": "Deerling",
+    "normalizedName": "deerling"
+  },
+  {
+    "id": 586,
+    "slug": "sawsbuck",
+    "name": "Sawsbuck",
+    "normalizedName": "sawsbuck"
+  },
+  {
+    "id": 587,
+    "slug": "emolga",
+    "name": "Emolga",
+    "normalizedName": "emolga"
+  },
+  {
+    "id": 588,
+    "slug": "karrablast",
+    "name": "Karrablast",
+    "normalizedName": "karrablast"
+  },
+  {
+    "id": 589,
+    "slug": "escavalier",
+    "name": "Escavalier",
+    "normalizedName": "escavalier"
+  },
+  {
+    "id": 590,
+    "slug": "foongus",
+    "name": "Foongus",
+    "normalizedName": "foongus"
+  },
+  {
+    "id": 591,
+    "slug": "amoonguss",
+    "name": "Amoonguss",
+    "normalizedName": "amoonguss"
+  },
+  {
+    "id": 592,
+    "slug": "frillish",
+    "name": "Frillish",
+    "normalizedName": "frillish"
+  },
+  {
+    "id": 593,
+    "slug": "jellicent",
+    "name": "Jellicent",
+    "normalizedName": "jellicent"
+  },
+  {
+    "id": 594,
+    "slug": "alomomola",
+    "name": "Alomomola",
+    "normalizedName": "alomomola"
+  },
+  {
+    "id": 595,
+    "slug": "joltik",
+    "name": "Joltik",
+    "normalizedName": "joltik"
+  },
+  {
+    "id": 596,
+    "slug": "galvantula",
+    "name": "Galvantula",
+    "normalizedName": "galvantula"
+  },
+  {
+    "id": 597,
+    "slug": "ferroseed",
+    "name": "Ferroseed",
+    "normalizedName": "ferroseed"
+  },
+  {
+    "id": 598,
+    "slug": "ferrothorn",
+    "name": "Ferrothorn",
+    "normalizedName": "ferrothorn"
+  },
+  {
+    "id": 599,
+    "slug": "klink",
+    "name": "Klink",
+    "normalizedName": "klink"
+  },
+  {
+    "id": 600,
+    "slug": "klang",
+    "name": "Klang",
+    "normalizedName": "klang"
+  },
+  {
+    "id": 601,
+    "slug": "klinklang",
+    "name": "Klinklang",
+    "normalizedName": "klinklang"
+  },
+  {
+    "id": 602,
+    "slug": "tynamo",
+    "name": "Tynamo",
+    "normalizedName": "tynamo"
+  },
+  {
+    "id": 603,
+    "slug": "eelektrik",
+    "name": "Eelektrik",
+    "normalizedName": "eelektrik"
+  },
+  {
+    "id": 604,
+    "slug": "eelektross",
+    "name": "Eelektross",
+    "normalizedName": "eelektross"
+  },
+  {
+    "id": 605,
+    "slug": "elgyem",
+    "name": "Elgyem",
+    "normalizedName": "elgyem"
+  },
+  {
+    "id": 606,
+    "slug": "beheeyem",
+    "name": "Beheeyem",
+    "normalizedName": "beheeyem"
+  },
+  {
+    "id": 607,
+    "slug": "litwick",
+    "name": "Litwick",
+    "normalizedName": "litwick"
+  },
+  {
+    "id": 608,
+    "slug": "lampent",
+    "name": "Lampent",
+    "normalizedName": "lampent"
+  },
+  {
+    "id": 609,
+    "slug": "chandelure",
+    "name": "Chandelure",
+    "normalizedName": "chandelure"
+  },
+  {
+    "id": 610,
+    "slug": "axew",
+    "name": "Axew",
+    "normalizedName": "axew"
+  },
+  {
+    "id": 611,
+    "slug": "fraxure",
+    "name": "Fraxure",
+    "normalizedName": "fraxure"
+  },
+  {
+    "id": 612,
+    "slug": "haxorus",
+    "name": "Haxorus",
+    "normalizedName": "haxorus"
+  },
+  {
+    "id": 613,
+    "slug": "cubchoo",
+    "name": "Cubchoo",
+    "normalizedName": "cubchoo"
+  },
+  {
+    "id": 614,
+    "slug": "beartic",
+    "name": "Beartic",
+    "normalizedName": "beartic"
+  },
+  {
+    "id": 615,
+    "slug": "cryogonal",
+    "name": "Cryogonal",
+    "normalizedName": "cryogonal"
+  },
+  {
+    "id": 616,
+    "slug": "shelmet",
+    "name": "Shelmet",
+    "normalizedName": "shelmet"
+  },
+  {
+    "id": 617,
+    "slug": "accelgor",
+    "name": "Accelgor",
+    "normalizedName": "accelgor"
+  },
+  {
+    "id": 618,
+    "slug": "stunfisk",
+    "name": "Stunfisk",
+    "normalizedName": "stunfisk"
+  },
+  {
+    "id": 619,
+    "slug": "mienfoo",
+    "name": "Mienfoo",
+    "normalizedName": "mienfoo"
+  },
+  {
+    "id": 620,
+    "slug": "mienshao",
+    "name": "Mienshao",
+    "normalizedName": "mienshao"
+  },
+  {
+    "id": 621,
+    "slug": "druddigon",
+    "name": "Druddigon",
+    "normalizedName": "druddigon"
+  },
+  {
+    "id": 622,
+    "slug": "golett",
+    "name": "Golett",
+    "normalizedName": "golett"
+  },
+  {
+    "id": 623,
+    "slug": "golurk",
+    "name": "Golurk",
+    "normalizedName": "golurk"
+  },
+  {
+    "id": 624,
+    "slug": "pawniard",
+    "name": "Pawniard",
+    "normalizedName": "pawniard"
+  },
+  {
+    "id": 625,
+    "slug": "bisharp",
+    "name": "Bisharp",
+    "normalizedName": "bisharp"
+  },
+  {
+    "id": 626,
+    "slug": "bouffalant",
+    "name": "Bouffalant",
+    "normalizedName": "bouffalant"
+  },
+  {
+    "id": 627,
+    "slug": "rufflet",
+    "name": "Rufflet",
+    "normalizedName": "rufflet"
+  },
+  {
+    "id": 628,
+    "slug": "braviary",
+    "name": "Braviary",
+    "normalizedName": "braviary"
+  },
+  {
+    "id": 629,
+    "slug": "vullaby",
+    "name": "Vullaby",
+    "normalizedName": "vullaby"
+  },
+  {
+    "id": 630,
+    "slug": "mandibuzz",
+    "name": "Mandibuzz",
+    "normalizedName": "mandibuzz"
+  },
+  {
+    "id": 631,
+    "slug": "heatmor",
+    "name": "Heatmor",
+    "normalizedName": "heatmor"
+  },
+  {
+    "id": 632,
+    "slug": "durant",
+    "name": "Durant",
+    "normalizedName": "durant"
+  },
+  {
+    "id": 633,
+    "slug": "deino",
+    "name": "Deino",
+    "normalizedName": "deino"
+  },
+  {
+    "id": 634,
+    "slug": "zweilous",
+    "name": "Zweilous",
+    "normalizedName": "zweilous"
+  },
+  {
+    "id": 635,
+    "slug": "hydreigon",
+    "name": "Hydreigon",
+    "normalizedName": "hydreigon"
+  },
+  {
+    "id": 636,
+    "slug": "larvesta",
+    "name": "Larvesta",
+    "normalizedName": "larvesta"
+  },
+  {
+    "id": 637,
+    "slug": "volcarona",
+    "name": "Volcarona",
+    "normalizedName": "volcarona"
+  },
+  {
+    "id": 638,
+    "slug": "cobalion",
+    "name": "Cobalion",
+    "normalizedName": "cobalion"
+  },
+  {
+    "id": 639,
+    "slug": "terrakion",
+    "name": "Terrakion",
+    "normalizedName": "terrakion"
+  },
+  {
+    "id": 640,
+    "slug": "virizion",
+    "name": "Virizion",
+    "normalizedName": "virizion"
+  },
+  {
+    "id": 641,
+    "slug": "tornadus",
+    "name": "Tornadus",
+    "normalizedName": "tornadus"
+  },
+  {
+    "id": 642,
+    "slug": "thundurus",
+    "name": "Thundurus",
+    "normalizedName": "thundurus"
+  },
+  {
+    "id": 643,
+    "slug": "reshiram",
+    "name": "Reshiram",
+    "normalizedName": "reshiram"
+  },
+  {
+    "id": 644,
+    "slug": "zekrom",
+    "name": "Zekrom",
+    "normalizedName": "zekrom"
+  },
+  {
+    "id": 645,
+    "slug": "landorus",
+    "name": "Landorus",
+    "normalizedName": "landorus"
+  },
+  {
+    "id": 646,
+    "slug": "kyurem",
+    "name": "Kyurem",
+    "normalizedName": "kyurem"
+  },
+  {
+    "id": 647,
+    "slug": "keldeo",
+    "name": "Keldeo",
+    "normalizedName": "keldeo"
+  },
+  {
+    "id": 648,
+    "slug": "meloetta",
+    "name": "Meloetta",
+    "normalizedName": "meloetta"
+  },
+  {
+    "id": 649,
+    "slug": "genesect",
+    "name": "Genesect",
+    "normalizedName": "genesect"
+  },
+  {
+    "id": 650,
+    "slug": "chespin",
+    "name": "Chespin",
+    "normalizedName": "chespin"
+  },
+  {
+    "id": 651,
+    "slug": "quilladin",
+    "name": "Quilladin",
+    "normalizedName": "quilladin"
+  },
+  {
+    "id": 652,
+    "slug": "chesnaught",
+    "name": "Chesnaught",
+    "normalizedName": "chesnaught"
+  },
+  {
+    "id": 653,
+    "slug": "fennekin",
+    "name": "Fennekin",
+    "normalizedName": "fennekin"
+  },
+  {
+    "id": 654,
+    "slug": "braixen",
+    "name": "Braixen",
+    "normalizedName": "braixen"
+  },
+  {
+    "id": 655,
+    "slug": "delphox",
+    "name": "Delphox",
+    "normalizedName": "delphox"
+  },
+  {
+    "id": 656,
+    "slug": "froakie",
+    "name": "Froakie",
+    "normalizedName": "froakie"
+  },
+  {
+    "id": 657,
+    "slug": "frogadier",
+    "name": "Frogadier",
+    "normalizedName": "frogadier"
+  },
+  {
+    "id": 658,
+    "slug": "greninja",
+    "name": "Greninja",
+    "normalizedName": "greninja"
+  },
+  {
+    "id": 659,
+    "slug": "bunnelby",
+    "name": "Bunnelby",
+    "normalizedName": "bunnelby"
+  },
+  {
+    "id": 660,
+    "slug": "diggersby",
+    "name": "Diggersby",
+    "normalizedName": "diggersby"
+  },
+  {
+    "id": 661,
+    "slug": "fletchling",
+    "name": "Fletchling",
+    "normalizedName": "fletchling"
+  },
+  {
+    "id": 662,
+    "slug": "fletchinder",
+    "name": "Fletchinder",
+    "normalizedName": "fletchinder"
+  },
+  {
+    "id": 663,
+    "slug": "talonflame",
+    "name": "Talonflame",
+    "normalizedName": "talonflame"
+  },
+  {
+    "id": 664,
+    "slug": "scatterbug",
+    "name": "Scatterbug",
+    "normalizedName": "scatterbug"
+  },
+  {
+    "id": 665,
+    "slug": "spewpa",
+    "name": "Spewpa",
+    "normalizedName": "spewpa"
+  },
+  {
+    "id": 666,
+    "slug": "vivillon",
+    "name": "Vivillon",
+    "normalizedName": "vivillon"
+  },
+  {
+    "id": 667,
+    "slug": "litleo",
+    "name": "Litleo",
+    "normalizedName": "litleo"
+  },
+  {
+    "id": 668,
+    "slug": "pyroar",
+    "name": "Pyroar",
+    "normalizedName": "pyroar"
+  },
+  {
+    "id": 669,
+    "slug": "flabebe",
+    "name": "Flabebe",
+    "normalizedName": "flabebe"
+  },
+  {
+    "id": 670,
+    "slug": "floette",
+    "name": "Floette",
+    "normalizedName": "floette"
+  },
+  {
+    "id": 671,
+    "slug": "florges",
+    "name": "Florges",
+    "normalizedName": "florges"
+  },
+  {
+    "id": 672,
+    "slug": "skiddo",
+    "name": "Skiddo",
+    "normalizedName": "skiddo"
+  },
+  {
+    "id": 673,
+    "slug": "gogoat",
+    "name": "Gogoat",
+    "normalizedName": "gogoat"
+  },
+  {
+    "id": 674,
+    "slug": "pancham",
+    "name": "Pancham",
+    "normalizedName": "pancham"
+  },
+  {
+    "id": 675,
+    "slug": "pangoro",
+    "name": "Pangoro",
+    "normalizedName": "pangoro"
+  },
+  {
+    "id": 676,
+    "slug": "furfrou",
+    "name": "Furfrou",
+    "normalizedName": "furfrou"
+  },
+  {
+    "id": 677,
+    "slug": "espurr",
+    "name": "Espurr",
+    "normalizedName": "espurr"
+  },
+  {
+    "id": 678,
+    "slug": "meowstic",
+    "name": "Meowstic",
+    "normalizedName": "meowstic"
+  },
+  {
+    "id": 679,
+    "slug": "honedge",
+    "name": "Honedge",
+    "normalizedName": "honedge"
+  },
+  {
+    "id": 680,
+    "slug": "doublade",
+    "name": "Doublade",
+    "normalizedName": "doublade"
+  },
+  {
+    "id": 681,
+    "slug": "aegislash",
+    "name": "Aegislash",
+    "normalizedName": "aegislash"
+  },
+  {
+    "id": 682,
+    "slug": "spritzee",
+    "name": "Spritzee",
+    "normalizedName": "spritzee"
+  },
+  {
+    "id": 683,
+    "slug": "aromatisse",
+    "name": "Aromatisse",
+    "normalizedName": "aromatisse"
+  },
+  {
+    "id": 684,
+    "slug": "swirlix",
+    "name": "Swirlix",
+    "normalizedName": "swirlix"
+  },
+  {
+    "id": 685,
+    "slug": "slurpuff",
+    "name": "Slurpuff",
+    "normalizedName": "slurpuff"
+  },
+  {
+    "id": 686,
+    "slug": "inkay",
+    "name": "Inkay",
+    "normalizedName": "inkay"
+  },
+  {
+    "id": 687,
+    "slug": "malamar",
+    "name": "Malamar",
+    "normalizedName": "malamar"
+  },
+  {
+    "id": 688,
+    "slug": "binacle",
+    "name": "Binacle",
+    "normalizedName": "binacle"
+  },
+  {
+    "id": 689,
+    "slug": "barbaracle",
+    "name": "Barbaracle",
+    "normalizedName": "barbaracle"
+  },
+  {
+    "id": 690,
+    "slug": "skrelp",
+    "name": "Skrelp",
+    "normalizedName": "skrelp"
+  },
+  {
+    "id": 691,
+    "slug": "dragalge",
+    "name": "Dragalge",
+    "normalizedName": "dragalge"
+  },
+  {
+    "id": 692,
+    "slug": "clauncher",
+    "name": "Clauncher",
+    "normalizedName": "clauncher"
+  },
+  {
+    "id": 693,
+    "slug": "clawitzer",
+    "name": "Clawitzer",
+    "normalizedName": "clawitzer"
+  },
+  {
+    "id": 694,
+    "slug": "helioptile",
+    "name": "Helioptile",
+    "normalizedName": "helioptile"
+  },
+  {
+    "id": 695,
+    "slug": "heliolisk",
+    "name": "Heliolisk",
+    "normalizedName": "heliolisk"
+  },
+  {
+    "id": 696,
+    "slug": "tyrunt",
+    "name": "Tyrunt",
+    "normalizedName": "tyrunt"
+  },
+  {
+    "id": 697,
+    "slug": "tyrantrum",
+    "name": "Tyrantrum",
+    "normalizedName": "tyrantrum"
+  },
+  {
+    "id": 698,
+    "slug": "amaura",
+    "name": "Amaura",
+    "normalizedName": "amaura"
+  },
+  {
+    "id": 699,
+    "slug": "aurorus",
+    "name": "Aurorus",
+    "normalizedName": "aurorus"
+  },
+  {
+    "id": 700,
+    "slug": "sylveon",
+    "name": "Sylveon",
+    "normalizedName": "sylveon"
+  },
+  {
+    "id": 701,
+    "slug": "hawlucha",
+    "name": "Hawlucha",
+    "normalizedName": "hawlucha"
+  },
+  {
+    "id": 702,
+    "slug": "dedenne",
+    "name": "Dedenne",
+    "normalizedName": "dedenne"
+  },
+  {
+    "id": 703,
+    "slug": "carbink",
+    "name": "Carbink",
+    "normalizedName": "carbink"
+  },
+  {
+    "id": 704,
+    "slug": "goomy",
+    "name": "Goomy",
+    "normalizedName": "goomy"
+  },
+  {
+    "id": 705,
+    "slug": "sliggoo",
+    "name": "Sliggoo",
+    "normalizedName": "sliggoo"
+  },
+  {
+    "id": 706,
+    "slug": "goodra",
+    "name": "Goodra",
+    "normalizedName": "goodra"
+  },
+  {
+    "id": 707,
+    "slug": "klefki",
+    "name": "Klefki",
+    "normalizedName": "klefki"
+  },
+  {
+    "id": 708,
+    "slug": "phantump",
+    "name": "Phantump",
+    "normalizedName": "phantump"
+  },
+  {
+    "id": 709,
+    "slug": "trevenant",
+    "name": "Trevenant",
+    "normalizedName": "trevenant"
+  },
+  {
+    "id": 710,
+    "slug": "pumpkaboo",
+    "name": "Pumpkaboo",
+    "normalizedName": "pumpkaboo"
+  },
+  {
+    "id": 711,
+    "slug": "gourgeist",
+    "name": "Gourgeist",
+    "normalizedName": "gourgeist"
+  },
+  {
+    "id": 712,
+    "slug": "bergmite",
+    "name": "Bergmite",
+    "normalizedName": "bergmite"
+  },
+  {
+    "id": 713,
+    "slug": "avalugg",
+    "name": "Avalugg",
+    "normalizedName": "avalugg"
+  },
+  {
+    "id": 714,
+    "slug": "noibat",
+    "name": "Noibat",
+    "normalizedName": "noibat"
+  },
+  {
+    "id": 715,
+    "slug": "noivern",
+    "name": "Noivern",
+    "normalizedName": "noivern"
+  },
+  {
+    "id": 716,
+    "slug": "xerneas",
+    "name": "Xerneas",
+    "normalizedName": "xerneas"
+  },
+  {
+    "id": 717,
+    "slug": "yveltal",
+    "name": "Yveltal",
+    "normalizedName": "yveltal"
+  },
+  {
+    "id": 718,
+    "slug": "zygarde",
+    "name": "Zygarde",
+    "normalizedName": "zygarde"
+  },
+  {
+    "id": 719,
+    "slug": "diancie",
+    "name": "Diancie",
+    "normalizedName": "diancie"
+  },
+  {
+    "id": 720,
+    "slug": "hoopa",
+    "name": "Hoopa",
+    "normalizedName": "hoopa"
+  },
+  {
+    "id": 721,
+    "slug": "volcanion",
+    "name": "Volcanion",
+    "normalizedName": "volcanion"
+  },
+  {
+    "id": 722,
+    "slug": "rowlet",
+    "name": "Rowlet",
+    "normalizedName": "rowlet"
+  },
+  {
+    "id": 723,
+    "slug": "dartrix",
+    "name": "Dartrix",
+    "normalizedName": "dartrix"
+  },
+  {
+    "id": 724,
+    "slug": "decidueye",
+    "name": "Decidueye",
+    "normalizedName": "decidueye"
+  },
+  {
+    "id": 725,
+    "slug": "litten",
+    "name": "Litten",
+    "normalizedName": "litten"
+  },
+  {
+    "id": 726,
+    "slug": "torracat",
+    "name": "Torracat",
+    "normalizedName": "torracat"
+  },
+  {
+    "id": 727,
+    "slug": "incineroar",
+    "name": "Incineroar",
+    "normalizedName": "incineroar"
+  },
+  {
+    "id": 728,
+    "slug": "popplio",
+    "name": "Popplio",
+    "normalizedName": "popplio"
+  },
+  {
+    "id": 729,
+    "slug": "brionne",
+    "name": "Brionne",
+    "normalizedName": "brionne"
+  },
+  {
+    "id": 730,
+    "slug": "primarina",
+    "name": "Primarina",
+    "normalizedName": "primarina"
+  },
+  {
+    "id": 731,
+    "slug": "pikipek",
+    "name": "Pikipek",
+    "normalizedName": "pikipek"
+  },
+  {
+    "id": 732,
+    "slug": "trumbeak",
+    "name": "Trumbeak",
+    "normalizedName": "trumbeak"
+  },
+  {
+    "id": 733,
+    "slug": "toucannon",
+    "name": "Toucannon",
+    "normalizedName": "toucannon"
+  },
+  {
+    "id": 734,
+    "slug": "yungoos",
+    "name": "Yungoos",
+    "normalizedName": "yungoos"
+  },
+  {
+    "id": 735,
+    "slug": "gumshoos",
+    "name": "Gumshoos",
+    "normalizedName": "gumshoos"
+  },
+  {
+    "id": 736,
+    "slug": "grubbin",
+    "name": "Grubbin",
+    "normalizedName": "grubbin"
+  },
+  {
+    "id": 737,
+    "slug": "charjabug",
+    "name": "Charjabug",
+    "normalizedName": "charjabug"
+  },
+  {
+    "id": 738,
+    "slug": "vikavolt",
+    "name": "Vikavolt",
+    "normalizedName": "vikavolt"
+  },
+  {
+    "id": 739,
+    "slug": "crabrawler",
+    "name": "Crabrawler",
+    "normalizedName": "crabrawler"
+  },
+  {
+    "id": 740,
+    "slug": "crabominable",
+    "name": "Crabominable",
+    "normalizedName": "crabominable"
+  },
+  {
+    "id": 741,
+    "slug": "oricorio",
+    "name": "Oricorio",
+    "normalizedName": "oricorio"
+  },
+  {
+    "id": 742,
+    "slug": "cutiefly",
+    "name": "Cutiefly",
+    "normalizedName": "cutiefly"
+  },
+  {
+    "id": 743,
+    "slug": "ribombee",
+    "name": "Ribombee",
+    "normalizedName": "ribombee"
+  },
+  {
+    "id": 744,
+    "slug": "rockruff",
+    "name": "Rockruff",
+    "normalizedName": "rockruff"
+  },
+  {
+    "id": 745,
+    "slug": "lycanroc",
+    "name": "Lycanroc",
+    "normalizedName": "lycanroc"
+  },
+  {
+    "id": 746,
+    "slug": "wishiwashi",
+    "name": "Wishiwashi",
+    "normalizedName": "wishiwashi"
+  },
+  {
+    "id": 747,
+    "slug": "mareanie",
+    "name": "Mareanie",
+    "normalizedName": "mareanie"
+  },
+  {
+    "id": 748,
+    "slug": "toxapex",
+    "name": "Toxapex",
+    "normalizedName": "toxapex"
+  },
+  {
+    "id": 749,
+    "slug": "mudbray",
+    "name": "Mudbray",
+    "normalizedName": "mudbray"
+  },
+  {
+    "id": 750,
+    "slug": "mudsdale",
+    "name": "Mudsdale",
+    "normalizedName": "mudsdale"
+  },
+  {
+    "id": 751,
+    "slug": "dewpider",
+    "name": "Dewpider",
+    "normalizedName": "dewpider"
+  },
+  {
+    "id": 752,
+    "slug": "araquanid",
+    "name": "Araquanid",
+    "normalizedName": "araquanid"
+  },
+  {
+    "id": 753,
+    "slug": "fomantis",
+    "name": "Fomantis",
+    "normalizedName": "fomantis"
+  },
+  {
+    "id": 754,
+    "slug": "lurantis",
+    "name": "Lurantis",
+    "normalizedName": "lurantis"
+  },
+  {
+    "id": 755,
+    "slug": "morelull",
+    "name": "Morelull",
+    "normalizedName": "morelull"
+  },
+  {
+    "id": 756,
+    "slug": "shiinotic",
+    "name": "Shiinotic",
+    "normalizedName": "shiinotic"
+  },
+  {
+    "id": 757,
+    "slug": "salandit",
+    "name": "Salandit",
+    "normalizedName": "salandit"
+  },
+  {
+    "id": 758,
+    "slug": "salazzle",
+    "name": "Salazzle",
+    "normalizedName": "salazzle"
+  },
+  {
+    "id": 759,
+    "slug": "stufful",
+    "name": "Stufful",
+    "normalizedName": "stufful"
+  },
+  {
+    "id": 760,
+    "slug": "bewear",
+    "name": "Bewear",
+    "normalizedName": "bewear"
+  },
+  {
+    "id": 761,
+    "slug": "bounsweet",
+    "name": "Bounsweet",
+    "normalizedName": "bounsweet"
+  },
+  {
+    "id": 762,
+    "slug": "steenee",
+    "name": "Steenee",
+    "normalizedName": "steenee"
+  },
+  {
+    "id": 763,
+    "slug": "tsareena",
+    "name": "Tsareena",
+    "normalizedName": "tsareena"
+  },
+  {
+    "id": 764,
+    "slug": "comfey",
+    "name": "Comfey",
+    "normalizedName": "comfey"
+  },
+  {
+    "id": 765,
+    "slug": "oranguru",
+    "name": "Oranguru",
+    "normalizedName": "oranguru"
+  },
+  {
+    "id": 766,
+    "slug": "passimian",
+    "name": "Passimian",
+    "normalizedName": "passimian"
+  },
+  {
+    "id": 767,
+    "slug": "wimpod",
+    "name": "Wimpod",
+    "normalizedName": "wimpod"
+  },
+  {
+    "id": 768,
+    "slug": "golisopod",
+    "name": "Golisopod",
+    "normalizedName": "golisopod"
+  },
+  {
+    "id": 769,
+    "slug": "sandygast",
+    "name": "Sandygast",
+    "normalizedName": "sandygast"
+  },
+  {
+    "id": 770,
+    "slug": "palossand",
+    "name": "Palossand",
+    "normalizedName": "palossand"
+  },
+  {
+    "id": 771,
+    "slug": "pyukumuku",
+    "name": "Pyukumuku",
+    "normalizedName": "pyukumuku"
+  },
+  {
+    "id": 772,
+    "slug": "type-null",
+    "name": "Type Null",
+    "normalizedName": "type null"
+  },
+  {
+    "id": 773,
+    "slug": "silvally",
+    "name": "Silvally",
+    "normalizedName": "silvally"
+  },
+  {
+    "id": 774,
+    "slug": "minior",
+    "name": "Minior",
+    "normalizedName": "minior"
+  },
+  {
+    "id": 775,
+    "slug": "komala",
+    "name": "Komala",
+    "normalizedName": "komala"
+  },
+  {
+    "id": 776,
+    "slug": "turtonator",
+    "name": "Turtonator",
+    "normalizedName": "turtonator"
+  },
+  {
+    "id": 777,
+    "slug": "togedemaru",
+    "name": "Togedemaru",
+    "normalizedName": "togedemaru"
+  },
+  {
+    "id": 778,
+    "slug": "mimikyu",
+    "name": "Mimikyu",
+    "normalizedName": "mimikyu"
+  },
+  {
+    "id": 779,
+    "slug": "bruxish",
+    "name": "Bruxish",
+    "normalizedName": "bruxish"
+  },
+  {
+    "id": 780,
+    "slug": "drampa",
+    "name": "Drampa",
+    "normalizedName": "drampa"
+  },
+  {
+    "id": 781,
+    "slug": "dhelmise",
+    "name": "Dhelmise",
+    "normalizedName": "dhelmise"
+  },
+  {
+    "id": 782,
+    "slug": "jangmo-o",
+    "name": "Jangmo O",
+    "normalizedName": "jangmo o"
+  },
+  {
+    "id": 783,
+    "slug": "hakamo-o",
+    "name": "Hakamo O",
+    "normalizedName": "hakamo o"
+  },
+  {
+    "id": 784,
+    "slug": "kommo-o",
+    "name": "Kommo O",
+    "normalizedName": "kommo o"
+  },
+  {
+    "id": 785,
+    "slug": "tapu-koko",
+    "name": "Tapu Koko",
+    "normalizedName": "tapu koko"
+  },
+  {
+    "id": 786,
+    "slug": "tapu-lele",
+    "name": "Tapu Lele",
+    "normalizedName": "tapu lele"
+  },
+  {
+    "id": 787,
+    "slug": "tapu-bulu",
+    "name": "Tapu Bulu",
+    "normalizedName": "tapu bulu"
+  },
+  {
+    "id": 788,
+    "slug": "tapu-fini",
+    "name": "Tapu Fini",
+    "normalizedName": "tapu fini"
+  },
+  {
+    "id": 789,
+    "slug": "cosmog",
+    "name": "Cosmog",
+    "normalizedName": "cosmog"
+  },
+  {
+    "id": 790,
+    "slug": "cosmoem",
+    "name": "Cosmoem",
+    "normalizedName": "cosmoem"
+  },
+  {
+    "id": 791,
+    "slug": "solgaleo",
+    "name": "Solgaleo",
+    "normalizedName": "solgaleo"
+  },
+  {
+    "id": 792,
+    "slug": "lunala",
+    "name": "Lunala",
+    "normalizedName": "lunala"
+  },
+  {
+    "id": 793,
+    "slug": "nihilego",
+    "name": "Nihilego",
+    "normalizedName": "nihilego"
+  },
+  {
+    "id": 794,
+    "slug": "buzzwole",
+    "name": "Buzzwole",
+    "normalizedName": "buzzwole"
+  },
+  {
+    "id": 795,
+    "slug": "pheromosa",
+    "name": "Pheromosa",
+    "normalizedName": "pheromosa"
+  },
+  {
+    "id": 796,
+    "slug": "xurkitree",
+    "name": "Xurkitree",
+    "normalizedName": "xurkitree"
+  },
+  {
+    "id": 797,
+    "slug": "celesteela",
+    "name": "Celesteela",
+    "normalizedName": "celesteela"
+  },
+  {
+    "id": 798,
+    "slug": "kartana",
+    "name": "Kartana",
+    "normalizedName": "kartana"
+  },
+  {
+    "id": 799,
+    "slug": "guzzlord",
+    "name": "Guzzlord",
+    "normalizedName": "guzzlord"
+  },
+  {
+    "id": 800,
+    "slug": "necrozma",
+    "name": "Necrozma",
+    "normalizedName": "necrozma"
+  },
+  {
+    "id": 801,
+    "slug": "magearna",
+    "name": "Magearna",
+    "normalizedName": "magearna"
+  },
+  {
+    "id": 802,
+    "slug": "marshadow",
+    "name": "Marshadow",
+    "normalizedName": "marshadow"
+  },
+  {
+    "id": 803,
+    "slug": "poipole",
+    "name": "Poipole",
+    "normalizedName": "poipole"
+  },
+  {
+    "id": 804,
+    "slug": "naganadel",
+    "name": "Naganadel",
+    "normalizedName": "naganadel"
+  },
+  {
+    "id": 805,
+    "slug": "stakataka",
+    "name": "Stakataka",
+    "normalizedName": "stakataka"
+  },
+  {
+    "id": 806,
+    "slug": "blacephalon",
+    "name": "Blacephalon",
+    "normalizedName": "blacephalon"
+  },
+  {
+    "id": 807,
+    "slug": "zeraora",
+    "name": "Zeraora",
+    "normalizedName": "zeraora"
+  },
+  {
+    "id": 808,
+    "slug": "meltan",
+    "name": "Meltan",
+    "normalizedName": "meltan"
+  },
+  {
+    "id": 809,
+    "slug": "melmetal",
+    "name": "Melmetal",
+    "normalizedName": "melmetal"
+  },
+  {
+    "id": 810,
+    "slug": "grookey",
+    "name": "Grookey",
+    "normalizedName": "grookey"
+  },
+  {
+    "id": 811,
+    "slug": "thwackey",
+    "name": "Thwackey",
+    "normalizedName": "thwackey"
+  },
+  {
+    "id": 812,
+    "slug": "rillaboom",
+    "name": "Rillaboom",
+    "normalizedName": "rillaboom"
+  },
+  {
+    "id": 813,
+    "slug": "scorbunny",
+    "name": "Scorbunny",
+    "normalizedName": "scorbunny"
+  },
+  {
+    "id": 814,
+    "slug": "raboot",
+    "name": "Raboot",
+    "normalizedName": "raboot"
+  },
+  {
+    "id": 815,
+    "slug": "cinderace",
+    "name": "Cinderace",
+    "normalizedName": "cinderace"
+  },
+  {
+    "id": 816,
+    "slug": "sobble",
+    "name": "Sobble",
+    "normalizedName": "sobble"
+  },
+  {
+    "id": 817,
+    "slug": "drizzile",
+    "name": "Drizzile",
+    "normalizedName": "drizzile"
+  },
+  {
+    "id": 818,
+    "slug": "inteleon",
+    "name": "Inteleon",
+    "normalizedName": "inteleon"
+  },
+  {
+    "id": 819,
+    "slug": "skwovet",
+    "name": "Skwovet",
+    "normalizedName": "skwovet"
+  },
+  {
+    "id": 820,
+    "slug": "greedent",
+    "name": "Greedent",
+    "normalizedName": "greedent"
+  },
+  {
+    "id": 821,
+    "slug": "rookidee",
+    "name": "Rookidee",
+    "normalizedName": "rookidee"
+  },
+  {
+    "id": 822,
+    "slug": "corvisquire",
+    "name": "Corvisquire",
+    "normalizedName": "corvisquire"
+  },
+  {
+    "id": 823,
+    "slug": "corviknight",
+    "name": "Corviknight",
+    "normalizedName": "corviknight"
+  },
+  {
+    "id": 824,
+    "slug": "blipbug",
+    "name": "Blipbug",
+    "normalizedName": "blipbug"
+  },
+  {
+    "id": 825,
+    "slug": "dottler",
+    "name": "Dottler",
+    "normalizedName": "dottler"
+  },
+  {
+    "id": 826,
+    "slug": "orbeetle",
+    "name": "Orbeetle",
+    "normalizedName": "orbeetle"
+  },
+  {
+    "id": 827,
+    "slug": "nickit",
+    "name": "Nickit",
+    "normalizedName": "nickit"
+  },
+  {
+    "id": 828,
+    "slug": "thievul",
+    "name": "Thievul",
+    "normalizedName": "thievul"
+  },
+  {
+    "id": 829,
+    "slug": "gossifleur",
+    "name": "Gossifleur",
+    "normalizedName": "gossifleur"
+  },
+  {
+    "id": 830,
+    "slug": "eldegoss",
+    "name": "Eldegoss",
+    "normalizedName": "eldegoss"
+  },
+  {
+    "id": 831,
+    "slug": "wooloo",
+    "name": "Wooloo",
+    "normalizedName": "wooloo"
+  },
+  {
+    "id": 832,
+    "slug": "dubwool",
+    "name": "Dubwool",
+    "normalizedName": "dubwool"
+  },
+  {
+    "id": 833,
+    "slug": "chewtle",
+    "name": "Chewtle",
+    "normalizedName": "chewtle"
+  },
+  {
+    "id": 834,
+    "slug": "drednaw",
+    "name": "Drednaw",
+    "normalizedName": "drednaw"
+  },
+  {
+    "id": 835,
+    "slug": "yamper",
+    "name": "Yamper",
+    "normalizedName": "yamper"
+  },
+  {
+    "id": 836,
+    "slug": "boltund",
+    "name": "Boltund",
+    "normalizedName": "boltund"
+  },
+  {
+    "id": 837,
+    "slug": "rolycoly",
+    "name": "Rolycoly",
+    "normalizedName": "rolycoly"
+  },
+  {
+    "id": 838,
+    "slug": "carkol",
+    "name": "Carkol",
+    "normalizedName": "carkol"
+  },
+  {
+    "id": 839,
+    "slug": "coalossal",
+    "name": "Coalossal",
+    "normalizedName": "coalossal"
+  },
+  {
+    "id": 840,
+    "slug": "applin",
+    "name": "Applin",
+    "normalizedName": "applin"
+  },
+  {
+    "id": 841,
+    "slug": "flapple",
+    "name": "Flapple",
+    "normalizedName": "flapple"
+  },
+  {
+    "id": 842,
+    "slug": "appletun",
+    "name": "Appletun",
+    "normalizedName": "appletun"
+  },
+  {
+    "id": 843,
+    "slug": "silicobra",
+    "name": "Silicobra",
+    "normalizedName": "silicobra"
+  },
+  {
+    "id": 844,
+    "slug": "sandaconda",
+    "name": "Sandaconda",
+    "normalizedName": "sandaconda"
+  },
+  {
+    "id": 845,
+    "slug": "cramorant",
+    "name": "Cramorant",
+    "normalizedName": "cramorant"
+  },
+  {
+    "id": 846,
+    "slug": "arrokuda",
+    "name": "Arrokuda",
+    "normalizedName": "arrokuda"
+  },
+  {
+    "id": 847,
+    "slug": "barraskewda",
+    "name": "Barraskewda",
+    "normalizedName": "barraskewda"
+  },
+  {
+    "id": 848,
+    "slug": "toxel",
+    "name": "Toxel",
+    "normalizedName": "toxel"
+  },
+  {
+    "id": 849,
+    "slug": "toxtricity",
+    "name": "Toxtricity",
+    "normalizedName": "toxtricity"
+  },
+  {
+    "id": 850,
+    "slug": "sizzlipede",
+    "name": "Sizzlipede",
+    "normalizedName": "sizzlipede"
+  },
+  {
+    "id": 851,
+    "slug": "centiskorch",
+    "name": "Centiskorch",
+    "normalizedName": "centiskorch"
+  },
+  {
+    "id": 852,
+    "slug": "clobbopus",
+    "name": "Clobbopus",
+    "normalizedName": "clobbopus"
+  },
+  {
+    "id": 853,
+    "slug": "grapploct",
+    "name": "Grapploct",
+    "normalizedName": "grapploct"
+  },
+  {
+    "id": 854,
+    "slug": "sinistea",
+    "name": "Sinistea",
+    "normalizedName": "sinistea"
+  },
+  {
+    "id": 855,
+    "slug": "polteageist",
+    "name": "Polteageist",
+    "normalizedName": "polteageist"
+  },
+  {
+    "id": 856,
+    "slug": "hatenna",
+    "name": "Hatenna",
+    "normalizedName": "hatenna"
+  },
+  {
+    "id": 857,
+    "slug": "hattrem",
+    "name": "Hattrem",
+    "normalizedName": "hattrem"
+  },
+  {
+    "id": 858,
+    "slug": "hatterene",
+    "name": "Hatterene",
+    "normalizedName": "hatterene"
+  },
+  {
+    "id": 859,
+    "slug": "impidimp",
+    "name": "Impidimp",
+    "normalizedName": "impidimp"
+  },
+  {
+    "id": 860,
+    "slug": "morgrem",
+    "name": "Morgrem",
+    "normalizedName": "morgrem"
+  },
+  {
+    "id": 861,
+    "slug": "grimmsnarl",
+    "name": "Grimmsnarl",
+    "normalizedName": "grimmsnarl"
+  },
+  {
+    "id": 862,
+    "slug": "obstagoon",
+    "name": "Obstagoon",
+    "normalizedName": "obstagoon"
+  },
+  {
+    "id": 863,
+    "slug": "perrserker",
+    "name": "Perrserker",
+    "normalizedName": "perrserker"
+  },
+  {
+    "id": 864,
+    "slug": "cursola",
+    "name": "Cursola",
+    "normalizedName": "cursola"
+  },
+  {
+    "id": 865,
+    "slug": "sirfetchd",
+    "name": "Sirfetchd",
+    "normalizedName": "sirfetchd"
+  },
+  {
+    "id": 866,
+    "slug": "mr-rime",
+    "name": "Mr Rime",
+    "normalizedName": "mr rime"
+  },
+  {
+    "id": 867,
+    "slug": "runerigus",
+    "name": "Runerigus",
+    "normalizedName": "runerigus"
+  },
+  {
+    "id": 868,
+    "slug": "milcery",
+    "name": "Milcery",
+    "normalizedName": "milcery"
+  },
+  {
+    "id": 869,
+    "slug": "alcremie",
+    "name": "Alcremie",
+    "normalizedName": "alcremie"
+  },
+  {
+    "id": 870,
+    "slug": "falinks",
+    "name": "Falinks",
+    "normalizedName": "falinks"
+  },
+  {
+    "id": 871,
+    "slug": "pincurchin",
+    "name": "Pincurchin",
+    "normalizedName": "pincurchin"
+  },
+  {
+    "id": 872,
+    "slug": "snom",
+    "name": "Snom",
+    "normalizedName": "snom"
+  },
+  {
+    "id": 873,
+    "slug": "frosmoth",
+    "name": "Frosmoth",
+    "normalizedName": "frosmoth"
+  },
+  {
+    "id": 874,
+    "slug": "stonjourner",
+    "name": "Stonjourner",
+    "normalizedName": "stonjourner"
+  },
+  {
+    "id": 875,
+    "slug": "eiscue",
+    "name": "Eiscue",
+    "normalizedName": "eiscue"
+  },
+  {
+    "id": 876,
+    "slug": "indeedee",
+    "name": "Indeedee",
+    "normalizedName": "indeedee"
+  },
+  {
+    "id": 877,
+    "slug": "morpeko",
+    "name": "Morpeko",
+    "normalizedName": "morpeko"
+  },
+  {
+    "id": 878,
+    "slug": "cufant",
+    "name": "Cufant",
+    "normalizedName": "cufant"
+  },
+  {
+    "id": 879,
+    "slug": "copperajah",
+    "name": "Copperajah",
+    "normalizedName": "copperajah"
+  },
+  {
+    "id": 880,
+    "slug": "dracozolt",
+    "name": "Dracozolt",
+    "normalizedName": "dracozolt"
+  },
+  {
+    "id": 881,
+    "slug": "arctozolt",
+    "name": "Arctozolt",
+    "normalizedName": "arctozolt"
+  },
+  {
+    "id": 882,
+    "slug": "dracovish",
+    "name": "Dracovish",
+    "normalizedName": "dracovish"
+  },
+  {
+    "id": 883,
+    "slug": "arctovish",
+    "name": "Arctovish",
+    "normalizedName": "arctovish"
+  },
+  {
+    "id": 884,
+    "slug": "duraludon",
+    "name": "Duraludon",
+    "normalizedName": "duraludon"
+  },
+  {
+    "id": 885,
+    "slug": "dreepy",
+    "name": "Dreepy",
+    "normalizedName": "dreepy"
+  },
+  {
+    "id": 886,
+    "slug": "drakloak",
+    "name": "Drakloak",
+    "normalizedName": "drakloak"
+  },
+  {
+    "id": 887,
+    "slug": "dragapult",
+    "name": "Dragapult",
+    "normalizedName": "dragapult"
+  },
+  {
+    "id": 888,
+    "slug": "zacian",
+    "name": "Zacian",
+    "normalizedName": "zacian"
+  },
+  {
+    "id": 889,
+    "slug": "zamazenta",
+    "name": "Zamazenta",
+    "normalizedName": "zamazenta"
+  },
+  {
+    "id": 890,
+    "slug": "eternatus",
+    "name": "Eternatus",
+    "normalizedName": "eternatus"
+  },
+  {
+    "id": 891,
+    "slug": "kubfu",
+    "name": "Kubfu",
+    "normalizedName": "kubfu"
+  },
+  {
+    "id": 892,
+    "slug": "urshifu",
+    "name": "Urshifu",
+    "normalizedName": "urshifu"
+  },
+  {
+    "id": 893,
+    "slug": "zarude",
+    "name": "Zarude",
+    "normalizedName": "zarude"
+  },
+  {
+    "id": 894,
+    "slug": "regieleki",
+    "name": "Regieleki",
+    "normalizedName": "regieleki"
+  },
+  {
+    "id": 895,
+    "slug": "regidrago",
+    "name": "Regidrago",
+    "normalizedName": "regidrago"
+  },
+  {
+    "id": 896,
+    "slug": "glastrier",
+    "name": "Glastrier",
+    "normalizedName": "glastrier"
+  },
+  {
+    "id": 897,
+    "slug": "spectrier",
+    "name": "Spectrier",
+    "normalizedName": "spectrier"
+  },
+  {
+    "id": 898,
+    "slug": "calyrex",
+    "name": "Calyrex",
+    "normalizedName": "calyrex"
+  },
+  {
+    "id": 899,
+    "slug": "wyrdeer",
+    "name": "Wyrdeer",
+    "normalizedName": "wyrdeer"
+  },
+  {
+    "id": 900,
+    "slug": "kleavor",
+    "name": "Kleavor",
+    "normalizedName": "kleavor"
+  },
+  {
+    "id": 901,
+    "slug": "ursaluna",
+    "name": "Ursaluna",
+    "normalizedName": "ursaluna"
+  },
+  {
+    "id": 902,
+    "slug": "basculegion",
+    "name": "Basculegion",
+    "normalizedName": "basculegion"
+  },
+  {
+    "id": 903,
+    "slug": "sneasler",
+    "name": "Sneasler",
+    "normalizedName": "sneasler"
+  },
+  {
+    "id": 904,
+    "slug": "overqwil",
+    "name": "Overqwil",
+    "normalizedName": "overqwil"
+  },
+  {
+    "id": 905,
+    "slug": "enamorus",
+    "name": "Enamorus",
+    "normalizedName": "enamorus"
+  },
+  {
+    "id": 906,
+    "slug": "sprigatito",
+    "name": "Sprigatito",
+    "normalizedName": "sprigatito"
+  },
+  {
+    "id": 907,
+    "slug": "floragato",
+    "name": "Floragato",
+    "normalizedName": "floragato"
+  },
+  {
+    "id": 908,
+    "slug": "meowscarada",
+    "name": "Meowscarada",
+    "normalizedName": "meowscarada"
+  },
+  {
+    "id": 909,
+    "slug": "fuecoco",
+    "name": "Fuecoco",
+    "normalizedName": "fuecoco"
+  },
+  {
+    "id": 910,
+    "slug": "crocalor",
+    "name": "Crocalor",
+    "normalizedName": "crocalor"
+  },
+  {
+    "id": 911,
+    "slug": "skeledirge",
+    "name": "Skeledirge",
+    "normalizedName": "skeledirge"
+  },
+  {
+    "id": 912,
+    "slug": "quaxly",
+    "name": "Quaxly",
+    "normalizedName": "quaxly"
+  },
+  {
+    "id": 913,
+    "slug": "quaxwell",
+    "name": "Quaxwell",
+    "normalizedName": "quaxwell"
+  },
+  {
+    "id": 914,
+    "slug": "quaquaval",
+    "name": "Quaquaval",
+    "normalizedName": "quaquaval"
+  },
+  {
+    "id": 915,
+    "slug": "lechonk",
+    "name": "Lechonk",
+    "normalizedName": "lechonk"
+  },
+  {
+    "id": 916,
+    "slug": "oinkologne",
+    "name": "Oinkologne",
+    "normalizedName": "oinkologne"
+  },
+  {
+    "id": 917,
+    "slug": "tarountula",
+    "name": "Tarountula",
+    "normalizedName": "tarountula"
+  },
+  {
+    "id": 918,
+    "slug": "spidops",
+    "name": "Spidops",
+    "normalizedName": "spidops"
+  },
+  {
+    "id": 919,
+    "slug": "nymble",
+    "name": "Nymble",
+    "normalizedName": "nymble"
+  },
+  {
+    "id": 920,
+    "slug": "lokix",
+    "name": "Lokix",
+    "normalizedName": "lokix"
+  },
+  {
+    "id": 921,
+    "slug": "pawmi",
+    "name": "Pawmi",
+    "normalizedName": "pawmi"
+  },
+  {
+    "id": 922,
+    "slug": "pawmo",
+    "name": "Pawmo",
+    "normalizedName": "pawmo"
+  },
+  {
+    "id": 923,
+    "slug": "pawmot",
+    "name": "Pawmot",
+    "normalizedName": "pawmot"
+  },
+  {
+    "id": 924,
+    "slug": "tandemaus",
+    "name": "Tandemaus",
+    "normalizedName": "tandemaus"
+  },
+  {
+    "id": 925,
+    "slug": "maushold",
+    "name": "Maushold",
+    "normalizedName": "maushold"
+  },
+  {
+    "id": 926,
+    "slug": "fidough",
+    "name": "Fidough",
+    "normalizedName": "fidough"
+  },
+  {
+    "id": 927,
+    "slug": "dachsbun",
+    "name": "Dachsbun",
+    "normalizedName": "dachsbun"
+  },
+  {
+    "id": 928,
+    "slug": "smoliv",
+    "name": "Smoliv",
+    "normalizedName": "smoliv"
+  },
+  {
+    "id": 929,
+    "slug": "dolliv",
+    "name": "Dolliv",
+    "normalizedName": "dolliv"
+  },
+  {
+    "id": 930,
+    "slug": "arboliva",
+    "name": "Arboliva",
+    "normalizedName": "arboliva"
+  },
+  {
+    "id": 931,
+    "slug": "squawkabilly",
+    "name": "Squawkabilly",
+    "normalizedName": "squawkabilly"
+  },
+  {
+    "id": 932,
+    "slug": "nacli",
+    "name": "Nacli",
+    "normalizedName": "nacli"
+  },
+  {
+    "id": 933,
+    "slug": "naclstack",
+    "name": "Naclstack",
+    "normalizedName": "naclstack"
+  },
+  {
+    "id": 934,
+    "slug": "garganacl",
+    "name": "Garganacl",
+    "normalizedName": "garganacl"
+  },
+  {
+    "id": 935,
+    "slug": "charcadet",
+    "name": "Charcadet",
+    "normalizedName": "charcadet"
+  },
+  {
+    "id": 936,
+    "slug": "armarouge",
+    "name": "Armarouge",
+    "normalizedName": "armarouge"
+  },
+  {
+    "id": 937,
+    "slug": "ceruledge",
+    "name": "Ceruledge",
+    "normalizedName": "ceruledge"
+  },
+  {
+    "id": 938,
+    "slug": "tadbulb",
+    "name": "Tadbulb",
+    "normalizedName": "tadbulb"
+  },
+  {
+    "id": 939,
+    "slug": "bellibolt",
+    "name": "Bellibolt",
+    "normalizedName": "bellibolt"
+  },
+  {
+    "id": 940,
+    "slug": "wattrel",
+    "name": "Wattrel",
+    "normalizedName": "wattrel"
+  },
+  {
+    "id": 941,
+    "slug": "kilowattrel",
+    "name": "Kilowattrel",
+    "normalizedName": "kilowattrel"
+  },
+  {
+    "id": 942,
+    "slug": "maschiff",
+    "name": "Maschiff",
+    "normalizedName": "maschiff"
+  },
+  {
+    "id": 943,
+    "slug": "mabosstiff",
+    "name": "Mabosstiff",
+    "normalizedName": "mabosstiff"
+  },
+  {
+    "id": 944,
+    "slug": "shroodle",
+    "name": "Shroodle",
+    "normalizedName": "shroodle"
+  },
+  {
+    "id": 945,
+    "slug": "grafaiai",
+    "name": "Grafaiai",
+    "normalizedName": "grafaiai"
+  },
+  {
+    "id": 946,
+    "slug": "bramblin",
+    "name": "Bramblin",
+    "normalizedName": "bramblin"
+  },
+  {
+    "id": 947,
+    "slug": "brambleghast",
+    "name": "Brambleghast",
+    "normalizedName": "brambleghast"
+  },
+  {
+    "id": 948,
+    "slug": "toedscool",
+    "name": "Toedscool",
+    "normalizedName": "toedscool"
+  },
+  {
+    "id": 949,
+    "slug": "toedscruel",
+    "name": "Toedscruel",
+    "normalizedName": "toedscruel"
+  },
+  {
+    "id": 950,
+    "slug": "klawf",
+    "name": "Klawf",
+    "normalizedName": "klawf"
+  },
+  {
+    "id": 951,
+    "slug": "capsakid",
+    "name": "Capsakid",
+    "normalizedName": "capsakid"
+  },
+  {
+    "id": 952,
+    "slug": "scovillain",
+    "name": "Scovillain",
+    "normalizedName": "scovillain"
+  },
+  {
+    "id": 953,
+    "slug": "rellor",
+    "name": "Rellor",
+    "normalizedName": "rellor"
+  },
+  {
+    "id": 954,
+    "slug": "rabsca",
+    "name": "Rabsca",
+    "normalizedName": "rabsca"
+  },
+  {
+    "id": 955,
+    "slug": "flittle",
+    "name": "Flittle",
+    "normalizedName": "flittle"
+  },
+  {
+    "id": 956,
+    "slug": "espathra",
+    "name": "Espathra",
+    "normalizedName": "espathra"
+  },
+  {
+    "id": 957,
+    "slug": "tinkatink",
+    "name": "Tinkatink",
+    "normalizedName": "tinkatink"
+  },
+  {
+    "id": 958,
+    "slug": "tinkatuff",
+    "name": "Tinkatuff",
+    "normalizedName": "tinkatuff"
+  },
+  {
+    "id": 959,
+    "slug": "tinkaton",
+    "name": "Tinkaton",
+    "normalizedName": "tinkaton"
+  },
+  {
+    "id": 960,
+    "slug": "wiglett",
+    "name": "Wiglett",
+    "normalizedName": "wiglett"
+  },
+  {
+    "id": 961,
+    "slug": "wugtrio",
+    "name": "Wugtrio",
+    "normalizedName": "wugtrio"
+  },
+  {
+    "id": 962,
+    "slug": "bombirdier",
+    "name": "Bombirdier",
+    "normalizedName": "bombirdier"
+  },
+  {
+    "id": 963,
+    "slug": "finizen",
+    "name": "Finizen",
+    "normalizedName": "finizen"
+  },
+  {
+    "id": 964,
+    "slug": "palafin",
+    "name": "Palafin",
+    "normalizedName": "palafin"
+  },
+  {
+    "id": 965,
+    "slug": "varoom",
+    "name": "Varoom",
+    "normalizedName": "varoom"
+  },
+  {
+    "id": 966,
+    "slug": "revavroom",
+    "name": "Revavroom",
+    "normalizedName": "revavroom"
+  },
+  {
+    "id": 967,
+    "slug": "cyclizar",
+    "name": "Cyclizar",
+    "normalizedName": "cyclizar"
+  },
+  {
+    "id": 968,
+    "slug": "orthworm",
+    "name": "Orthworm",
+    "normalizedName": "orthworm"
+  },
+  {
+    "id": 969,
+    "slug": "glimmet",
+    "name": "Glimmet",
+    "normalizedName": "glimmet"
+  },
+  {
+    "id": 970,
+    "slug": "glimmora",
+    "name": "Glimmora",
+    "normalizedName": "glimmora"
+  },
+  {
+    "id": 971,
+    "slug": "greavard",
+    "name": "Greavard",
+    "normalizedName": "greavard"
+  },
+  {
+    "id": 972,
+    "slug": "houndstone",
+    "name": "Houndstone",
+    "normalizedName": "houndstone"
+  },
+  {
+    "id": 973,
+    "slug": "flamigo",
+    "name": "Flamigo",
+    "normalizedName": "flamigo"
+  },
+  {
+    "id": 974,
+    "slug": "cetoddle",
+    "name": "Cetoddle",
+    "normalizedName": "cetoddle"
+  },
+  {
+    "id": 975,
+    "slug": "cetitan",
+    "name": "Cetitan",
+    "normalizedName": "cetitan"
+  },
+  {
+    "id": 976,
+    "slug": "veluza",
+    "name": "Veluza",
+    "normalizedName": "veluza"
+  },
+  {
+    "id": 977,
+    "slug": "dondozo",
+    "name": "Dondozo",
+    "normalizedName": "dondozo"
+  },
+  {
+    "id": 978,
+    "slug": "tatsugiri",
+    "name": "Tatsugiri",
+    "normalizedName": "tatsugiri"
+  },
+  {
+    "id": 979,
+    "slug": "annihilape",
+    "name": "Annihilape",
+    "normalizedName": "annihilape"
+  },
+  {
+    "id": 980,
+    "slug": "clodsire",
+    "name": "Clodsire",
+    "normalizedName": "clodsire"
+  },
+  {
+    "id": 981,
+    "slug": "farigiraf",
+    "name": "Farigiraf",
+    "normalizedName": "farigiraf"
+  },
+  {
+    "id": 982,
+    "slug": "dudunsparce",
+    "name": "Dudunsparce",
+    "normalizedName": "dudunsparce"
+  },
+  {
+    "id": 983,
+    "slug": "kingambit",
+    "name": "Kingambit",
+    "normalizedName": "kingambit"
+  },
+  {
+    "id": 984,
+    "slug": "great-tusk",
+    "name": "Great Tusk",
+    "normalizedName": "great tusk"
+  },
+  {
+    "id": 985,
+    "slug": "scream-tail",
+    "name": "Scream Tail",
+    "normalizedName": "scream tail"
+  },
+  {
+    "id": 986,
+    "slug": "brute-bonnet",
+    "name": "Brute Bonnet",
+    "normalizedName": "brute bonnet"
+  },
+  {
+    "id": 987,
+    "slug": "flutter-mane",
+    "name": "Flutter Mane",
+    "normalizedName": "flutter mane"
+  },
+  {
+    "id": 988,
+    "slug": "slither-wing",
+    "name": "Slither Wing",
+    "normalizedName": "slither wing"
+  },
+  {
+    "id": 989,
+    "slug": "sandy-shocks",
+    "name": "Sandy Shocks",
+    "normalizedName": "sandy shocks"
+  },
+  {
+    "id": 990,
+    "slug": "iron-treads",
+    "name": "Iron Treads",
+    "normalizedName": "iron treads"
+  },
+  {
+    "id": 991,
+    "slug": "iron-bundle",
+    "name": "Iron Bundle",
+    "normalizedName": "iron bundle"
+  },
+  {
+    "id": 992,
+    "slug": "iron-hands",
+    "name": "Iron Hands",
+    "normalizedName": "iron hands"
+  },
+  {
+    "id": 993,
+    "slug": "iron-jugulis",
+    "name": "Iron Jugulis",
+    "normalizedName": "iron jugulis"
+  },
+  {
+    "id": 994,
+    "slug": "iron-moth",
+    "name": "Iron Moth",
+    "normalizedName": "iron moth"
+  },
+  {
+    "id": 995,
+    "slug": "iron-thorns",
+    "name": "Iron Thorns",
+    "normalizedName": "iron thorns"
+  },
+  {
+    "id": 996,
+    "slug": "frigibax",
+    "name": "Frigibax",
+    "normalizedName": "frigibax"
+  },
+  {
+    "id": 997,
+    "slug": "arctibax",
+    "name": "Arctibax",
+    "normalizedName": "arctibax"
+  },
+  {
+    "id": 998,
+    "slug": "baxcalibur",
+    "name": "Baxcalibur",
+    "normalizedName": "baxcalibur"
+  },
+  {
+    "id": 999,
+    "slug": "gimmighoul",
+    "name": "Gimmighoul",
+    "normalizedName": "gimmighoul"
+  },
+  {
+    "id": 1000,
+    "slug": "gholdengo",
+    "name": "Gholdengo",
+    "normalizedName": "gholdengo"
+  },
+  {
+    "id": 1001,
+    "slug": "wo-chien",
+    "name": "Wo Chien",
+    "normalizedName": "wo chien"
+  },
+  {
+    "id": 1002,
+    "slug": "chien-pao",
+    "name": "Chien Pao",
+    "normalizedName": "chien pao"
+  },
+  {
+    "id": 1003,
+    "slug": "ting-lu",
+    "name": "Ting Lu",
+    "normalizedName": "ting lu"
+  },
+  {
+    "id": 1004,
+    "slug": "chi-yu",
+    "name": "Chi Yu",
+    "normalizedName": "chi yu"
+  },
+  {
+    "id": 1005,
+    "slug": "roaring-moon",
+    "name": "Roaring Moon",
+    "normalizedName": "roaring moon"
+  },
+  {
+    "id": 1006,
+    "slug": "iron-valiant",
+    "name": "Iron Valiant",
+    "normalizedName": "iron valiant"
+  },
+  {
+    "id": 1007,
+    "slug": "koraidon",
+    "name": "Koraidon",
+    "normalizedName": "koraidon"
+  },
+  {
+    "id": 1008,
+    "slug": "miraidon",
+    "name": "Miraidon",
+    "normalizedName": "miraidon"
+  },
+  {
+    "id": 1009,
+    "slug": "walking-wake",
+    "name": "Walking Wake",
+    "normalizedName": "walking wake"
+  },
+  {
+    "id": 1010,
+    "slug": "iron-leaves",
+    "name": "Iron Leaves",
+    "normalizedName": "iron leaves"
+  },
+  {
+    "id": 1011,
+    "slug": "dipplin",
+    "name": "Dipplin",
+    "normalizedName": "dipplin"
+  },
+  {
+    "id": 1012,
+    "slug": "poltchageist",
+    "name": "Poltchageist",
+    "normalizedName": "poltchageist"
+  },
+  {
+    "id": 1013,
+    "slug": "sinistcha",
+    "name": "Sinistcha",
+    "normalizedName": "sinistcha"
+  },
+  {
+    "id": 1014,
+    "slug": "okidogi",
+    "name": "Okidogi",
+    "normalizedName": "okidogi"
+  },
+  {
+    "id": 1015,
+    "slug": "munkidori",
+    "name": "Munkidori",
+    "normalizedName": "munkidori"
+  },
+  {
+    "id": 1016,
+    "slug": "fezandipiti",
+    "name": "Fezandipiti",
+    "normalizedName": "fezandipiti"
+  },
+  {
+    "id": 1017,
+    "slug": "ogerpon",
+    "name": "Ogerpon",
+    "normalizedName": "ogerpon"
+  },
+  {
+    "id": 1018,
+    "slug": "archaludon",
+    "name": "Archaludon",
+    "normalizedName": "archaludon"
+  },
+  {
+    "id": 1019,
+    "slug": "hydrapple",
+    "name": "Hydrapple",
+    "normalizedName": "hydrapple"
+  },
+  {
+    "id": 1020,
+    "slug": "gouging-fire",
+    "name": "Gouging Fire",
+    "normalizedName": "gouging fire"
+  },
+  {
+    "id": 1021,
+    "slug": "raging-bolt",
+    "name": "Raging Bolt",
+    "normalizedName": "raging bolt"
+  },
+  {
+    "id": 1022,
+    "slug": "iron-boulder",
+    "name": "Iron Boulder",
+    "normalizedName": "iron boulder"
+  },
+  {
+    "id": 1023,
+    "slug": "iron-crown",
+    "name": "Iron Crown",
+    "normalizedName": "iron crown"
+  },
+  {
+    "id": 1024,
+    "slug": "terapagos",
+    "name": "Terapagos",
+    "normalizedName": "terapagos"
+  },
+  {
+    "id": 1025,
+    "slug": "pecharunt",
+    "name": "Pecharunt",
+    "normalizedName": "pecharunt"
+  }
+]

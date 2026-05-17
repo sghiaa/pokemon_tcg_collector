@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV3-014",
+  "illustrator": "0313",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3/014",
+  "localId": "014",
+  "name": "ロコン",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 108,
+      "total": 141
+    },
+    "id": "SV3",
+    "name": "黒炎の支配者"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    37
+  ],
+  "hp": 60,
+  "types": [
+    "Fire"
+  ],
+  "description": "６本の しっぽは 育つごとに 毛並みが 良くなり 美しくなる。 抱きしめると ほんのり 温かい。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "かえん",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire"
+      ],
+      "name": "あやしいひかり",
+      "effect": "相手のバトルポケモンをこんらんにする。",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.644Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 723932,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.07,
+      "avg1": 0.15,
+      "avg7": 0.09,
+      "avg30": 0.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

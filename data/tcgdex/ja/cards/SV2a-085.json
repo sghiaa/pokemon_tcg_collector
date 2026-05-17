@@ -1,0 +1,96 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-085",
+  "illustrator": "Anesaki Dynamic",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/085",
+  "localId": "085",
+  "name": "ドードリオ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    85
+  ],
+  "hp": 100,
+  "types": [
+    "Colorless"
+  ],
+  "description": "めったに 見つからない 珍種。 ３つの 頭は 喜び 悲しみ 怒りの 感情を 表す。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ばくそうドロー",
+      "effect": "自分の番に1回使える。このポケモンにダメカンを1個のせる。その後、自分の山札を1枚引く。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "いかりのくちばし",
+      "effect": "このポケモンにのっているダメカンの数×30ダメージ追加。",
+      "damage": "10+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719527,
+      "avg": 0.19,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.09,
+      "avg7": 0.29,
+      "avg30": 0.35,
+      "avg-holo": 0.88,
+      "low-holo": 0.02,
+      "trend-holo": 0.77,
+      "avg1-holo": 3.33,
+      "avg7-holo": 1.28,
+      "avg30-holo": 1.43
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-072",
+  "localId": "072",
+  "name": "コガの同上",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    132
+  ],
+  "hp": 40,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "巨大な成長",
+      "effect": "コインをひっくり返します。ヘッドの場合、KogaのDittoの最大HPは80になり、KogaのDittoのポンド攻撃のベースダメージは10ではなく30です（KogaのDittoがこの効果を終了します。）"
+    },
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ポンド",
+      "damage": 10
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.198Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-158",
+  "illustrator": "Kouki Saitou",
+  "localId": "158",
+  "name": "トルネロス",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    641
+  ],
+  "hp": 120,
+  "types": [
+    "Colorless"
+  ],
+  "description": "雲のような エネルギー体に 下半身が 包まれている。 時速３００キロで 空を 飛ぶ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "かぜをまとう",
+      "effect": "自分の手札から基本エネルギーを1枚選び、このポケモンにつける。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ぼうふう",
+      "effect": "このポケモンについている基本エネルギーを1個選び、ベンチポケモンにつけ替える。",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "x2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829517,
+      "avg": 2.18,
+      "low": 0.98,
+      "trend": 2.28,
+      "avg1": 1.5,
+      "avg7": 2.14,
+      "avg30": 2.2,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

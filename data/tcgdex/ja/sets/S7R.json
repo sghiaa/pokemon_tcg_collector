@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 67,
+    "reverse": 0,
+    "total": 67
+  },
+  "cards": [],
+  "id": "S7R",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "蒼空ストリーム",
+  "releaseDate": "2021-07-09",
+  "serie": {
+    "id": "S",
+    "name": "剣と盾"
+  }
+}

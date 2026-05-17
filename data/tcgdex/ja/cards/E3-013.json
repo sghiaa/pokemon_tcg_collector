@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "E3-013",
+  "localId": "013",
+  "name": "exeggutor",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 87,
+      "total": 90
+    },
+    "id": "E3",
+    "name": "海からの風"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    103
+  ],
+  "hp": 80,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "スーパーエッグスロシオン",
+      "effect": "ポケモンの任意の数に接続されたエネルギーカードを任意の数に捨てます。この方法で破棄されたエネルギーカードの数に等しい数のコインをひっくり返します。この攻撃は、ヘッド数の40回のダメージ倍になります。"
+    },
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "ショットと呼ばれます",
+      "effect": "対戦相手のベンチポケモンを1つ選択します。この攻撃は、exeggutorに取り付けられた草のエネルギーの量を10回ダメージします。 （ベンチポケモンに衰弱や抵抗を適用しないでください。）"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.587Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

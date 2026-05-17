@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV5K-011",
+  "illustrator": "Krgc",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5K/011",
+  "localId": "011",
+  "name": "マルヤクデ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 71
+    },
+    "id": "SV5K",
+    "name": "ワイルドフォース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    851
+  ],
+  "hp": 140,
+  "types": [
+    "Fire"
+  ],
+  "description": "発熱時の 体温は およそ ８００度。 体を 鞭のように しならせて 跳びかかってくるぞ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "こがす",
+      "effect": "相手のバトルポケモンをやけどにする。"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire"
+      ],
+      "name": "くろこげブレス",
+      "effect": "相手のバトルポケモンがやけどでないなら、このワザは失敗。",
+      "damage": 180
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.457Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV3-011",
+  "illustrator": "kodama",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3/011",
+  "localId": "011",
+  "name": "スコヴィラン",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 108,
+      "total": 141
+    },
+    "id": "SV3",
+    "name": "黒炎の支配者"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    952
+  ],
+  "hp": 110,
+  "types": [
+    "Grass"
+  ],
+  "description": "レッドヘッドは 辛み成分を 炎エネルギーに 変え 激辛の 火炎放射を まき散らす。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ダブルタイプ",
+      "effect": "このポケモンは、場にいるかぎりとの2つのタイプになる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スパイシーヘッド",
+      "effect": "このワザのダメージは抵抗力を計算しない。",
+      "damage": 110
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.644Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

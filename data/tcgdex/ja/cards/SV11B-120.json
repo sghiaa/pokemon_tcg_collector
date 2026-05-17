@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-120",
+  "illustrator": "Anesaki Dynamic",
+  "localId": "120",
+  "name": "ボルトロス",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    642
+  ],
+  "hp": 120,
+  "types": [
+    "Lightning"
+  ],
+  "description": "ボルトロスが 通り過ぎた 土地には 雷の 落ちた 無数の 跡が 焼け焦げとなって 残っている。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "じゅうでん",
+      "effect": "自分の山札から「基本エネルギー」を1枚選び、このポケモンにつける。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ディザスターボルト",
+      "effect": "このポケモンについているエネルギーを1個選び、トラッシュする。",
+      "damage": 110
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829364,
+      "avg": 2.37,
+      "low": 0.85,
+      "trend": 2.75,
+      "avg1": 3.6,
+      "avg7": 2.76,
+      "avg30": 2.48,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

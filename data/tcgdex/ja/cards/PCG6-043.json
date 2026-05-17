@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "PCG6-043",
+  "localId": "043",
+  "name": "レイカザ（デルタ種）",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG6",
+    "name": "ホロンの研究塔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    384.1
+  ],
+  "hp": 90,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "デルタガード",
+      "effect": "Rayquazaにホロンエネルギーカードが付いている限り、Rayquazaの稲妻攻撃の効果を無視してください。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "パワーブロー",
+      "effect": "Rayquazaに取り付けられたエネルギーの量を10回損傷します。"
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Metal",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "稲妻",
+      "effect": "Rayquazaに7つのダメージカウンターを入れます。",
+      "damage": 70
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.315Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

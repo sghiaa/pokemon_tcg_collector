@@ -1,0 +1,61 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-035",
+  "localId": "035",
+  "name": "ブレインのモルトレス",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    146
+  ],
+  "hp": 90,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Fire",
+        "Fire",
+        "Fire"
+      ],
+      "name": "フェニックスの炎",
+      "effect": "コインをひっくり返します。尾の場合、シャッフルブレインのモルト、およびすべてのカードがデッキに取り付けられています（ダメージを与えた後）。",
+      "damage": 90
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

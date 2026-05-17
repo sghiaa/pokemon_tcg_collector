@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "SV9a-036",
+  "illustrator": "Narumi Sato",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9a/036",
+  "localId": "036",
+  "name": "ヒビキのピチュー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "SV9a",
+    "name": "熱風のアリーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    172
+  ],
+  "hp": 30,
+  "types": [
+    "Lightning"
+  ],
+  "description": "電気を 溜めこむのが 下手。 なんらかの ショックを 受けると すぐに 放電 してしまう。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "name": "ビリリドロー",
+      "effect": "自分の山札を1枚引く。",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 0,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.752Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

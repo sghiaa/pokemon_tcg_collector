@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-075",
+  "illustrator": "Dsuke",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/075",
+  "localId": "075",
+  "name": "ボスゴドラ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    306
+  ],
+  "hp": 180,
+  "types": [
+    "Metal"
+  ],
+  "description": "ぶ厚い 鉄板を 貫くほどの 鋭い ツノを 体当たりとともに くらわせて 敵を しとめる。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Metal"
+      ],
+      "name": "アングリースラム",
+      "effect": "自分の場のダメカンがのっているポケモンの数×50ダメージ。",
+      "damage": "50×"
+    },
+    {
+      "cost": [
+        "Metal",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ガードクロー",
+      "effect": "次の相手の番、このポケモンが受けるワザのダメージは「-50」される。",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

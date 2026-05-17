@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-141",
+  "illustrator": "Souichirou Gunjima",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/141",
+  "localId": "141",
+  "name": "カブトプス",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    141
+  ],
+  "hp": 160,
+  "types": [
+    "Fighting"
+  ],
+  "description": "絶滅の 理由は 不明。 暖かい 海に 暮らしていた 凶暴な 古代のポケモン。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "たいこのことわり",
+      "effect": "このポケモンがいるかぎり、相手のバトルポケモンの弱点は「×4」としてダメージ計算をする。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ドレインスラッシュ",
+      "effect": "このポケモンのHPを「30」回復する。",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719594,
+      "avg": 0.17,
+      "low": 0.02,
+      "trend": 0.22,
+      "avg1": 0.13,
+      "avg7": 0.19,
+      "avg30": 0.2,
+      "avg-holo": 2.91,
+      "low-holo": 0.03,
+      "trend-holo": 2.05,
+      "avg1-holo": 1.17,
+      "avg7-holo": 1.09,
+      "avg30-holo": 1.97
+    },
+    "tcgplayer": null
+  }
+}

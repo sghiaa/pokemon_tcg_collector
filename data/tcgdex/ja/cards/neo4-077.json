@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-077",
+  "localId": "077",
+  "name": "軽いマチャンプ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    68
+  ],
+  "hp": 100,
+  "types": [
+    "Fighting"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "タグチーム",
+      "effect": "手から軽いマチャンプをプレイしたら、ベンチにある場合は、アクティブなポクモンから3つのダメージカウンターを削除します。それよりもダメージカウンターが少ない場合は、それらすべてを削除します。次に、アクティブなポクモンでライトマチャンプを切り替えます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Fighting"
+      ],
+      "name": "ビートダウン",
+      "effect": "防御するポケモンがその名前が暗い場合、または暗闇のポケモンである場合は、コインをひっくり返します。頭の場合、この攻撃は50ではなく100のダメージを与えます。",
+      "damage": 50
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

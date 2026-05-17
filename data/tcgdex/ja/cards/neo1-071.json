@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "neo1-071",
+  "localId": "071",
+  "name": "togetic",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "neo1",
+    "name": "金、銀、新世界へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo1/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    176
+  ],
+  "hp": 60,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "スーパーメトロノーム",
+      "effect": "コインをひっくり返します。頭の場合は、対戦相手のポケモンの1匹の攻撃を選択します。スーパーメトロノームは、エネルギーコストを除いてその攻撃をコピーします。 （その攻撃を使用するには、他のことをしなければなりません。）（防御ポケモンがどんなタイプであっても、Togeticのタイプはまだ無色です。）Togeticはその攻撃を実行します。 （Togeticは、攻撃を行うために必要な適切な数のタイプのエネルギーが付着していなくても、その攻撃を行うことができます。）"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "飛ぶ",
+      "effect": "コインをひっくり返します。ヘッドの場合、対戦相手の次のターン中に、ダメージを含む攻撃のすべての影響を防止します。尾の場合、この攻撃は何もしません（ダメージさえありません）。",
+      "damage": 30
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.024Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

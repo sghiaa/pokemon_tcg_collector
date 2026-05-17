@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG1-040",
+  "localId": "040",
+  "name": "電極",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 102
+    },
+    "id": "PMCG1",
+    "name": "拡張パック"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    101
+  ],
+  "hp": 80,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "バツァップ",
+      "effect": "ターン中に一度、このポクモンをノックアウトし、特別なエネルギーカードとして他のポクモンの1つにそれを取り付けることができます。このカードはポクモンに取り付けられていますが、あらゆる種類のエネルギーを提供しますが、一度に2つのエネルギーしか提供しません。このポクモンが眠っている、混乱し、麻痺している場合、このポクモンの力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Lightning",
+        "Lightning"
+      ],
+      "name": "サンダージョルト",
+      "effect": "コインをひっくり返します。尾の場合、このポケモンはそれ自体に10ダメージを与えます。",
+      "damage": 50
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.389Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

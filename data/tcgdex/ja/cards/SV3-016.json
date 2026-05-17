@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV3-016",
+  "illustrator": "toriyufu",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3/016",
+  "localId": "016",
+  "name": "エンテイ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 108,
+      "total": 141
+    },
+    "id": "SV3",
+    "name": "黒炎の支配者"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    244
+  ],
+  "hp": 130,
+  "types": [
+    "Fire"
+  ],
+  "description": "エンテイが ほえると 世界の どこかの 火山が 噴火すると 言われている。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "プレッシャー",
+      "effect": "このポケモンがバトル場にいるかぎり、相手のバトルポケモンが使うワザのダメージは「-20」される。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ブレイズボール",
+      "effect": "このポケモンについているエネルギーの数×20ダメージ追加。",
+      "damage": "60+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.644Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 723934,
+      "avg": 0.09,
+      "low": 0.02,
+      "trend": 0.14,
+      "avg1": 0.02,
+      "avg7": 0.16,
+      "avg30": 0.13,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,533 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 16,
+    "normal": 86,
+    "official": 102,
+    "reverse": 0,
+    "total": 102
+  },
+  "cards": [
+    {
+      "id": "PMCG1-001",
+      "localId": "001",
+      "name": "ブルバサウルス"
+    },
+    {
+      "id": "PMCG1-002",
+      "localId": "002",
+      "name": "キャタピー"
+    },
+    {
+      "id": "PMCG1-003",
+      "localId": "003",
+      "name": "メタポッド"
+    },
+    {
+      "id": "PMCG1-004",
+      "localId": "004",
+      "name": "雑草"
+    },
+    {
+      "id": "PMCG1-005",
+      "localId": "005",
+      "name": "ニドランm"
+    },
+    {
+      "id": "PMCG1-006",
+      "localId": "006",
+      "name": "Koffing"
+    },
+    {
+      "id": "PMCG1-007",
+      "localId": "007",
+      "name": "タンゲラ"
+    },
+    {
+      "id": "PMCG1-008",
+      "localId": "008",
+      "name": "アイビサウルス"
+    },
+    {
+      "id": "PMCG1-009",
+      "localId": "009",
+      "name": "カクナ"
+    },
+    {
+      "id": "PMCG1-010",
+      "localId": "010",
+      "name": "ニドリーノ"
+    },
+    {
+      "id": "PMCG1-011",
+      "localId": "011",
+      "name": "金星"
+    },
+    {
+      "id": "PMCG1-012",
+      "localId": "012",
+      "name": "beedrill"
+    },
+    {
+      "id": "PMCG1-013",
+      "localId": "013",
+      "name": "ニドキング"
+    },
+    {
+      "id": "PMCG1-014",
+      "localId": "014",
+      "name": "チャーマンダー"
+    },
+    {
+      "id": "PMCG1-015",
+      "localId": "015",
+      "name": "Vulpix"
+    },
+    {
+      "id": "PMCG1-016",
+      "localId": "016",
+      "name": "ポニータ"
+    },
+    {
+      "id": "PMCG1-017",
+      "localId": "017",
+      "name": "チャームレオン"
+    },
+    {
+      "id": "PMCG1-018",
+      "localId": "018",
+      "name": "うなり声"
+    },
+    {
+      "id": "PMCG1-019",
+      "localId": "019",
+      "name": "アルカニン"
+    },
+    {
+      "id": "PMCG1-020",
+      "localId": "020",
+      "name": "マグマー"
+    },
+    {
+      "id": "PMCG1-021",
+      "localId": "021",
+      "name": "カリザード"
+    },
+    {
+      "id": "PMCG1-022",
+      "localId": "022",
+      "name": "ニネタール"
+    },
+    {
+      "id": "PMCG1-023",
+      "localId": "023",
+      "name": "squirtle"
+    },
+    {
+      "id": "PMCG1-024",
+      "localId": "024",
+      "name": "poliwag"
+    },
+    {
+      "id": "PMCG1-025",
+      "localId": "025",
+      "name": "staryu"
+    },
+    {
+      "id": "PMCG1-026",
+      "localId": "026",
+      "name": "スターミー"
+    },
+    {
+      "id": "PMCG1-027",
+      "localId": "027",
+      "name": "wartortle"
+    },
+    {
+      "id": "PMCG1-028",
+      "localId": "028",
+      "name": "PoliWhirl"
+    },
+    {
+      "id": "PMCG1-029",
+      "localId": "029",
+      "name": "シール"
+    },
+    {
+      "id": "PMCG1-030",
+      "localId": "030",
+      "name": "デューゴン"
+    },
+    {
+      "id": "PMCG1-031",
+      "localId": "031",
+      "name": "Magikarp"
+    },
+    {
+      "id": "PMCG1-032",
+      "localId": "032",
+      "name": "爆風"
+    },
+    {
+      "id": "PMCG1-033",
+      "localId": "033",
+      "name": "Poliwrath"
+    },
+    {
+      "id": "PMCG1-034",
+      "localId": "034",
+      "name": "ギャラドス"
+    },
+    {
+      "id": "PMCG1-035",
+      "localId": "035",
+      "name": "ピカチュウ"
+    },
+    {
+      "id": "PMCG1-036",
+      "localId": "036",
+      "name": "マグナイト"
+    },
+    {
+      "id": "PMCG1-037",
+      "localId": "037",
+      "name": "Voltorb"
+    },
+    {
+      "id": "PMCG1-038",
+      "localId": "038",
+      "name": "ライチュ"
+    },
+    {
+      "id": "PMCG1-039",
+      "localId": "039",
+      "name": "マグネトン"
+    },
+    {
+      "id": "PMCG1-040",
+      "localId": "040",
+      "name": "電極"
+    },
+    {
+      "id": "PMCG1-041",
+      "localId": "041",
+      "name": "Electabuzz"
+    },
+    {
+      "id": "PMCG1-042",
+      "localId": "042",
+      "name": "ザプドス"
+    },
+    {
+      "id": "PMCG1-043",
+      "localId": "043",
+      "name": "アブラ"
+    },
+    {
+      "id": "PMCG1-044",
+      "localId": "044",
+      "name": "ガストリー"
+    },
+    {
+      "id": "PMCG1-045",
+      "localId": "045",
+      "name": "ドロージー"
+    },
+    {
+      "id": "PMCG1-046",
+      "localId": "046",
+      "name": "カダブラ"
+    },
+    {
+      "id": "PMCG1-047",
+      "localId": "047",
+      "name": "ハンター"
+    },
+    {
+      "id": "PMCG1-048",
+      "localId": "048",
+      "name": "ジンクス"
+    },
+    {
+      "id": "PMCG1-049",
+      "localId": "049",
+      "name": "アラカザム"
+    },
+    {
+      "id": "PMCG1-050",
+      "localId": "050",
+      "name": "mewtwo"
+    },
+    {
+      "id": "PMCG1-051",
+      "localId": "051",
+      "name": "サンドシュー"
+    },
+    {
+      "id": "PMCG1-052",
+      "localId": "052",
+      "name": "ディグレット"
+    },
+    {
+      "id": "PMCG1-053",
+      "localId": "053",
+      "name": "マチョップ"
+    },
+    {
+      "id": "PMCG1-054",
+      "localId": "054",
+      "name": "onix"
+    },
+    {
+      "id": "PMCG1-055",
+      "localId": "055",
+      "name": "マチョーク"
+    },
+    {
+      "id": "PMCG1-056",
+      "localId": "056",
+      "name": "Dugtrio"
+    },
+    {
+      "id": "PMCG1-057",
+      "localId": "057",
+      "name": "マチャンプ"
+    },
+    {
+      "id": "PMCG1-058",
+      "localId": "058",
+      "name": "ヒットモンチャン"
+    },
+    {
+      "id": "PMCG1-059",
+      "localId": "059",
+      "name": "ピッジー"
+    },
+    {
+      "id": "PMCG1-060",
+      "localId": "060",
+      "name": "ラッタタ"
+    },
+    {
+      "id": "PMCG1-061",
+      "localId": "061",
+      "name": "ドドゥオ"
+    },
+    {
+      "id": "PMCG1-062",
+      "localId": "062",
+      "name": "ラティテート"
+    },
+    {
+      "id": "PMCG1-063",
+      "localId": "063",
+      "name": "Farfetch'd"
+    },
+    {
+      "id": "PMCG1-064",
+      "localId": "064",
+      "name": "ポリゴン"
+    },
+    {
+      "id": "PMCG1-065",
+      "localId": "065",
+      "name": "ドラチーニ"
+    },
+    {
+      "id": "PMCG1-066",
+      "localId": "066",
+      "name": "ピッジット"
+    },
+    {
+      "id": "PMCG1-067",
+      "localId": "067",
+      "name": "クリーフ"
+    },
+    {
+      "id": "PMCG1-068",
+      "localId": "068",
+      "name": "チャンジー"
+    },
+    {
+      "id": "PMCG1-069",
+      "localId": "069",
+      "name": "ドラゴンエア"
+    },
+    {
+      "id": "PMCG1-070",
+      "localId": "070",
+      "name": "エネルギー除去"
+    },
+    {
+      "id": "PMCG1-071",
+      "localId": "071",
+      "name": "ポーション"
+    },
+    {
+      "id": "PMCG1-072",
+      "localId": "072",
+      "name": "風の突風"
+    },
+    {
+      "id": "PMCG1-073",
+      "localId": "073",
+      "name": "スイッチ"
+    },
+    {
+      "id": "PMCG1-074",
+      "localId": "074",
+      "name": "請求書"
+    },
+    {
+      "id": "PMCG1-075",
+      "localId": "075",
+      "name": "スーパーポーション"
+    },
+    {
+      "id": "PMCG1-076",
+      "localId": "076",
+      "name": "エネルギー検索"
+    },
+    {
+      "id": "PMCG1-077",
+      "localId": "077",
+      "name": "オーク教授"
+    },
+    {
+      "id": "PMCG1-078",
+      "localId": "078",
+      "name": "復活します"
+    },
+    {
+      "id": "PMCG1-079",
+      "localId": "079",
+      "name": "ディフェンダー"
+    },
+    {
+      "id": "PMCG1-080",
+      "localId": "080",
+      "name": "フルヒール"
+    },
+    {
+      "id": "PMCG1-081",
+      "localId": "081",
+      "name": "プラスパワー"
+    },
+    {
+      "id": "PMCG1-082",
+      "localId": "082",
+      "name": "pokedex"
+    },
+    {
+      "id": "PMCG1-083",
+      "localId": "083",
+      "name": "ポケモンセンター"
+    },
+    {
+      "id": "PMCG1-084",
+      "localId": "084",
+      "name": "ポケモンフルート"
+    },
+    {
+      "id": "PMCG1-085",
+      "localId": "085",
+      "name": "メンテナンス"
+    },
+    {
+      "id": "PMCG1-086",
+      "localId": "086",
+      "name": "デボルブスプレー"
+    },
+    {
+      "id": "PMCG1-087",
+      "localId": "087",
+      "name": "アイテムファインダー"
+    },
+    {
+      "id": "PMCG1-088",
+      "localId": "088",
+      "name": "超エネルギー除去"
+    },
+    {
+      "id": "PMCG1-089",
+      "localId": "089",
+      "name": "詐欺師オーク教授"
+    },
+    {
+      "id": "PMCG1-090",
+      "localId": "090",
+      "name": "コンピューター検索"
+    },
+    {
+      "id": "PMCG1-091",
+      "localId": "091",
+      "name": "Clefairy Doll"
+    },
+    {
+      "id": "PMCG1-092",
+      "localId": "092",
+      "name": "すくい上げます"
+    },
+    {
+      "id": "PMCG1-093",
+      "localId": "093",
+      "name": "ポケモントレーダー"
+    },
+    {
+      "id": "PMCG1-094",
+      "localId": "094",
+      "name": "ポケモンブリーダー"
+    },
+    {
+      "id": "PMCG1-095",
+      "localId": "095",
+      "name": "ラス"
+    },
+    {
+      "id": "PMCG1-096",
+      "localId": "096",
+      "name": "二重の無色のエネルギー"
+    },
+    {
+      "id": "PMCG1-097",
+      "localId": "097",
+      "name": "草のエネルギー"
+    },
+    {
+      "id": "PMCG1-098",
+      "localId": "098",
+      "name": "火エネルギー"
+    },
+    {
+      "id": "PMCG1-099",
+      "localId": "099",
+      "name": "水エネルギー"
+    },
+    {
+      "id": "PMCG1-100",
+      "localId": "100",
+      "name": "稲妻エネルギー"
+    },
+    {
+      "id": "PMCG1-101",
+      "localId": "101",
+      "name": "サイキックエネルギー"
+    },
+    {
+      "id": "PMCG1-102",
+      "localId": "102",
+      "name": "エネルギーとの戦い"
+    }
+  ],
+  "id": "PMCG1",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "拡張パック",
+  "releaseDate": "1996-10-20",
+  "serie": {
+    "id": "PMCG",
+    "name": "ポケットモンスターカードゲーム"
+  }
+}

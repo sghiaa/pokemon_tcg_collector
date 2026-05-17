@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "SV4a-121",
+  "illustrator": "Nagomi Nijo",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4a/121",
+  "localId": "121",
+  "name": "ヤミラミ",
+  "set": {
+    "cardCount": {
+      "official": 190,
+      "total": 320
+    },
+    "id": "SV4a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    302
+  ],
+  "hp": 70,
+  "types": [
+    "Darkness"
+  ],
+  "description": "暗い 洞窟に 棲み処を 作り 鋭い ツメを 使って 宝石を 掘り出しては 食べる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "やみのひとみ",
+      "effect": "相手のバトルポケモンをねむりにする。"
+    },
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "アサシンクロー",
+      "effect": "相手のバトルポケモンが特殊状態なら、70ダメージ追加。",
+      "damage": "20+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.480Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

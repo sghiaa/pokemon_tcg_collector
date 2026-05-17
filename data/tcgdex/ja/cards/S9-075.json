@@ -1,0 +1,85 @@
+{
+  "category": "Pokemon",
+  "id": "S9-075",
+  "illustrator": "Nurikabe",
+  "image": "https://assets.tcgdex.net/ja/S/S9/075",
+  "localId": "075",
+  "name": "ガブリアス",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 127
+    },
+    "id": "S9",
+    "name": "スターバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    445
+  ],
+  "hp": 160,
+  "types": [
+    "Dragon"
+  ],
+  "description": "火山性の 山に すみつく。 ジェット機に 負けない 速さで 空を 飛び 獲物を 狩りまくる。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "おんそくかいひ",
+      "effect": "自分の番に、このカードを手札から出して進化させたとき、1回使える。次の相手の番の終わりまで、このポケモンは、相手のポケモンからワザのダメージや効果を受けない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Fighting"
+      ],
+      "name": "リューノブレード",
+      "effect": "自分の山札を上から2枚トラッシュする。",
+      "damage": 160
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.288Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 605926,
+      "avg": 0.51,
+      "low": 0.02,
+      "trend": 0.33,
+      "avg1": 0.05,
+      "avg7": 0.31,
+      "avg30": 0.3,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

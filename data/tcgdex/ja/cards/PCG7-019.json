@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "PCG7-019",
+  "localId": "019",
+  "name": "ゴルダック（デルタ種）",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 52,
+      "total": 52
+    },
+    "id": "PCG7",
+    "name": "ホロンの幻影"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    55
+  ],
+  "hp": 70,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "デルタブロック",
+      "effect": "ホロンがその名に載っているスタジアムカードがプレイ中である限り、相手は彼または彼女の手からスタジアムカードをプレイすることができません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "マインドプレイ",
+      "effect": "見ずに相手の手から1枚のカードを1枚選択します。あなたが選んだカードを見てください。そのカードがトレーナーカードの場合、この攻撃は30のダメージに加えて30ダメージを与え、そのカードを破棄します。そのカードがトレーナーカードではない場合は、相手の手に返してください。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.698Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

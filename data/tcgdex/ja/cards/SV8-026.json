@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "SV8-026",
+  "illustrator": "hncl",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8/026",
+  "localId": "026",
+  "name": "ミロカロスex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "SV8",
+    "name": "超電ブレイカー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 270,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "きらめくウロコ",
+      "effect": "このポケモンは、相手の「テラスタル」のポケモンからワザのダメージや効果を受けない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ヒプノスプラッシュ",
+      "effect": "相手のバトルポケモンをねむりにする。",
+      "damage": 160
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.567Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 793460,
+      "avg": 0.25,
+      "low": 0.02,
+      "trend": 0.19,
+      "avg1": 0.31,
+      "avg7": 0.32,
+      "avg30": 0.27,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

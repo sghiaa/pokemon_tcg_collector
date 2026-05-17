@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-021",
+  "localId": "021",
+  "name": "軽アルカニン",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    59
+  ],
+  "hp": 100,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "ドライブします",
+      "effect": "軽いアルカニンがあなたのアクティブなポクモンである限り、ターン<em>（攻撃の前に）</em>の間に一度、相手がベンチを持っている場合、彼または彼女はそれらの1つを選択し、ディフェンディングポクモンと交換します。軽いアルカニンが眠ったり、混乱したり、麻痺したりしている間、この力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Colorless"
+      ],
+      "name": "穏やかな炎",
+      "effect": "防御ポケモンがベビーポケモンの場合、この攻撃は50ではなく10ダメージを与えます。防御ポケモンが基本的なポケモンである場合、この攻撃は50ではなく30のダメージを与えます。",
+      "damage": 50
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-097",
+  "illustrator": "hatachu",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/097",
+  "localId": "097",
+  "name": "レジスチル",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    379
+  ],
+  "hp": 130,
+  "types": [
+    "Metal"
+  ],
+  "description": "伸び縮みする 柔らかさも あるが どんな 金属よりも 頑丈な 不思議な 物質で できている。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "レジゲート",
+      "effect": "自分の山札からたねポケモンを1枚選び、ベンチに出す。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Metal",
+        "Metal",
+        "Colorless"
+      ],
+      "name": "ヘビーボンバー",
+      "effect": "相手のバトルポケモンのにげるためのエネルギーの数×50ダメージぶん、このワザのダメージは小さくなる。",
+      "damage": "220－"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "－30"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687659,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.05,
+      "avg1": 0.09,
+      "avg7": 0.04,
+      "avg30": 0.04,
+      "avg-holo": 0.43,
+      "low-holo": 0.03,
+      "trend-holo": 0.44,
+      "avg1-holo": 0.75,
+      "avg7-holo": 0.4,
+      "avg30-holo": 0.38
+    },
+    "tcgplayer": null
+  }
+}

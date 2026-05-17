@@ -1,0 +1,78 @@
+{
+  "category": "Pokemon",
+  "id": "SV7a-043",
+  "illustrator": "danciao",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7a/043",
+  "localId": "043",
+  "name": "パルキア",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 64,
+      "total": 94
+    },
+    "id": "SV7a",
+    "name": "楽園ドラゴーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    484
+  ],
+  "hp": 130,
+  "types": [
+    "Dragon"
+  ],
+  "description": "並行して 並ぶ 空間の 狭間に 住むと 言われている。 神話に 登場する ポケモン。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Water"
+      ],
+      "name": "スペースクラッシュ",
+      "effect": "このポケモンについている基本エネルギーの数×40ダメージ。",
+      "damage": "40×"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.882Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 787603,
+      "avg": 0.07,
+      "low": 0.02,
+      "trend": 0.15,
+      "avg1": 0.02,
+      "avg7": 0.07,
+      "avg30": 0.14,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

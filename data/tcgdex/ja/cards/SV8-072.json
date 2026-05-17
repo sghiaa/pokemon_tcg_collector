@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV8-072",
+  "illustrator": "5ban Graphics",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8/072",
+  "localId": "072",
+  "name": "サザンドラex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 106,
+      "total": 106
+    },
+    "id": "SV8",
+    "name": "超電ブレイカー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 330,
+  "types": [
+    "Darkness"
+  ],
+  "stage": "Stage2",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "クラッシュヘッズ",
+      "effect": "相手の山札を上から3枚トラッシュする。",
+      "damage": 200
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Darkness",
+        "Metal",
+        "Colorless"
+      ],
+      "name": "オブシディアン",
+      "effect": "相手のベンチポケモン2匹にも、それぞれ130ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
+      "damage": 130
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.568Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 793506,
+      "avg": 0.23,
+      "low": 0.02,
+      "trend": 0.35,
+      "avg1": 0.11,
+      "avg7": 0.37,
+      "avg30": 0.26,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

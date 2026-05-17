@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "PCG9-030",
+  "localId": "030",
+  "name": "ニネタール（デルタ種）",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 68,
+      "total": 68
+    },
+    "id": "PCG9",
+    "name": "さいはての攻防"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    38
+  ],
+  "hp": 70,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ボランティア",
+      "effect": "ターン中（攻撃前）に（攻撃の前）、ニネタールから4つのダメージカウンターを削除し、VulpixからNinetalesを破棄することができます。そうした場合は、デッキをNineTalesまたはNinetales Exを検索し、Vulpixに置いてください（これは進化するVulpixとしてカウントされます）。  その後、デッキをシャッフルします。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "トリックテール",
+      "effect": "廃棄の山を検索して、エネルギーカードを1枚取り付けます。",
+      "damage": 30
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.954Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-125",
+  "illustrator": "Yuriko Akase",
+  "localId": "125",
+  "name": "ダンゴロ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    524
+  ],
+  "hp": 80,
+  "types": [
+    "Fighting"
+  ],
+  "description": "６角形の 耳を 持つ。 地底で 圧縮された 体は 鉄に 負けないくらい 硬い。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting"
+      ],
+      "name": "かたくなる",
+      "effect": "次の相手の番、このポケモンは「40」以下のワザのダメージを受けない。"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting"
+      ],
+      "name": "いわころがり",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "x2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829484,
+      "avg": 3.44,
+      "low": 1.9,
+      "trend": 3.53,
+      "avg1": 3.53,
+      "avg7": 3.49,
+      "avg30": 3.42,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

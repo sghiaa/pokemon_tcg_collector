@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "SV9a-028",
+  "illustrator": "kamonabe",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9a/028",
+  "localId": "028",
+  "name": "シロナのヒンバス",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "SV9a",
+    "name": "熱風のアリーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    349
+  ],
+  "hp": 30,
+  "types": [
+    "Water"
+  ],
+  "description": "汚い 水も ぜんぜん 平気な タフな ポケモン。 でも ボロボロで みすぼらしいため 人気は ない。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ゆらゆらおよぐ",
+      "effect": "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージや効果を受けない。",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.752Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

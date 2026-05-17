@@ -1,0 +1,43 @@
+{
+  "category": "Trainer",
+  "id": "SV3-103",
+  "illustrator": "kirisAki",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3/103",
+  "localId": "103",
+  "name": "オモダカ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 108,
+      "total": 141
+    },
+    "id": "SV3",
+    "name": "黒炎の支配者"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "このカードを使った番の終わりまで、自分のポケモン全員は、ワザが使えない。（新しく場に出したポケモンもふくむ。）\n\n自分の山札から基本エネルギーを2枚まで選び、自分のポケモン1匹につける。そして山札を切る。",
+  "trainerType": "Supporter",
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.645Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

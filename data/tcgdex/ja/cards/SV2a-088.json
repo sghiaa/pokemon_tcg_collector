@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-088",
+  "illustrator": "Nisota Niso",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/088",
+  "localId": "088",
+  "name": "ベトベター",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    88
+  ],
+  "hp": 80,
+  "types": [
+    "Darkness"
+  ],
+  "description": "ヘドロが ポケモンになった。 汚い 場所に 集まって 体の ばい菌を 増やしていく。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "べっとりプレス",
+      "effect": "次の相手の番、このワザを受けたポケモンは、にげるためのエネルギーが、1個ぶん多くなる。",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719530,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.09,
+      "avg7": 0.06,
+      "avg30": 0.08,
+      "avg-holo": 2.08,
+      "low-holo": 0.14,
+      "trend-holo": 4.86,
+      "avg1-holo": 0.4,
+      "avg7-holo": 5.22,
+      "avg30-holo": 1.83
+    },
+    "tcgplayer": null
+  }
+}

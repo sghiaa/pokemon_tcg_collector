@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "S12-025",
+  "illustrator": "Megumi Mizutani",
+  "image": "https://assets.tcgdex.net/ja/S/S12/025",
+  "localId": "025",
+  "name": "ライチュウ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    26
+  ],
+  "hp": 120,
+  "types": [
+    "Lightning"
+  ],
+  "description": "長い しっぽが アースになって 身を 守るため 自分自身は 高電圧にも 痺れないのだ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "まちぶせスパーク",
+      "effect": "相手がすでにVSTARパワーを使っていたなら、100ダメージ追加。",
+      "damage": "40＋"
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "ライトニングボール",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 680164,
+      "avg": 0.1,
+      "low": 0.02,
+      "trend": 0.12,
+      "avg1": 0.2,
+      "avg7": 0.13,
+      "avg30": 0.08,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

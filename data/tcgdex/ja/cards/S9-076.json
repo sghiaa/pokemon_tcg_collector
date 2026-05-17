@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "S9-076",
+  "illustrator": "Tomokazu Komiya",
+  "image": "https://assets.tcgdex.net/ja/S/S9/076",
+  "localId": "076",
+  "name": "カモネギ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 127
+    },
+    "id": "S9",
+    "name": "スターバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    83
+  ],
+  "hp": 80,
+  "types": [
+    "Colorless"
+  ],
+  "description": "羽で もつ 茎を 刀のように 操り 敵を 切り捨てる。 いざと いうときは エサに する。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ネギでしばく",
+      "effect": "相手のバトルポケモンにのっているダメカンの数×10ダメージ追加。",
+      "damage": "20＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.288Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 605927,
+      "avg": 0.1,
+      "low": 0.02,
+      "trend": 0.13,
+      "avg1": 0.12,
+      "avg7": 0.08,
+      "avg30": 0.13,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

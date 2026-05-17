@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 50,
+    "reverse": 0,
+    "total": 50
+  },
+  "cards": [],
+  "id": "SM4S",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "覚醒の勇者",
+  "releaseDate": "2017-09-15",
+  "serie": {
+    "id": "SM",
+    "name": "サン＆ムーン"
+  }
+}

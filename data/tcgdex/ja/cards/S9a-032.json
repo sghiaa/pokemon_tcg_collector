@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-032",
+  "illustrator": "Hataya",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/032",
+  "localId": "032",
+  "name": "ラルトス",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    280
+  ],
+  "hp": 70,
+  "types": [
+    "Psychic"
+  ],
+  "description": "気分 沈みし者より 気性 朗らかなる 者を 好む 傾向あり。 老若男女を 区別せず。 さらなる調査 課題なり。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "テレポートブレイク",
+      "effect": "このポケモンをベンチポケモンと入れ替える。",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.821Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 609742,
+      "avg": 0.05,
+      "low": 0.02,
+      "trend": 0.08,
+      "avg1": 0.19,
+      "avg7": 0.04,
+      "avg30": 0.07,
+      "avg-holo": null,
+      "low-holo": 0.25,
+      "trend-holo": 0.7,
+      "avg1-holo": 0.89,
+      "avg7-holo": 0.69,
+      "avg30-holo": 0.51
+    },
+    "tcgplayer": null
+  }
+}

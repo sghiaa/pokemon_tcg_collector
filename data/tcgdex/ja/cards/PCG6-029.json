@@ -1,0 +1,79 @@
+{
+  "category": "Pokemon",
+  "id": "PCG6-029",
+  "localId": "029",
+  "name": "スターミー（デルタ種）",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG6",
+    "name": "ホロンの研究塔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    121
+  ],
+  "hp": 60,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "金属ナビゲーション",
+      "effect": "ターン中（攻撃の前）になったら、デッキを金属エネルギーカードで検索し、スターミーに取り付けることができます。その後、デッキをシャッフルします。 Starmieが特別な状態の影響を受けている場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "集める",
+      "effect": "3枚のカードを描きます。"
+    },
+    {
+      "cost": [
+        "Metal"
+      ],
+      "name": "エネルギーループ",
+      "effect": "スターミーに取り付けられたエネルギーカードをあなたの手に返します。",
+      "damage": 30
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.315Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

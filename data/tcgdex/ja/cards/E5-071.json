@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "E5-071",
+  "localId": "071",
+  "name": "マグネトン",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 88,
+      "total": 91
+    },
+    "id": "E5",
+    "name": "神秘なる山"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st Edition"
+      ],
+      "variantId": "2fnyg4g532wu1466u4mbwpu2o1e"
+    }
+  ],
+  "dexId": [
+    82
+  ],
+  "hp": 70,
+  "types": [
+    "Metal"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "跳ね返ります",
+      "effect": "Magnetonと防御ポケモンにエネルギーカードの数が同じ数字が付いていない場合、プレーヤーは、アクティブな数のエネルギーカードを取り付けてアクティブなポケモンを制御し、ベンチポケモンをアクティブポケモンに切り替えます。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Metal",
+        "Metal",
+        "Colorless"
+      ],
+      "name": "磁波",
+      "effect": "この攻撃は、30のダメージを加えて、ベンチ付きポケモンの数を10回ダメージして、相手のベンチポケモンの数を差し引いています。 （たとえば、対戦相手が1つのベンチポケモンを持っていて、3つのベンチがある場合、この攻撃は30のダメージと20ダメージを与えます。）"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.664Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

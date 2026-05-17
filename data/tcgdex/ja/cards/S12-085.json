@@ -1,0 +1,79 @@
+{
+  "category": "Pokemon",
+  "id": "S12-085",
+  "illustrator": "Jiro Sasumo",
+  "image": "https://assets.tcgdex.net/ja/S/S12/085",
+  "localId": "085",
+  "name": "ヒスイ ウォーグル",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    628
+  ],
+  "hp": 120,
+  "types": [
+    "Colorless"
+  ],
+  "description": "鬼気迫る 鬨の声を 上げ 狩りをする 猛き 大鳥。 湖水に 衝撃波を 放ち 水面に 浮かびし 獲物を 捕る。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "name": "ぶきみななきごえ",
+      "effect": "ダメカンがのっている相手のポケモン全員に、それぞれダメカンを3個のせる。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "サイコトリップ",
+      "effect": "相手のバトルポケモンをこんらんにする。",
+      "damage": 80
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

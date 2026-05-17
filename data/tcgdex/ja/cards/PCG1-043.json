@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "PCG1-043",
+  "localId": "043",
+  "name": "Zapdos Ex",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 82,
+      "total": 82
+    },
+    "id": "PCG1",
+    "name": "伝説の飛翔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    145
+  ],
+  "hp": 110,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "伝説的な上昇",
+      "effect": "ターン中に、Zapdos Exを手からベンチに置くと、Zapdos ExでアクティブなPokã©Monの1を切り替えることができます。そうする場合は、Pokã©Monに取り付けられた数の基本的な稲妻エネルギーカードをZapdos Exに移動することもできます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Lightning",
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "電子クラッシュ",
+      "effect": "Zapdos Exに取り付けられたエネルギーカードを破棄できます。そうした場合、この攻撃は50ダメージに加えて20ダメージを与えます。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.015Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

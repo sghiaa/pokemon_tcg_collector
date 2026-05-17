@@ -1,0 +1,97 @@
+{
+  "category": "Pokemon",
+  "id": "S12-042",
+  "illustrator": "Masakazu Fukuda",
+  "image": "https://assets.tcgdex.net/ja/S/S12/042",
+  "localId": "042",
+  "name": "ランクルス",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    579
+  ],
+  "hp": 120,
+  "types": [
+    "Psychic"
+  ],
+  "description": "超能力を 使うよりも 自慢の 腕を ぶん回して 殴り倒すのを 好んでいる。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "くちないさいぼう",
+      "effect": "このポケモンが、相手のポケモンからワザのダメージを受けてきぜつしたとき、トラッシュせず、手札にもどす。（ポケモン以外のカードは、すべてトラッシュする。）"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "セルフォーク",
+      "effect": "相手のベンチポケモン2匹に、それぞれダメカンを3個のせる。",
+      "damage": 60
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "－30"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 680181,
+      "avg": 0.08,
+      "low": 0.02,
+      "trend": 0.14,
+      "avg1": 0.02,
+      "avg7": 0.11,
+      "avg30": 0.1,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

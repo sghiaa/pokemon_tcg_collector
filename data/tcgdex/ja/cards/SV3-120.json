@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "SV3-120",
+  "illustrator": "Narumi Sato",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3/120",
+  "localId": "120",
+  "name": "グルトン",
+  "set": {
+    "cardCount": {
+      "official": 108,
+      "total": 141
+    },
+    "id": "SV3",
+    "name": "黒炎の支配者"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    915
+  ],
+  "hp": 60,
+  "types": [
+    "Colorless"
+  ],
+  "description": "一日中 エサを 探す。 優れた 嗅覚を 持つが エサ探し 以外に 使わない。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "たいあたり",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.645Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV1S-068",
+  "illustrator": "aky CG Works",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1S/068",
+  "localId": "068",
+  "name": "パフュートンex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1S",
+    "name": "スカーレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 260,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "きょうらんのかおり",
+      "effect": "相手のベンチポケモンの数×30ダメージ追加。",
+      "damage": "10+"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ヘビースタンプ",
+      "effect": "コインを1回投げウラなら、次の自分の番、このポケモンはワザが使えない。",
+      "damage": 210
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.655Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-115",
+  "illustrator": "rika",
+  "localId": "115",
+  "name": "フリージオ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    615
+  ],
+  "hp": 90,
+  "types": [
+    "Water"
+  ],
+  "description": "体温が 上がると 水蒸気に なって 姿を 消す。 体温が 下がると 元の 氷に 戻る。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "ひきずりだす",
+      "effect": "相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。その後、新しく出てきたポケモンに20ダメージ。"
+    },
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "つらら",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829358,
+      "avg": 3.48,
+      "low": 2.4,
+      "trend": 3.69,
+      "avg1": 3.33,
+      "avg7": 3.61,
+      "avg30": 3.45,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

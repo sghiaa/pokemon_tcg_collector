@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "E1-116",
+  "localId": "116",
+  "name": "アラカザム",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 128,
+      "total": 128
+    },
+    "id": "E1",
+    "name": "基本拡張パック"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    65
+  ],
+  "hp": 100,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "PSYMIMIC",
+      "effect": "ターン中に、アラカザムの通常の攻撃の代わりに、相手のポクモンの攻撃を1つ選択できます。 Alakazamは、エネルギーカードの廃棄など、その攻撃を使用するために必要なエネルギーコストなどの攻撃をコピーします。 （ポクモンがどんなタイプであっても、アラカザムのタイプはまだ精神的です。）アラカザムが特別な状態の影響を受けている場合、この力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "シンクロブラスト",
+      "effect": "Alakazamと防御ポケモンに同じ数のエネルギーカードが添付されていない場合、この攻撃のベースダメージは80ではなく20です。",
+      "damage": 80
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.326Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

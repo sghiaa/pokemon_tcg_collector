@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 54,
+    "reverse": 0,
+    "total": 54
+  },
+  "cards": [],
+  "id": "XY11a",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "爆熱の闘士",
+  "releaseDate": "2016-06-17",
+  "serie": {
+    "id": "XYb",
+    "name": "XY BREAK"
+  }
+}

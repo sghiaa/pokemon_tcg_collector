@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-125",
+  "illustrator": "NC Empire",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/125",
+  "localId": "125",
+  "name": "エレブー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    125
+  ],
+  "hp": 90,
+  "types": [
+    "Lightning"
+  ],
+  "description": "嵐が 来ると 高い 木の まわりに 集まり 雷が 落ちるのを じっと 待ち続ける。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "エレキコンボ",
+      "effect": "自分のベンチに「ブーバー」がいるなら、40ダメージ追加。",
+      "damage": "10+"
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "なぐる",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719578,
+      "avg": 0.05,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.1,
+      "avg7": 0.09,
+      "avg30": 0.06,
+      "avg-holo": 2.01,
+      "low-holo": 0.05,
+      "trend-holo": 1.74,
+      "avg1-holo": 0.9,
+      "avg7-holo": 0.34,
+      "avg30-holo": 1.5
+    },
+    "tcgplayer": null
+  }
+}

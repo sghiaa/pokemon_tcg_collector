@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-123",
+  "illustrator": "Hideki Ishikawa",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/123",
+  "localId": "123",
+  "name": "ストライク",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    123
+  ],
+  "hp": 70,
+  "types": [
+    "Grass"
+  ],
+  "description": "切れ味 鋭い カマを 使って 草むらを 切り進む。 あまりに 速い 動きで 目が 追いつかない。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "アシストスラッシュ",
+      "effect": "自分のトラッシュから「基本エネルギー」を1枚選び、ベンチポケモンにつける。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スライスブレード",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 0,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719576,
+      "avg": 0.15,
+      "low": 0.02,
+      "trend": 0.04,
+      "avg1": 0.09,
+      "avg7": 0.13,
+      "avg30": 0.18,
+      "avg-holo": 3.36,
+      "low-holo": 0.02,
+      "trend-holo": 2.7,
+      "avg1-holo": 1.87,
+      "avg7-holo": 2.76,
+      "avg30-holo": 2.62
+    },
+    "tcgplayer": null
+  }
+}

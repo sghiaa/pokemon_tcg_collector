@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV9-012",
+  "illustrator": "kodama",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9/012",
+  "localId": "012",
+  "name": "マスカーニャ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 132
+    },
+    "id": "SV9",
+    "name": "バトルパートナーズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    908
+  ],
+  "hp": 160,
+  "types": [
+    "Grass"
+  ],
+  "description": "浮いているように 見える 花は マント裏の 毛の 反射で 茎を カモフラージュしているのだ。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ショータイム",
+      "effect": "このポケモンがベンチにいるなら、自分の番に1回使える。このポケモンをバトルポケモンと入れ替える。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ライジングブルーム",
+      "effect": "相手のバトルポケモンが「ポケモンex」なら、90ダメージ追加。",
+      "damage": "90+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.438Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

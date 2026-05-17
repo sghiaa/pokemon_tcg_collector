@@ -1,0 +1,67 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-053",
+  "localId": "053",
+  "name": "サブリナのアラカザム",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    65
+  ],
+  "hp": 80,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "psylink",
+      "effect": "SabrinaのAlakazamには、PlayのPsychic Pokmonが持っているすべての攻撃のコピーが常にあります（エネルギーコストなど、エネルギーカードの廃棄などの攻撃を使用するために必要なものを含む）。サブリナのアラカザムが眠っている、混乱し、麻痺している場合、この力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "メガ・バーン",
+      "effect": "次のターン中にこの攻撃を使用することはできません。",
+      "damage": 60
+    }
+  ],
+  "retreat": 3,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.198Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

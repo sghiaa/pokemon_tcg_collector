@@ -1,0 +1,68 @@
+{
+  "category": "Pokemon",
+  "id": "SV7-086",
+  "illustrator": "Wintr Wandr",
+  "image": "https://assets.tcgdex.net/ja/SV/SV7/086",
+  "localId": "086",
+  "name": "ウールー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 102,
+      "total": 135
+    },
+    "id": "SV7",
+    "name": "ステラミラクル"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    831
+  ],
+  "hp": 70,
+  "types": [
+    "Colorless"
+  ],
+  "description": "パーマの かかった 体毛は 高い クッション性が ある。 崖から 落ちても へっちゃら。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "つきくずす",
+      "effect": "のぞむなら、場に出ているスタジアムをトラッシュする。",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.514Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-015",
+  "illustrator": "nisimono",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/015",
+  "localId": "015",
+  "name": "スピアー",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    15
+  ],
+  "hp": 130,
+  "types": [
+    "Grass"
+  ],
+  "description": "集団で 現れることもある。 猛スピードで 飛び回り お尻の 毒針で 刺しまくる。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ぎゃっきょうニードル",
+      "effect": "自分の手札が1枚もないなら、120ダメージ追加し、相手のバトルポケモンをどくとマヒにする。",
+      "damage": "30+"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass"
+      ],
+      "name": "つきさす",
+      "damage": 110
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719457,
+      "avg": 0.16,
+      "low": 0.02,
+      "trend": 0.28,
+      "avg1": 0.1,
+      "avg7": 0.59,
+      "avg30": 0.25,
+      "avg-holo": 2.42,
+      "low-holo": 0.09,
+      "trend-holo": 4.31,
+      "avg1-holo": 1.16,
+      "avg7-holo": 2.73,
+      "avg30-holo": 2.5
+    },
+    "tcgplayer": null
+  }
+}

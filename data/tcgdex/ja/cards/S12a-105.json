@@ -1,0 +1,85 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-105",
+  "illustrator": "takuyoa",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/105",
+  "localId": "105",
+  "name": "ラティアス",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    380
+  ],
+  "hp": 120,
+  "types": [
+    "Dragon"
+  ],
+  "description": "テレパシーで 人間と 気持ちを 通わせる。 光を 屈折させる 羽毛で 別の 姿に 変わる。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "レッドアシスト",
+      "effect": "自分の番に1回使える。自分の手札からエネルギーを1枚選び、自分の「ラティオス」につける。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Psychic",
+        "Colorless"
+      ],
+      "name": "ダイナバリア",
+      "effect": "次の相手の番、このポケモンは「ポケモンVMAX」からワザのダメージを受けない。",
+      "damage": 70
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "E",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687667,
+      "avg": 0.17,
+      "low": 0.02,
+      "trend": 0.18,
+      "avg1": 0.11,
+      "avg7": 0.19,
+      "avg30": 0.12,
+      "avg-holo": 1.38,
+      "low-holo": 0.15,
+      "trend-holo": 1.44,
+      "avg1-holo": 1.99,
+      "avg7-holo": 1.41,
+      "avg30-holo": 1.37
+    },
+    "tcgplayer": null
+  }
+}

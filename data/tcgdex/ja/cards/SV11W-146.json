@@ -1,0 +1,88 @@
+{
+  "category": "Pokemon",
+  "id": "SV11W-146",
+  "illustrator": "Nobuhiro Imagawa",
+  "localId": "146",
+  "name": "ギアル",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    599
+  ],
+  "hp": 60,
+  "types": [
+    "Metal"
+  ],
+  "description": "２つの 体は 組み合わせが 決まっている。 別の 体とは かみ合わずに 離れてしまう。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Metal"
+      ],
+      "name": "かたいギア",
+      "effect": "次の相手の番、このポケモンが受けるワザのダメージは「-10」される。",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "x2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829505,
+      "avg": 2.69,
+      "low": 1.99,
+      "trend": 3.04,
+      "avg1": 3.11,
+      "avg7": 3.23,
+      "avg30": 2.75,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

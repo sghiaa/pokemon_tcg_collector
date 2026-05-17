@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 24,
+    "reverse": 0,
+    "total": 24
+  },
+  "cards": [],
+  "id": "SMP2",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "名探偵ピカチュウ",
+  "releaseDate": "2019-04-26",
+  "serie": {
+    "id": "SM",
+    "name": "サン＆ムーン"
+  }
+}

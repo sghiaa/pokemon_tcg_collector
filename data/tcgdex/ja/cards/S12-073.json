@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "S12-073",
+  "illustrator": "Shigenori Negishi",
+  "image": "https://assets.tcgdex.net/ja/S/S12/073",
+  "localId": "073",
+  "name": "オンバット",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    714
+  ],
+  "hp": 60,
+  "types": [
+    "Dragon"
+  ],
+  "description": "日が 暮れると すみかの 洞窟を 離れて 飛びまわり 完熟の 果物を 超音波で 探す。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "はばたく",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Darkness"
+      ],
+      "name": "かっくう",
+      "damage": 30
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 680212,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.03,
+      "avg30": 0.04,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

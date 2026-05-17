@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "SV3a-049",
+  "illustrator": "Pani Kobayashi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3a/049",
+  "localId": "049",
+  "name": "ミミズズ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 62,
+      "total": 92
+    },
+    "id": "SV3a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    968
+  ],
+  "hp": 140,
+  "types": [
+    "Metal"
+  ],
+  "description": "敵に 襲われると 体毛を こぶしのように 使い パンチの 嵐を お見舞いするのだ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Metal"
+      ],
+      "name": "パンチ&ドロー",
+      "effect": "自分の山札を2枚引く。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Metal",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "どたんばラッシュ",
+      "effect": "自分の山札の残り枚数が3枚以下なら、150ダメージ追加。",
+      "damage": "90+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.753Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

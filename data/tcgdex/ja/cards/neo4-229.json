@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-229",
+  "localId": "229",
+  "name": "暗い猟犬",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    229
+  ],
+  "hp": 60,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "不気味なハウル",
+      "effect": "対戦相手のベンチがいっぱいでない場合は、手を見てください。相手がベビーポケモンまたは基本的なポケモンを持っている場合は、そのうち1つを選択して、ベンチに置きます。次に、防御ポケモンで切り替えます。"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "暗い火",
+      "effect": "Dark Houndoomに闇のエネルギーカードが付いている場合、それらの1つを捨ててください。この攻撃は30ダメージに加えて20のダメージを与えます（捨てた暗闇のエネルギーに対してさらに10回以上）。いない場合、この攻撃は30のダメージを与えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

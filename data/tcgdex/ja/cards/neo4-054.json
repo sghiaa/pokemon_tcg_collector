@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-054",
+  "localId": "054",
+  "name": "軽いスローブロ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    80
+  ],
+  "hp": 80,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "釣りをする",
+      "effect": "相手は、廃棄された山から最大3匹のベビーポケモン、基本的なポケモン、および/または進化カードを選択し、デッキにシャッフルすることができます。いずれにせよ、あなたは同じことをするかもしれません。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "スプラッシュについて",
+      "effect": "Slowbroを軽量するよりも防御ポケモンに加えられるエネルギーが多くある場合、この攻撃は20のダメージと20のダメージをさらに発生させます。そうでない場合、この攻撃は20ダメージを与えます。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

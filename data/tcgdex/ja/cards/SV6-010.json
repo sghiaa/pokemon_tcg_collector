@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-010",
+  "illustrator": "toriyufu",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/010",
+  "localId": "010",
+  "name": "ゴリランダー",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    812
+  ],
+  "hp": 180,
+  "types": [
+    "Grass"
+  ],
+  "description": "特別な 切り株の パワーを ドラミングで コントロール。 根っこを 操って 戦う。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "ドラムアタック",
+      "effect": "次の相手の番、このワザを受けたポケモンは、ワザを使うためのエネルギーとにげるためのエネルギーが、それぞれエネルギー1個ぶん多くなる。",
+      "damage": 60
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass"
+      ],
+      "name": "ウッドハンマー",
+      "effect": "このポケモンにも50ダメージ。",
+      "damage": 180
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 4,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

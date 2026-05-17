@@ -1,0 +1,88 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-188",
+  "illustrator": "PLANETA Tsuji",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/188",
+  "localId": "188",
+  "name": "キュウコンex",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 260,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "ねっぷう",
+      "effect": "相手のバトルポケモンをやけどにする。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Fire",
+        "Colorless"
+      ],
+      "name": "うつしほむら",
+      "effect": "自分の手札と相手の手札が同じ枚数なら、140ダメージ追加。",
+      "damage": "80+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719480,
+      "avg": 0.39,
+      "low": 0.05,
+      "trend": 0.34,
+      "avg1": 0.19,
+      "avg7": 0.33,
+      "avg30": 0.39,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

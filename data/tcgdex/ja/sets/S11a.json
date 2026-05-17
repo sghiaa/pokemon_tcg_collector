@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 68,
+    "reverse": 0,
+    "total": 68
+  },
+  "cards": [],
+  "id": "S11a",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "白熱のアルカナ",
+  "releaseDate": "2022-09-02",
+  "serie": {
+    "id": "S",
+    "name": "剣と盾"
+  }
+}

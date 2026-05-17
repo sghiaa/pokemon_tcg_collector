@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG6-010",
+  "localId": "010",
+  "name": "エリカのイビサウルス",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 98
+    },
+    "id": "PMCG6",
+    "name": "闇からの挑戦"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    2
+  ],
+  "hp": 60,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "リラックスした香り",
+      "effect": "エリカのイビサウルスがあなたのアクティブなポクモンである限り、攻撃が<em>（あなた自身でさえ）</em>がポクモン<em>にダメージを与えるときはいつでも（衰弱と抵抗を適用した後）</em> </em>、その攻撃はそのポクモンのダメージの半分のみを行います（最寄りの10まで丸められます）。 <em>（攻撃の他の効果はまだ発生します。）</em>このパワーは機能しなくなり、エリカのイビサウルスは眠り、混乱し、麻痺しています。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Grass"
+      ],
+      "name": "ダブルレザーの葉",
+      "effect": "2つのコインをフリップします。この攻撃は、ヘッド数の40回のダメージ倍になります。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.197Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 95,
+    "reverse": 0,
+    "total": 95
+  },
+  "cards": [],
+  "id": "SM9",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "タッグボルト",
+  "releaseDate": "2018-12-07",
+  "serie": {
+    "id": "SM",
+    "name": "サン＆ムーン"
+  }
+}

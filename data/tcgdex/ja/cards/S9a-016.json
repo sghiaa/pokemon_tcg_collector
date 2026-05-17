@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-016",
+  "illustrator": "Misa Tsutsui",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/016",
+  "localId": "016",
+  "name": "カエンジシ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    668
+  ],
+  "hp": 120,
+  "types": [
+    "Fire"
+  ],
+  "description": "摂氏 ６０００度の 息を 吐くが 獲物には 使わない。 肉は 生のほうが 好み だから。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "しゃくねつオーラ",
+      "effect": "このポケモンがいるかぎり、相手のバトルポケモンは、やけどでのせるダメカンの数が4個になる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ほのおのキバ",
+      "effect": "コインを1回投げオモテなら、相手のバトルポケモンをやけどにする。",
+      "damage": 90
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.820Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 609725,
+      "avg": 0.21,
+      "low": 0.02,
+      "trend": 0.2,
+      "avg1": 0.18,
+      "avg7": 0.19,
+      "avg30": 0.11,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

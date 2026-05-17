@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-055",
+  "localId": "055",
+  "name": "暗いハンター",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    93
+  ],
+  "hp": 50,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "折り返し電話",
+      "effect": "ベビーポケモンまたは基本的なポケモンカードを、相手の捨てられた山からベンチに置きます。そのポケモンに1つのダメージカウンターを置きます。 （対戦相手のベンチがいっぱいになった場合、この攻撃を使用できません。）"
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Psychic"
+      ],
+      "name": "囲む",
+      "effect": "コインをひっくり返します。頭の場合、防御するポケモンは今眠っています。テールの場合、防衛ポケモンは相手の次のターン中に退却することはできません。",
+      "damage": 20
+    }
+  ],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

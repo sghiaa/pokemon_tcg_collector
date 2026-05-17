@@ -1,0 +1,88 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-017",
+  "illustrator": "Oswaldo KATO",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/017",
+  "localId": "017",
+  "name": "ピジョン",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    17
+  ],
+  "hp": 80,
+  "types": [
+    "Colorless"
+  ],
+  "description": "広い 縄張りを 持っており 侵入する 邪魔者は 徹底的に つつかれてしまう。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "はばたく",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 0,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719459,
+      "avg": 0.05,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.06,
+      "avg7": 0.03,
+      "avg30": 0.09,
+      "avg-holo": 0.94,
+      "low-holo": 0.02,
+      "trend-holo": 1.06,
+      "avg1-holo": 0.2,
+      "avg7-holo": 0.58,
+      "avg30-holo": 0.7
+    },
+    "tcgplayer": null
+  }
+}

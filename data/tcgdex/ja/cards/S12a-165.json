@@ -1,0 +1,42 @@
+{
+  "category": "Trainer",
+  "id": "S12a-165",
+  "illustrator": "Oswaldo KATO",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/165",
+  "localId": "165",
+  "name": "頂への雪道",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "おたがいの場の「ルールを持つポケモン」の特性は、すべてなくなる。",
+  "trainerType": "Stadium",
+  "regulationMark": "E",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

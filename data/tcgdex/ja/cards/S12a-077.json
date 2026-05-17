@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-077",
+  "illustrator": "NC Empire",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/077",
+  "localId": "077",
+  "name": "ルカリオ",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    448
+  ],
+  "hp": 120,
+  "types": [
+    "Fighting"
+  ],
+  "description": "大岩も 粉々に 砕く 波動と 呼ばれる 力を 操って 獲物を 狩る。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "たけるとうき",
+      "effect": "自分の番に1回使える。このポケモンにダメカンを2個のせる。その後、自分の山札からエネルギーを1枚選び、このポケモンにつける。そして山札を切る。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Fighting"
+      ],
+      "name": "れんぞくはどうだん",
+      "effect": "このポケモンについているエネルギーをすべてトラッシュし、その枚数×60ダメージ追加。",
+      "damage": "10＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Psychic",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687639,
+      "avg": 0.13,
+      "low": 0.02,
+      "trend": 0.17,
+      "avg1": 0.08,
+      "avg7": 0.16,
+      "avg30": 0.13,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

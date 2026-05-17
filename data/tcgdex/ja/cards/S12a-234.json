@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-234",
+  "illustrator": "SIE NANAHARA",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/234",
+  "localId": "234",
+  "name": "ヒスイ ゾロアークVSTAR",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 270,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "VMAX",
+  "abilities": [
+    {
+      "type": "Ability"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "のろいをきざむ",
+      "effect": "自分の場のダメカンがのっているポケモンの数×50ダメージ。",
+      "damage": "50×"
+    },
+    {
+      "name": "特性"
+    },
+    {
+      "name": "ファントムスター",
+      "effect": "自分の番に使える。自分の手札をすべてトラッシュし、山札を7枚引く。［対戦中、自分はVSTARパワーを1回しか使えない。］"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

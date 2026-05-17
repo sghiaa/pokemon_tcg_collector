@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "PCG5-071",
+  "localId": "071",
+  "name": "シフトリー",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG5",
+    "name": "まぼろしの森"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    275
+  ],
+  "hp": 110,
+  "types": [
+    "Darkness"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "進化的ファン",
+      "effect": "ターン中に、Pokã©Monの1つを進化させるために手からシフトリーをプレイすると、進化したPokã©Monの1つを選択できます（シフトリーを除く）。  そのpokã©monとすべてのカードを手に返します。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "反応的な鼓動",
+      "effect": "Shiftryがそれに反応エネルギーカードを添付している場合、防御ポケモンは混乱しています。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "クロスカット",
+      "effect": "防御ポケモンが進化したポケモンである場合、この攻撃は40ダメージに加えて30ダメージを与えます。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.315Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "category": "Trainer",
+  "id": "S9a-061",
+  "illustrator": "sadaji",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/061",
+  "localId": "061",
+  "name": "あとだしターボ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "このカードは、後攻プレイヤーの最初の番しか使えず、使ったら、自分の番は終わる。\n\n自分の山札から基本エネルギーを1枚選び、自分のポケモンにつける。そして山札を切る。",
+  "trainerType": "Item",
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.821Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "PCG1-036",
+  "localId": "036",
+  "name": "Articuno Ex",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 82,
+      "total": 82
+    },
+    "id": "PCG1",
+    "name": "伝説の飛翔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    144
+  ],
+  "hp": 110,
+  "types": [
+    "Water"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "伝説的な上昇",
+      "effect": "ターン中に、Articuno Exを手からベンチに置くと、Articuno ExでアクティブなPokã©Monの1を切り替えることができます。もしそうなら、あなたはあなたのポカモンに取り付けられた任意の数の基本的な水エネルギーカードをArticuno Exに移動することもできます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Colorless"
+      ],
+      "name": "コールドクラッシュ",
+      "effect": "Articuno Exに取り付けられたエネルギーカードを破棄できます。もしそうなら、相手は防御ポケモンに取り付けられたエネルギーカードを破棄します。",
+      "damage": 50
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.015Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

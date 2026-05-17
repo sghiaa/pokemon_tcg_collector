@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-174",
+  "illustrator": "takuyoa",
+  "localId": "174",
+  "name": "ゼクロムex",
+  "rarity": "Black White Rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    644
+  ],
+  "hp": 230,
+  "types": [
+    "Lightning"
+  ],
+  "description": "",
+  "stage": "Basic",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "きりさく",
+      "damage": 50
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "ボルテージバースト",
+      "effect": "相手がすでにとったサイドの枚数×50ダメージ追加。このポケモンにも30ダメージ。",
+      "damage": "130+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829435,
+      "avg": 215.32,
+      "low": 180,
+      "trend": 136.55,
+      "avg1": 187.5,
+      "avg7": 226.55,
+      "avg30": 253.12,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

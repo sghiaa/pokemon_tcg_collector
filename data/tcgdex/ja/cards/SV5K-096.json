@@ -1,0 +1,42 @@
+{
+  "category": "Trainer",
+  "id": "SV5K-096",
+  "illustrator": "DOM",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5K/096",
+  "localId": "096",
+  "name": "ビワ",
+  "set": {
+    "cardCount": {
+      "official": 71,
+      "total": 71
+    },
+    "id": "SV5K",
+    "name": "ワイルドフォース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "相手の手札を見て、その中からグッズを2枚まで選び、トラッシュする。",
+  "trainerType": "Supporter",
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:47.458Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

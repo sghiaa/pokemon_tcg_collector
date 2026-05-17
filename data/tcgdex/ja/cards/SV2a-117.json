@@ -1,0 +1,85 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-117",
+  "illustrator": "aspara",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/117",
+  "localId": "117",
+  "name": "シードラ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    117
+  ],
+  "hp": 80,
+  "types": [
+    "Water"
+  ],
+  "description": "細い 口だが 吸引力は 強い。 口より 大きな エサも 一瞬で 吸いこみ 食べるぞ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ブラインドインク",
+      "effect": "次の相手の番、このワザを受けたポケモンがワザを使うとき、相手はコインを2回投げる。1回でもウラなら、そのワザは失敗。",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.704Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719570,
+      "avg": 0.08,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.12,
+      "avg7": 0.28,
+      "avg30": 0.27,
+      "avg-holo": 1.86,
+      "low-holo": 0.03,
+      "trend-holo": 1.68,
+      "avg1-holo": 0.99,
+      "avg7-holo": 1.92,
+      "avg30-holo": 2.03
+    },
+    "tcgplayer": null
+  }
+}

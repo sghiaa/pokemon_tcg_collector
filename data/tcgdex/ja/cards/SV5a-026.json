@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "SV5a-026",
+  "illustrator": "kawayoo",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5a/026",
+  "localId": "026",
+  "name": "ウネルミナモ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 96
+    },
+    "id": "SV5a",
+    "name": "クリムゾンヘイズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    1009
+  ],
+  "hp": 130,
+  "types": [
+    "Water"
+  ],
+  "description": "謎多き 凶暴な 生物。 古い 探検記に 記された 水の 怪物から 名付けられた。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "オーロラゲイン",
+      "effect": "このポケモンのHPを「20」回復する。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Colorless"
+      ],
+      "name": "うねりさく",
+      "effect": "このポケモンにダメカンを9個までのせ、のせた数×20ダメージ。",
+      "damage": "20×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.020Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

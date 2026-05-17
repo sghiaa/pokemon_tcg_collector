@@ -1,0 +1,64 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-022",
+  "localId": "022",
+  "name": "暗い染色",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    157
+  ],
+  "hp": 80,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "爪のスワイプ",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "急いで炎",
+      "effect": "ポケモンに取り付けられた火災エネルギーカードを廃棄することができます。この方法で破棄された各火エネルギーカードのコインをひっくり返します。この攻撃は、ヘッド数の40回のダメージ倍になります。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

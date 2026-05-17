@@ -1,0 +1,81 @@
+{
+  "category": "Pokemon",
+  "id": "PCG5-064",
+  "localId": "064",
+  "name": "スピンダ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG5",
+    "name": "まぼろしの森"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    327
+  ],
+  "hp": 60,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "パターンの気晴らし",
+      "effect": "Spindaがあなたのアクティブなポカモンである限り、相手の基本的なPokã©Monが攻撃を試みるたびに、相手はコインをひっくり返します。尾の場合、その攻撃は何もしません。 1つ以上のパターンの注意散漫Pokã©-Body各ターンを使用することはできません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "気まぐれなドロー",
+      "effect": "尾がなくなるまでコインをひっくり返します。各ヘッドについて、2枚のカードを描きます。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ダブルエッジ",
+      "effect": "コインをひっくり返します。尾の場合、Spindaはそれ自体に10ダメージを与えます。",
+      "damage": 30
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.315Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

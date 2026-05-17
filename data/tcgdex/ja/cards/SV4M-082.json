@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "SV4M-082",
+  "illustrator": "Satoshi Shirai",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4M/082",
+  "localId": "082",
+  "name": "ギルガルドex",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 95
+    },
+    "id": "SV4M",
+    "name": "未来の一閃"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 330,
+  "types": [
+    "Metal"
+  ],
+  "stage": "Stage2",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Metal"
+      ],
+      "name": "ピアレスエッジ",
+      "effect": "自分がすでにとったサイドの枚数×70ダメージ。",
+      "damage": "70×"
+    },
+    {
+      "cost": [
+        "Metal",
+        "Metal"
+      ],
+      "name": "もろはぎり",
+      "effect": "このポケモンにも30ダメージ。",
+      "damage": 220
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Grass",
+      "value": "-30"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.948Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 741872,
+      "avg": 0.27,
+      "low": 0.05,
+      "trend": 0.32,
+      "avg1": 0.75,
+      "avg7": 0.44,
+      "avg30": 0.3,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

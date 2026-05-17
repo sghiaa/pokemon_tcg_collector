@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "M1L-014",
+  "illustrator": "GIDORA",
+  "localId": "014",
+  "name": "ボルケニオン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "M1L",
+    "name": "メガブレイブ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    721
+  ],
+  "hp": 130,
+  "types": [
+    "Fire"
+  ],
+  "description": "背中の アームから  体内の 水蒸気を 噴射する。  山 ひとつ 吹き飛ばす 威力。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "こがす",
+      "effect": "相手のバトルポケモンをやけどにする。"
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire",
+        "Colorless"
+      ],
+      "name": "バックファイヤー",
+      "effect": "このポケモンについているエネルギーを2個選び、手札にもどす。",
+      "damage": 130
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.756Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 840163,
+      "avg": 0.02,
+      "low": 0.02,
+      "trend": 0.03,
+      "avg1": 0.02,
+      "avg7": 0.02,
+      "avg30": 0.03,
+      "avg-holo": null,
+      "low-holo": 0.02,
+      "trend-holo": 0.02,
+      "avg1-holo": 0.02,
+      "avg7-holo": 0.02,
+      "avg30-holo": 0.02
+    },
+    "tcgplayer": null
+  }
+}

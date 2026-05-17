@@ -1,0 +1,90 @@
+{
+  "category": "Pokemon",
+  "id": "SV5a-022",
+  "illustrator": "aspara",
+  "image": "https://assets.tcgdex.net/ja/SV/SV5a/022",
+  "localId": "022",
+  "name": "フィオネ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 96
+    },
+    "id": "SV5a",
+    "name": "クリムゾンヘイズ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    489
+  ],
+  "hp": 70,
+  "types": [
+    "Water"
+  ],
+  "description": "海の 温度が 高くなると 頭の 浮き袋を ふくらませて 海面を 集団で 漂う。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "まねきよせる",
+      "effect": "自分のトラッシュからサポートを1枚選び、相手に見せて、手札に加える。"
+    },
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "エナジープレス",
+      "effect": "相手のバトルポケモンについているエネルギーの数×20ダメージ。",
+      "damage": "20×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.020Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 761482,
+      "avg": 0.05,
+      "low": 0.02,
+      "trend": 0.06,
+      "avg1": 0.07,
+      "avg7": 0.06,
+      "avg30": 0.04,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 16,
+    "normal": 80,
+    "official": 96,
+    "reverse": 0,
+    "total": 96
+  },
+  "cards": [
+    {
+      "id": "PMCG5-001",
+      "localId": "001",
+      "name": "ブロックのズバット"
+    },
+    {
+      "id": "PMCG5-002",
+      "localId": "002",
+      "name": "エリカの奇妙な（lv.15）"
+    },
+    {
+      "id": "PMCG5-003",
+      "localId": "003",
+      "name": "エリカの奇妙な（LV.10）"
+    },
+    {
+      "id": "PMCG5-004",
+      "localId": "004",
+      "name": "エリカのパラ"
+    },
+    {
+      "id": "PMCG5-005",
+      "localId": "005",
+      "name": "エリカのベルスプラウト（lv.15）"
+    },
+    {
+      "id": "PMCG5-006",
+      "localId": "006",
+      "name": "エリカのタンゲラ"
+    },
+    {
+      "id": "PMCG5-007",
+      "localId": "007",
+      "name": "エリカのブルバサウルス"
+    },
+    {
+      "id": "PMCG5-008",
+      "localId": "008",
+      "name": "ブロックのゴルバット"
+    },
+    {
+      "id": "PMCG5-009",
+      "localId": "009",
+      "name": "エリカの暗闇"
+    },
+    {
+      "id": "PMCG5-010",
+      "localId": "010",
+      "name": "エリカのベルスプラウト（lv.13）"
+    },
+    {
+      "id": "PMCG5-011",
+      "localId": "011",
+      "name": "エリカのweepinbell"
+    },
+    {
+      "id": "PMCG5-012",
+      "localId": "012",
+      "name": "エリカのexeggcute"
+    },
+    {
+      "id": "PMCG5-013",
+      "localId": "013",
+      "name": "エリカのexeggutor"
+    },
+    {
+      "id": "PMCG5-014",
+      "localId": "014",
+      "name": "エリカのvileplume"
+    },
+    {
+      "id": "PMCG5-015",
+      "localId": "015",
+      "name": "エリカのヴィックツリーベル"
+    },
+    {
+      "id": "PMCG5-016",
+      "localId": "016",
+      "name": "ロケットのスキタイヤー"
+    },
+    {
+      "id": "PMCG5-017",
+      "localId": "017",
+      "name": "Brock's Vulpix（LV.16）"
+    },
+    {
+      "id": "PMCG5-018",
+      "localId": "018",
+      "name": "Brock's Vulpix（LV.10）"
+    },
+    {
+      "id": "PMCG5-019",
+      "localId": "019",
+      "name": "ブロックのニネタール"
+    },
+    {
+      "id": "PMCG5-020",
+      "localId": "020",
+      "name": "ロケットのモルト"
+    },
+    {
+      "id": "PMCG5-021",
+      "localId": "021",
+      "name": "MistyのPsyduck"
+    },
+    {
+      "id": "PMCG5-022",
+      "localId": "022",
+      "name": "ミスティのポリワグ"
+    },
+    {
+      "id": "PMCG5-023",
+      "localId": "023",
+      "name": "ミスティのシール"
+    },
+    {
+      "id": "PMCG5-024",
+      "localId": "024",
+      "name": "Misty's Horsea（LV.16）"
+    },
+    {
+      "id": "PMCG5-025",
+      "localId": "025",
+      "name": "Misty's Horsea（LV.10）"
+    },
+    {
+      "id": "PMCG5-026",
+      "localId": "026",
+      "name": "ミスティのゴールデン"
+    },
+    {
+      "id": "PMCG5-027",
+      "localId": "027",
+      "name": "ミスティのstaryu"
+    },
+    {
+      "id": "PMCG5-028",
+      "localId": "028",
+      "name": "ミスティのマジカルプ"
+    },
+    {
+      "id": "PMCG5-029",
+      "localId": "029",
+      "name": "MistyのPoliWhirl"
+    },
+    {
+      "id": "PMCG5-030",
+      "localId": "030",
+      "name": "ミスティの触手"
+    },
+    {
+      "id": "PMCG5-031",
+      "localId": "031",
+      "name": "ミスティのデューゴン"
+    },
+    {
+      "id": "PMCG5-032",
+      "localId": "032",
+      "name": "ミスティのゴルダック"
+    },
+    {
+      "id": "PMCG5-033",
+      "localId": "033",
+      "name": "ミスティのテンタクルエル"
+    },
+    {
+      "id": "PMCG5-034",
+      "localId": "034",
+      "name": "ミスティのシードラ"
+    },
+    {
+      "id": "PMCG5-035",
+      "localId": "035",
+      "name": "ミスティのギャラドス"
+    },
+    {
+      "id": "PMCG5-036",
+      "localId": "036",
+      "name": "Surge's Pikachu中t"
+    },
+    {
+      "id": "PMCG5-037",
+      "localId": "037",
+      "name": "Surgeのマグネミテ（LV.12）"
+    },
+    {
+      "id": "PMCG5-038",
+      "localId": "038",
+      "name": "Surge's Voltorb中t"
+    },
+    {
+      "id": "PMCG5-039",
+      "localId": "039",
+      "name": "Surgeのマグネマイト中,、 Lv.10）"
+    },
+    {
+      "id": "PMCG5-040",
+      "localId": "040",
+      "name": "Surge's Magneton中t"
+    },
+    {
+      "id": "PMCG5-041",
+      "localId": "041",
+      "name": "SurgeのElectabuzz"
+    },
+    {
+      "id": "PMCG5-042",
+      "localId": "042",
+      "name": "Surge's Jolteon中t"
+    },
+    {
+      "id": "PMCG5-043",
+      "localId": "043",
+      "name": "ブロックのサンドリュー"
+    },
+    {
+      "id": "PMCG5-044",
+      "localId": "044",
+      "name": "ブロックのディグレット"
+    },
+    {
+      "id": "PMCG5-045",
+      "localId": "045",
+      "name": "ブロックのマンキー"
+    },
+    {
+      "id": "PMCG5-046",
+      "localId": "046",
+      "name": "ブロックのジオドード（LV.15）"
+    },
+    {
+      "id": "PMCG5-047",
+      "localId": "047",
+      "name": "ブロックのジオドード（LV.13）"
+    },
+    {
+      "id": "PMCG5-048",
+      "localId": "048",
+      "name": "ブロックのオニックス"
+    },
+    {
+      "id": "PMCG5-049",
+      "localId": "049",
+      "name": "ブロックの韻"
+    },
+    {
+      "id": "PMCG5-050",
+      "localId": "050",
+      "name": "ブロックのサンドスラッシュ"
+    },
+    {
+      "id": "PMCG5-051",
+      "localId": "051",
+      "name": "ブロックの入門"
+    },
+    {
+      "id": "PMCG5-052",
+      "localId": "052",
+      "name": "ブロックの砂利"
+    },
+    {
+      "id": "PMCG5-053",
+      "localId": "053",
+      "name": "ブロックのゴーレム"
+    },
+    {
+      "id": "PMCG5-054",
+      "localId": "054",
+      "name": "ロケットのヒットモンチャン"
+    },
+    {
+      "id": "PMCG5-055",
+      "localId": "055",
+      "name": "ブロックのライドン"
+    },
+    {
+      "id": "PMCG5-056",
+      "localId": "056",
+      "name": "Surge's Rattata中t"
+    },
+    {
+      "id": "PMCG5-057",
+      "localId": "057",
+      "name": "Surgeの槍中"
+    },
+    {
+      "id": "PMCG5-058",
+      "localId": "058",
+      "name": "エリカのジグリプフ"
+    },
+    {
+      "id": "PMCG5-059",
+      "localId": "059",
+      "name": "サージ中t"
+    },
+    {
+      "id": "PMCG5-060",
+      "localId": "060",
+      "name": "エリカのクリーフ"
+    },
+    {
+      "id": "PMCG5-061",
+      "localId": "061",
+      "name": "ブロックのリキトゥン"
+    },
+    {
+      "id": "PMCG5-062",
+      "localId": "062",
+      "name": "Surge's Eevee中t"
+    },
+    {
+      "id": "PMCG5-063",
+      "localId": "063",
+      "name": "エリカのドラチーニ"
+    },
+    {
+      "id": "PMCG5-064",
+      "localId": "064",
+      "name": "Surgeの恐怖中"
+    },
+    {
+      "id": "PMCG5-065",
+      "localId": "065",
+      "name": "エリカのクレファー"
+    },
+    {
+      "id": "PMCG5-066",
+      "localId": "066",
+      "name": "エリカのドラゴンエア"
+    },
+    {
+      "id": "PMCG5-067",
+      "localId": "067",
+      "name": "エネルギーの流れ"
+    },
+    {
+      "id": "PMCG5-068",
+      "localId": "068",
+      "name": "ミスティの決闘"
+    },
+    {
+      "id": "PMCG5-069",
+      "localId": "069",
+      "name": "ミスティの涙"
+    },
+    {
+      "id": "PMCG5-070",
+      "localId": "070",
+      "name": "狭いジム"
+    },
+    {
+      "id": "PMCG5-071",
+      "localId": "071",
+      "name": "想起"
+    },
+    {
+      "id": "PMCG5-072",
+      "localId": "072",
+      "name": "エリカのメイド"
+    },
+    {
+      "id": "PMCG5-073",
+      "localId": "073",
+      "name": "エリカの香水"
+    },
+    {
+      "id": "PMCG5-074",
+      "localId": "074",
+      "name": "慈善"
+    },
+    {
+      "id": "PMCG5-075",
+      "localId": "075",
+      "name": "ミスティの怒り"
+    },
+    {
+      "id": "PMCG5-076",
+      "localId": "076",
+      "name": "バーミリオンシティジム"
+    },
+    {
+      "id": "PMCG5-077",
+      "localId": "077",
+      "name": "ブロックのトレーニング方法"
+    },
+    {
+      "id": "PMCG5-078",
+      "localId": "078",
+      "name": "セラドンシティジム"
+    },
+    {
+      "id": "PMCG5-079",
+      "localId": "079",
+      "name": "ピューターシティジム"
+    },
+    {
+      "id": "PMCG5-080",
+      "localId": "080",
+      "name": "セルリアンシティジム"
+    },
+    {
+      "id": "PMCG5-081",
+      "localId": "081",
+      "name": "Surgeの条約"
+    },
+    {
+      "id": "PMCG5-082",
+      "localId": "082",
+      "name": "良いマナー"
+    },
+    {
+      "id": "PMCG5-083",
+      "localId": "083",
+      "name": "エリカ"
+    },
+    {
+      "id": "PMCG5-084",
+      "localId": "084",
+      "name": "エリカの優しさ"
+    },
+    {
+      "id": "PMCG5-085",
+      "localId": "085",
+      "name": "霧"
+    },
+    {
+      "id": "PMCG5-086",
+      "localId": "086",
+      "name": "ミスティの願い"
+    },
+    {
+      "id": "PMCG5-087",
+      "localId": "087",
+      "name": "カオスジム"
+    },
+    {
+      "id": "PMCG5-088",
+      "localId": "088",
+      "name": "秘密の使命"
+    },
+    {
+      "id": "PMCG5-089",
+      "localId": "089",
+      "name": "ブロック"
+    },
+    {
+      "id": "PMCG5-090",
+      "localId": "090",
+      "name": "ブロックの保護"
+    },
+    {
+      "id": "PMCG5-091",
+      "localId": "091",
+      "name": "レジスタンスジム"
+    },
+    {
+      "id": "PMCG5-092",
+      "localId": "092",
+      "name": "中佐"
+    },
+    {
+      "id": "PMCG5-093",
+      "localId": "093",
+      "name": "Surgeの秘密計画中"
+    },
+    {
+      "id": "PMCG5-094",
+      "localId": "094",
+      "name": "除去ジムはありません"
+    },
+    {
+      "id": "PMCG5-095",
+      "localId": "095",
+      "name": "ロケットのトレーニングジム"
+    },
+    {
+      "id": "PMCG5-096",
+      "localId": "096",
+      "name": "ロケットのtrap"
+    }
+  ],
+  "id": "PMCG5",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "リーダーズスタジアム",
+  "releaseDate": "1998-10-24",
+  "serie": {
+    "id": "PMCG",
+    "name": "ポケットモンスターカードゲーム"
+  }
+}

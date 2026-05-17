@@ -1,0 +1,64 @@
+{
+  "category": "Energy",
+  "id": "SV11W-086",
+  "illustrator": "",
+  "localId": "086",
+  "name": "イグニッションエネルギー",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11W",
+    "name": "ホワイトフレア"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": true,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "pokeball",
+      "variantId": "3739bbtj3i910y5ynn9xc6ryf"
+    }
+  ],
+  "effect": "ポケモンについているこのカードは、自分の番の終わりにトラッシュする。 このカードは、ポケモンについているかぎり、エネルギー1個ぶんとしてはたらく。 進化ポケモンについているなら、エネルギー3個ぶんとしてはたらく。",
+  "energyType": "Special",
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829089,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.05,
+      "avg1": 0.09,
+      "avg7": 0.05,
+      "avg30": 0.05,
+      "avg-holo": 0.19,
+      "low-holo": 0.02,
+      "trend-holo": 0.2,
+      "avg1-holo": 0.5,
+      "avg7-holo": 0.19,
+      "avg30-holo": 0.19
+    },
+    "tcgplayer": null
+  }
+}

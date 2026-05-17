@@ -1,0 +1,84 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-107",
+  "illustrator": "aspara",
+  "localId": "107",
+  "name": "オタマロ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    535
+  ],
+  "hp": 60,
+  "types": [
+    "Water"
+  ],
+  "description": "甲高い 警戒音を ほほの 振動で 発生させて 仲間に 危険を 知らせる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "りんしょう",
+      "effect": "自分の場の、ワザ「りんしょう」を持つポケモンの数×20ダメージ。",
+      "damage": "20x"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829350,
+      "avg": 3.38,
+      "low": 0.99,
+      "trend": 3.67,
+      "avg1": 3.98,
+      "avg7": 3.89,
+      "avg30": 3.49,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

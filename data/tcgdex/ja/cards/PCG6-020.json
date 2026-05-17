@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "PCG6-020",
+  "localId": "020",
+  "name": "ティラニター（デルタ種）",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG6",
+    "name": "ホロンの研究塔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    248
+  ],
+  "hp": 120,
+  "types": [
+    "Fire"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ドローを押しつぶします",
+      "effect": "ターン中（攻撃の前に）一度、デッキの一番上のカードを明らかにすることができます。そのカードが基本的なエネルギーカードの場合は、Pokã©Monの1つに添付してください。そうでない場合は、カードをデッキの上に戻します。 Tyranitarが特別な状態の影響を受けている場合、この力は使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Fire",
+        "Metal",
+        "Colorless"
+      ],
+      "name": "デルタクラッシュ",
+      "effect": "Tyranitarに取り付けられたエネルギーカードを捨てることができます。そうした場合、この攻撃は50ダメージに加えて20ダメージを与えます。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.314Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

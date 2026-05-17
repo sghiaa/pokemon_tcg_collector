@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV9a-038",
+  "illustrator": "Izucch",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9a/038",
+  "localId": "038",
+  "name": "ライボルト",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "SV9a",
+    "name": "熱風のアリーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    310
+  ],
+  "hp": 120,
+  "types": [
+    "Lightning"
+  ],
+  "description": "人前には めったに 姿を 見せない。 雷の 落ちた 場所に すみかが あると いう。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "エレキック",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "フラッシュインパクト",
+      "effect": "自分のベンチポケモン1匹にも、40ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
+      "damage": 120
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.752Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

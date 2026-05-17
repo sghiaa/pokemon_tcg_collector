@@ -1,0 +1,83 @@
+{
+  "category": "Pokemon",
+  "id": "M3-048",
+  "illustrator": "Kedamahadaitai Yawarakai",
+  "localId": "048",
+  "name": "ゴースト",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 117
+    },
+    "id": "M3",
+    "name": "ムニキスゼロ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    93
+  ],
+  "hp": 100,
+  "types": [
+    "Darkness"
+  ],
+  "evolveFrom": "ゴース",
+  "description": "ガス状の 舌で なめられると 魂を 取られてしまう。 闇に 隠れて 獲物を 狙う。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness"
+      ],
+      "name": "のろう",
+      "effect": "相手のバトルポケモンに、ダメカンを3個のせる。"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.975Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 867970,
+      "avg": 0.04,
+      "low": 0.02,
+      "trend": 0.09,
+      "avg1": 0.05,
+      "avg7": 0.1,
+      "avg30": 0.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

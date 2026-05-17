@@ -1,0 +1,88 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-029",
+  "illustrator": "HYOGONOSUKE",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/029",
+  "localId": "029",
+  "name": "マナフィ",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    490
+  ],
+  "hp": 70,
+  "types": [
+    "Water"
+  ],
+  "description": "どんな ポケモンとでも 心を 通い合わせる ことが できる 不思議な 能力を 持っている。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "なみのヴェール",
+      "effect": "このポケモンがいるかぎり、自分のベンチポケモン全員は、相手のワザのダメージを受けない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "みずかけ",
+      "damage": 20
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687509,
+      "avg": 0.13,
+      "low": 0.02,
+      "trend": 0.1,
+      "avg1": 0.07,
+      "avg7": 0.13,
+      "avg30": 0.08,
+      "avg-holo": 0.3,
+      "low-holo": 0.05,
+      "trend-holo": 0.36,
+      "avg1-holo": 0.99,
+      "avg7-holo": 0.39,
+      "avg30-holo": 0.26
+    },
+    "tcgplayer": null
+  }
+}

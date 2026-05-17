@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 173,
+    "reverse": 0,
+    "total": 173
+  },
+  "cards": [],
+  "id": "SM12a",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "TAG TEAM GX タッグオールスターズ",
+  "releaseDate": "2019-10-04",
+  "serie": {
+    "id": "SM",
+    "name": "サン＆ムーン"
+  }
+}

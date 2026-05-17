@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "S9a-048",
+  "illustrator": "AKIRA EGAWA",
+  "image": "https://assets.tcgdex.net/ja/S/S9a/048",
+  "localId": "048",
+  "name": "ヒスイ ハリーマン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 67,
+      "total": 93
+    },
+    "id": "S9a",
+    "name": "バトルリージョン"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    904
+  ],
+  "hp": 130,
+  "types": [
+    "Darkness"
+  ],
+  "description": "槍の如き 針と 凶暴なる 気質にて 海鬼の 異名を 持つ ポケモン。 毒を すすりて 己の 糧とす。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "name": "げきつうどく",
+      "effect": "相手のバトルポケモンをどくにする。このどくでのせるダメカンの数は5個になる。"
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "ハリつけ",
+      "effect": "次の相手の番、このワザを受けたポケモンは、にげられない。",
+      "damage": 50
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.821Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

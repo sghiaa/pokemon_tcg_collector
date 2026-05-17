@@ -1,0 +1,77 @@
+{
+  "category": "Pokemon",
+  "id": "SV3a-031",
+  "illustrator": "Yuya Oka",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3a/031",
+  "localId": "031",
+  "name": "ガケガニ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 62,
+      "total": 92
+    },
+    "id": "SV3a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    950
+  ],
+  "hp": 120,
+  "types": [
+    "Fighting"
+  ],
+  "description": "逆さまになって 崖の 上から 獲物を 狙うが 頭に 血が上るので 長くは 待てない。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ヒステリックシザー",
+      "effect": "このポケモンが特殊状態なら、160ダメージ追加。",
+      "damage": "30+"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting"
+      ],
+      "name": "ボイルドプレス",
+      "effect": "このポケモンをやけどにする。",
+      "damage": 80
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.752Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

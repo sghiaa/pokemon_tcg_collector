@@ -1,0 +1,65 @@
+{
+  "category": "Pokemon",
+  "id": "neo3-005",
+  "localId": "005",
+  "name": "パラセクト",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 57,
+      "total": 57
+    },
+    "id": "neo3",
+    "name": "めざめる伝説",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo3/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    47
+  ],
+  "hp": 60,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "name": "アレルギー性花粉",
+      "effect": "ParaSectがプレイしている限り、プレイヤーの破棄パイルのカードは、攻撃やポケモンパワーの影響を受けません。 ParaSectが眠り、混乱し、麻痺した場合、このパワーは機能しなくなります。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Grass"
+      ],
+      "name": "睡眠ピンチャー",
+      "effect": "コインをひっくり返します。頭の場合、防御するポケモンは今眠っています。",
+      "damage": 30
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "PMCG5-009",
+  "localId": "009",
+  "name": "エリカの暗闇",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 96,
+      "total": 96
+    },
+    "id": "PMCG5",
+    "name": "リーダーズスタジアム"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    44
+  ],
+  "hp": 60,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "癒しの花粉",
+      "effect": "コインをひっくり返します。頭の場合は、エリカの暗闇から4つのダメージカウンターを削除します。エリカの暗闇にそれよりもダメージカウンターが少ない場合は、それらすべてを削除します。"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Grass"
+      ],
+      "name": "魔法の花粉",
+      "effect": "コインをひっくり返します。頭の場合、防御するポケモンは今、眠っている、混乱し、麻痺し、毒されています（あなたの選択）。",
+      "damage": 30
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.023Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

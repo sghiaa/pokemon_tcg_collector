@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-025",
+  "illustrator": "Nisota Niso",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/025",
+  "localId": "025",
+  "name": "ニョロボン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    62
+  ],
+  "hp": 170,
+  "types": [
+    "Water"
+  ],
+  "description": "発達した 手足を 使って ほんの 一瞬だけなら 水の上を 走ることができる。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "さいみんじゅつ",
+      "effect": "相手のバトルポケモンをねむりにする。"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ジャンピングアッパー",
+      "effect": "のぞむなら、120ダメージ追加。その場合、このポケモンと、ついているすべてのカードを、自分の山札にもどして切る。",
+      "damage": "120+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

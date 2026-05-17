@@ -1,0 +1,68 @@
+{
+  "category": "Pokemon",
+  "id": "SV9a-045",
+  "illustrator": "Aliya Chen",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9a/045",
+  "localId": "045",
+  "name": "ドロバンコ",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "SV9a",
+    "name": "熱風のアリーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    749
+  ],
+  "hp": 90,
+  "types": [
+    "Fighting"
+  ],
+  "description": "まとっている 泥は 食べた 土を 反芻したもの。 長時間 日差しを 浴びても 乾かないのだ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "つっぱしる",
+      "effect": "ウラが出るまでコインを投げ、オモテの数×40ダメージ。",
+      "damage": "40×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.752Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

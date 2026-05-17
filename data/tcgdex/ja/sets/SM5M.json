@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 66,
+    "reverse": 0,
+    "total": 66
+  },
+  "cards": [],
+  "id": "SM5M",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "ウルトラムーン",
+  "releaseDate": "2017-12-08",
+  "serie": {
+    "id": "SM",
+    "name": "サン＆ムーン"
+  }
+}

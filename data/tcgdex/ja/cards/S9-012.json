@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "S9-012",
+  "illustrator": "Satoshi Shirai",
+  "image": "https://assets.tcgdex.net/ja/S/S9/012",
+  "localId": "012",
+  "name": "シェイミV",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 127
+    },
+    "id": "S9",
+    "name": "スターバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 190,
+  "types": [
+    "Grass"
+  ],
+  "stage": "Basic",
+  "suffix": "V",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "はばたく",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Grass",
+        "Colorless"
+      ],
+      "name": "リベンジバースト",
+      "effect": "相手がすでにとったサイドの枚数×40ダメージ追加。",
+      "damage": "60＋"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.288Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

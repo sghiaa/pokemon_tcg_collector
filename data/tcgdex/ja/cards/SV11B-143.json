@@ -1,0 +1,95 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-143",
+  "illustrator": "Uninori",
+  "localId": "143",
+  "name": "ワルビアル",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    553
+  ],
+  "hp": 170,
+  "types": [
+    "Darkness"
+  ],
+  "evolveFrom": "ワルビル",
+  "description": "出会った 獲物は 逃がさない。 自動車の ボディを 食いちぎる 強力な アゴを 持つ。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "シメる",
+      "effect": "相手は相手自身の手札を2枚選び、トラッシュする。",
+      "damage": 60
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Darkness",
+        "Colorless"
+      ],
+      "name": "カースドスラッグ",
+      "effect": "相手の手札が3枚以下なら、120ダメージ追加。",
+      "damage": "120+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829401,
+      "avg": 5.08,
+      "low": 3.99,
+      "trend": 5.45,
+      "avg1": 4.88,
+      "avg7": 5.32,
+      "avg30": 5.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

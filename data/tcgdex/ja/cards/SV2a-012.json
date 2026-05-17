@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-012",
+  "illustrator": "Tika Matsuno",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/012",
+  "localId": "012",
+  "name": "バタフリー",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    12
+  ],
+  "hp": 130,
+  "types": [
+    "Grass"
+  ],
+  "description": "毎日 ミツを 集めまわる。 脚の 産毛に ミツを 塗りこんで 巣に 持ち帰る 習性をもつ。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "ふきとばし",
+      "effect": "相手のバトルポケモンをベンチポケモンと入れ替える。［バトル場に出すポケモンは相手が選ぶ。］",
+      "damage": 60
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "バイバイフライト",
+      "effect": "このポケモンと、相手のベンチポケモンを1匹選び、それぞれのポケモンと、ついているすべてのカードを、山札にもどして切る。相手のベンチポケモンがいないなら、このワザは失敗。"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719454,
+      "avg": 0.53,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.08,
+      "avg7": 0.1,
+      "avg30": 0.35,
+      "avg-holo": 3.75,
+      "low-holo": 0.5,
+      "trend-holo": 6.04,
+      "avg1-holo": 0.99,
+      "avg7-holo": 6.36,
+      "avg30-holo": 4.05
+    },
+    "tcgplayer": null
+  }
+}

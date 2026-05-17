@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "S9-049",
+  "illustrator": "Saki Hayashiro",
+  "image": "https://assets.tcgdex.net/ja/S/S9/049",
+  "localId": "049",
+  "name": "エルフーンV",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 100,
+      "total": 127
+    },
+    "id": "S9",
+    "name": "スターバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 190,
+  "types": [
+    "Psychic"
+  ],
+  "stage": "Basic",
+  "suffix": "V",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "おじゃまなわたげ",
+      "effect": "次の相手の番、このワザを受けたたねポケモンは、ワザが使えない。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Psychic",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "コットンガード",
+      "effect": "次の相手の番、このポケモンが受けるワザのダメージは「-30」される。",
+      "damage": 90
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.288Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

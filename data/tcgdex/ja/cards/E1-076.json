@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "E1-076",
+  "localId": "076",
+  "name": "爆風",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 128,
+      "total": 128
+    },
+    "id": "E1",
+    "name": "基本拡張パック"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    9
+  ],
+  "hp": 100,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "ジェットストリーム",
+      "effect": "ターン中（攻撃の前）に一度、BlastoiseがあなたのアクティブなPokmonである場合、コインをひっくり返すことができます。頭の場合は、爆風に取り付けられたエネルギーカードを捨ててください。次に、防衛ポクモンにエネルギーカードが接続されている場合は、それらの1つを選択して破棄します。爆風が特別な状態の影響を受ける場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Colorless"
+      ],
+      "name": "エネルギー大砲",
+      "effect": "40のダメージに加えて、爆風に付着した各エネルギーのダメージがさらに10件ありますが、この攻撃のエネルギーコストの支払いには使用されません。この方法で20以上のダメージを追加することはできません。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.326Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

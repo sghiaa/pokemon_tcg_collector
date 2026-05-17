@@ -1,0 +1,93 @@
+{
+  "category": "Pokemon",
+  "id": "SV3a-013",
+  "illustrator": "aspara",
+  "image": "https://assets.tcgdex.net/ja/SV/SV3a/013",
+  "localId": "013",
+  "name": "ランターン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 62,
+      "total": 92
+    },
+    "id": "SV3a",
+    "name": "レイジングサーフ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    171
+  ],
+  "hp": 120,
+  "types": [
+    "Lightning"
+  ],
+  "description": "強い 光を 放ち 獲物の 目を 眩ませる。 隙が できたら 電撃を おみまいする。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ピッカリだま",
+      "damage": 50
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "アクアスパーク",
+      "effect": "このポケモンにエネルギーがついているなら、120ダメージ追加。",
+      "damage": "80+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.751Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 734252,
+      "avg": 0.1,
+      "low": 0.02,
+      "trend": 0.06,
+      "avg1": 0.28,
+      "avg7": 0.06,
+      "avg30": 0.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

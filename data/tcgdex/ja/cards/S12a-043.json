@@ -1,0 +1,72 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-043",
+  "illustrator": "kodama",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/043",
+  "localId": "043",
+  "name": "エレズン",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    848
+  ],
+  "hp": 60,
+  "types": [
+    "Lightning"
+  ],
+  "description": "毒素を 化学変化 させて 電気を 出す。 電力は 弱いが ビリビリと 痺れる。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "なきごえ",
+      "effect": "次の相手の番、このワザを受けたポケモンが使うワザのダメージは「-30」される。"
+    },
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "プチボルト",
+      "damage": 10
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "E",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.163Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

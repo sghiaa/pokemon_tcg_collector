@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV6-041",
+  "illustrator": "PLANETA Yamashita",
+  "image": "https://assets.tcgdex.net/ja/SV/SV6/041",
+  "localId": "041",
+  "name": "レントラーex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 101,
+      "total": 101
+    },
+    "id": "SV6",
+    "name": "変幻の仮面"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 310,
+  "types": [
+    "Lightning"
+  ],
+  "stage": "Stage2",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "つきさすがんこう",
+      "effect": "相手の手札を見て、その中からカードを1枚選び、トラッシュする。",
+      "damage": 120
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Lightning"
+      ],
+      "name": "ボルトストライク",
+      "effect": "このポケモンについているエネルギーを、すべてトラッシュする。",
+      "damage": 250
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "H",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.381Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

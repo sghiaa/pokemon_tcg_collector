@@ -1,0 +1,95 @@
+{
+  "category": "Pokemon",
+  "id": "M2-004",
+  "illustrator": "5ban Graphics",
+  "localId": "004",
+  "name": "メガヘラクロスex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 116
+    },
+    "id": "M2",
+    "name": "インフェルノX"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    214
+  ],
+  "hp": 280,
+  "types": [
+    "Grass"
+  ],
+  "description": "",
+  "stage": "Basic",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Grass",
+        "Grass"
+      ],
+      "name": "パンツァーホーン",
+      "effect": "前の相手の番に、このポケモンが受けたワザのダメージと同じダメージ追加。",
+      "damage": "100+"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Grass"
+      ],
+      "name": "やまどつき",
+      "effect": "相手の山札を上から2枚トラッシュする。",
+      "damage": 170
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.935Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 850511,
+      "avg": 0.19,
+      "low": 0.02,
+      "trend": 0.21,
+      "avg1": 0.21,
+      "avg7": 0.25,
+      "avg30": 0.21,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

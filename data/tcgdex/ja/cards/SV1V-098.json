@@ -1,0 +1,41 @@
+{
+  "category": "Trainer",
+  "id": "SV1V-098",
+  "illustrator": "kirisAki",
+  "image": "https://assets.tcgdex.net/ja/SV/SV1V/098",
+  "localId": "098",
+  "name": "博士の研究（フトゥー博士）",
+  "set": {
+    "cardCount": {
+      "official": 78,
+      "total": 108
+    },
+    "id": "SV1V",
+    "name": "バイオレットex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "effect": "自分の手札をすべてトラッシュし、山札を7枚引く。",
+  "trainerType": "Supporter",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.655Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

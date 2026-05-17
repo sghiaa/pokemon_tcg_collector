@@ -1,0 +1,347 @@
+[
+  {
+    "id": "basep",
+    "name": "Wizards Black Star Promos",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "wp",
+    "name": "W Promotional",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "jumbo",
+    "name": "Jumbo cards",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "si1",
+    "name": "Southern Islands",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "sp",
+    "name": "Sample",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "bog",
+    "name": "Best of game",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "np",
+    "name": "Nintendo Black Star Promos",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "ex5.5",
+    "name": "Poké Card Creator Pack",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-ex-latia",
+    "name": "EX trainer Kit (Latias)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-ex-latio",
+    "name": "EX trainer Kit (Latios)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-ex-p",
+    "name": "EX trainer Kit 2 (Plusle)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-ex-m",
+    "name": "EX trainer Kit 2 (Minun)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "dpp",
+    "name": "DP Black Star Promos",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-dp-l",
+    "name": "DP trainer Kit (Lucario)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-dp-m",
+    "name": "DP trainer Kit (Manaphy)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "ru1",
+    "name": "Pokémon Rumble",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "hgssp",
+    "name": "HGSS Black Star Promos",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-hs-g",
+    "name": "HS trainer Kit (Gyarados)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-hs-r",
+    "name": "HS trainer Kit (Raichu)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "bwp",
+    "name": "BW Black Star Promos",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "2011bw",
+    "name": "McDonald's Collection 2011",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-bw-e",
+    "name": "BW trainer Kit (Excadrill)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-bw-z",
+    "name": "BW trainer Kit (Zoroark)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "2012bw",
+    "name": "McDonald's Collection 2012",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "xyp",
+    "name": "XY Black Star Promos",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "xy0",
+    "name": "Kalos Starter Set",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-xy-n",
+    "name": "XY trainer Kit (Noivern)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-xy-sy",
+    "name": "XY trainer Kit (Sylveon)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "2014xy",
+    "name": "McDonald's Collection 2014",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-xy-w",
+    "name": "XY trainer Kit (Wigglytuff)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-xy-b",
+    "name": "XY trainer Kit (Bisharp)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-xy-latio",
+    "name": "XY trainer Kit (Latios)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-xy-latia",
+    "name": "XY trainer Kit (Latias)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "2015xy",
+    "name": "McDonald's Collection 2015",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-xy-p",
+    "name": "XY trainer Kit (Pikachu Libre)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-xy-su",
+    "name": "XY trainer Kit (Suicune)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "2016xy",
+    "name": "McDonald's Collection 2016",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "smp",
+    "name": "SM Black Star Promos",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-sm-l",
+    "name": "SM trainer Kit (Lycanroc)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "tk-sm-r",
+    "name": "SM trainer Kit (Alolan Raichu)",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "2017sm",
+    "name": "McDonald's Collection 2017",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "2018sm",
+    "name": "McDonald's Collection 2018",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "2019sm",
+    "name": "McDonald's Collection 2019",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "swshp",
+    "name": "SWSH Black Star Promos",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "fut2020",
+    "name": "Pokémon Futsal 2020",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "2021swsh",
+    "name": "McDonald's Collection 2021",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "2022swsh",
+    "name": "McDonald's Collection 2022",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "svp",
+    "name": "SVP Black Star Promos",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "sve",
+    "name": "Scarlet & Violet Energy",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "2023sv",
+    "name": "McDonald's Collection 2023",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "mfb",
+    "name": "My First Battle",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "P-A",
+    "name": "Promos-A",
+    "reason": "Pokemon TCG Pocket"
+  },
+  {
+    "id": "A1",
+    "name": "Genetic Apex",
+    "reason": "Pokemon TCG Pocket"
+  },
+  {
+    "id": "2024sv",
+    "name": "McDonald's Collection 2024",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "A1a",
+    "name": "Mythical Island",
+    "reason": "Pokemon TCG Pocket"
+  },
+  {
+    "id": "A2",
+    "name": "Space-Time Smackdown",
+    "reason": "Pokemon TCG Pocket"
+  },
+  {
+    "id": "A2a",
+    "name": "Triumphant Light",
+    "reason": "Pokemon TCG Pocket"
+  },
+  {
+    "id": "A2b",
+    "name": "Shining Revelry",
+    "reason": "Pokemon TCG Pocket"
+  },
+  {
+    "id": "A3",
+    "name": "Celestial Guardians",
+    "reason": "Pokemon TCG Pocket"
+  },
+  {
+    "id": "A3a",
+    "name": "Extradimensional Crisis",
+    "reason": "Pokemon TCG Pocket"
+  },
+  {
+    "id": "A3b",
+    "name": "Eevee Grove",
+    "reason": "Pokemon TCG Pocket"
+  },
+  {
+    "id": "A4",
+    "name": "Wisdom of Sea and Sky",
+    "reason": "Pokemon TCG Pocket"
+  },
+  {
+    "id": "A4a",
+    "name": "Secluded Springs",
+    "reason": "Pokemon TCG Pocket"
+  },
+  {
+    "id": "mee",
+    "name": "Mega Evolution Energy",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "mep",
+    "name": "MEP Black Star Promos",
+    "reason": "Non-pack product"
+  },
+  {
+    "id": "B1",
+    "name": "Mega Rising",
+    "reason": "Pokemon TCG Pocket"
+  },
+  {
+    "id": "B1a",
+    "name": "Crimson Blaze",
+    "reason": "Pokemon TCG Pocket"
+  },
+  {
+    "id": "B2",
+    "name": "Fantastical Parade",
+    "reason": "Pokemon TCG Pocket"
+  },
+  {
+    "id": "B2a",
+    "name": "Paldean Wonders",
+    "reason": "Pokemon TCG Pocket"
+  }
+]

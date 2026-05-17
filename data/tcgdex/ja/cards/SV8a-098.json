@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV8a-098",
+  "illustrator": "Cona Nitanda",
+  "image": "https://assets.tcgdex.net/ja/SV/SV8a/098",
+  "localId": "098",
+  "name": "モルペコ",
+  "rarity": "None",
+  "set": {
+    "cardCount": {
+      "official": 187,
+      "total": 237
+    },
+    "id": "SV8a",
+    "name": "テラスタルフェスex"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    877
+  ],
+  "hp": 70,
+  "types": [
+    "Darkness"
+  ],
+  "description": "空腹ホルモンで 性質が 変化。 お腹が 満たされるまで 悪の 限りを つくす。",
+  "stage": "Basic",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "はらへりダッシュ",
+      "effect": "このポケモンにエネルギーがついていないなら、このポケモンのにげるためのエネルギーは、すべてなくなる。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Darkness"
+      ],
+      "name": "エネしゃりん",
+      "effect": "このポケモンについているエネルギーを2個選び、ベンチポケモン1匹につけ替える。",
+      "damage": 70
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.005Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

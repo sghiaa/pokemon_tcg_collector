@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "S12-015",
+  "illustrator": "Narumi Sato",
+  "image": "https://assets.tcgdex.net/ja/S/S12/015",
+  "localId": "015",
+  "name": "ニャビー",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 98,
+      "total": 125
+    },
+    "id": "S12",
+    "name": "パラダイムトリガー"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    725
+  ],
+  "hp": 70,
+  "types": [
+    "Fire"
+  ],
+  "description": "１年に ２度 毛が 生え変わる。 時期が くると 自分の 身体に 火を つけて 古い 毛を 焼く。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Fire"
+      ],
+      "name": "かじる",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Fire",
+        "Fire"
+      ],
+      "name": "しかえし",
+      "effect": "このポケモンにのっているダメカンの数×20ダメージ。",
+      "damage": "20×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Water",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.223Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 680154,
+      "avg": 0.07,
+      "low": 0.02,
+      "trend": 0.08,
+      "avg1": 0.2,
+      "avg7": 0.06,
+      "avg30": 0.05,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

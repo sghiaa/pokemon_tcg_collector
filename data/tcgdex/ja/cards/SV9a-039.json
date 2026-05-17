@@ -1,0 +1,92 @@
+{
+  "category": "Pokemon",
+  "id": "SV9a-039",
+  "illustrator": "Yoshimi Miyoshi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9a/039",
+  "localId": "039",
+  "name": "ロトム",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "SV9a",
+    "name": "熱風のアリーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    479
+  ],
+  "hp": 60,
+  "types": [
+    "Lightning"
+  ],
+  "description": "電気のような 体は 一部の 機械に 入り込むことが できる。 そして その体で いたずらする。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "おどろかす",
+      "effect": "相手の手札からオモテを見ないで1枚選び、そのカードのオモテを見て、相手の山札にもどして切る。",
+      "damage": 20
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ガジェットショー",
+      "effect": "自分のポケモン全員についている「ポケモンのどうぐ」の数×30ダメージ。",
+      "damage": "30×"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.752Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 699710,
+      "avg": null,
+      "low": 3.4,
+      "trend": 0,
+      "avg1": null,
+      "avg7": null,
+      "avg30": null,
+      "avg-holo": 3.75,
+      "low-holo": 3.4,
+      "trend-holo": 5.21,
+      "avg1-holo": 4,
+      "avg7-holo": 5.96,
+      "avg30-holo": 6.99
+    },
+    "tcgplayer": null
+  }
+}

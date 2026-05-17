@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "SV4M-037",
+  "illustrator": "KEIICHIRO ITO",
+  "image": "https://assets.tcgdex.net/ja/SV/SV4M/037",
+  "localId": "037",
+  "name": "デカヌチャン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 66,
+      "total": 95
+    },
+    "id": "SV4M",
+    "name": "未来の一閃"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    959
+  ],
+  "hp": 130,
+  "types": [
+    "Psychic"
+  ],
+  "description": "１００キロを 超える ハンマーを 軽々 振りまわして 欲しいものを 奪い取り 棲み処へと 持ち帰る。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "はかいのいちげき",
+      "effect": "相手のバトルポケモンについているエネルギーを1個選び、トラッシュする。",
+      "damage": 30
+    },
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "ごうきんハンマー",
+      "effect": "このポケモンにエネルギーがついているなら、120ダメージ追加。",
+      "damage": "60+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Metal",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.947Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

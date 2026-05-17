@@ -1,0 +1,76 @@
+{
+  "category": "Pokemon",
+  "id": "SV9a-049",
+  "illustrator": "Kazumasa Yasukuni",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9a/049",
+  "localId": "049",
+  "name": "オーガポン いしずえのめん",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "SV9a",
+    "name": "熱風のアリーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    1017
+  ],
+  "hp": 110,
+  "types": [
+    "Fighting"
+  ],
+  "description": "家を 支える 礎のように どっしりと 衝撃を 受け止める 守りに 秀でた 姿。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "いわかぐら",
+      "effect": "自分の山札から「基本エネルギー」を1枚選び、自分のポケモンにつける。そして山札を切る。"
+    },
+    {
+      "cost": [
+        "Fighting",
+        "Fighting",
+        "Colorless"
+      ],
+      "name": "やまどつき",
+      "effect": "相手の山札を上から1枚トラッシュする。",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.753Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 60,
+    "reverse": 0,
+    "total": 60
+  },
+  "cards": [],
+  "id": "S1H",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "シールド",
+  "releaseDate": "2019-12-06",
+  "serie": {
+    "id": "S",
+    "name": "剣と盾"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "category": "Pokemon",
+  "id": "neo4-038",
+  "localId": "038",
+  "name": "ダークオマスター",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    },
+    "id": "neo4",
+    "name": "闇、そして光へ...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    139
+  ],
+  "hp": 70,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "先史時代の水",
+      "effect": "相手が進化したポケモンをプレイしている場合は、1つを選択してコインをひっくり返します。頭の場合、対戦相手はそのポケモンで最高のステージ進化カードを取り、それを彼または彼女のデッキにシャッフルします。"
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless"
+      ],
+      "name": "暗い触手",
+      "effect": "対戦相手の次のターン中、防御するポケモンは攻撃やポケモンの力の影響を除いて進化することはできません。 （ポケモンがこの効果を終了することをベンチに入れてください。）",
+      "damage": 30
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.831Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

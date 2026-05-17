@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 70,
+    "reverse": 0,
+    "total": 70
+  },
+  "cards": [],
+  "id": "S2a",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "爆炎ウォーカー",
+  "releaseDate": "2020-04-24",
+  "serie": {
+    "id": "S",
+    "name": "剣と盾"
+  }
+}

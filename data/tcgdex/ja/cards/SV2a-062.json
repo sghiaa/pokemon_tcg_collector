@@ -1,0 +1,93 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-062",
+  "illustrator": "Kurata So",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/062",
+  "localId": "062",
+  "name": "ニョロボン",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    62
+  ],
+  "hp": 160,
+  "types": [
+    "Water"
+  ],
+  "description": "泳ぎ だけでなく 格闘技も 得意。 鍛えあげた 腕から 豪快な パンチを 繰りだす。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Water"
+      ],
+      "name": "バブルこうせん",
+      "effect": "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。",
+      "damage": 50
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ごうかいパンチ",
+      "effect": "コインを1回投げオモテなら、150ダメージ追加。",
+      "damage": "100+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719504,
+      "avg": 0.13,
+      "low": 0.02,
+      "trend": 0.45,
+      "avg1": 0.1,
+      "avg7": 0.17,
+      "avg30": 1.12,
+      "avg-holo": 2.92,
+      "low-holo": 0.05,
+      "trend-holo": 2.21,
+      "avg1-holo": 0.46,
+      "avg7-holo": 1.62,
+      "avg30-holo": 2.47
+    },
+    "tcgplayer": null
+  }
+}

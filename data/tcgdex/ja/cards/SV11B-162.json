@@ -1,0 +1,96 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-162",
+  "illustrator": "5ban Graphics",
+  "localId": "162",
+  "name": "メロエッタex",
+  "rarity": "Ultra Rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    648
+  ],
+  "hp": 200,
+  "types": [
+    "Psychic"
+  ],
+  "description": "",
+  "stage": "Basic",
+  "suffix": "EX",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "デビューライブ",
+      "effect": "このポケモンは、先攻プレイヤーの最初の番でも、ワザが使える。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Psychic"
+      ],
+      "name": "エコーボイス",
+      "effect": "次の自分の番、このポケモンの「エコーボイス」のダメージは「+80」される。",
+      "damage": 30
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Darkness",
+      "value": "x2"
+    }
+  ],
+  "resistances": [
+    {
+      "type": "Fighting",
+      "value": "-30"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829424,
+      "avg": 1.07,
+      "low": 0.45,
+      "trend": 0.79,
+      "avg1": 1.1,
+      "avg7": 0.96,
+      "avg30": 1.13,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

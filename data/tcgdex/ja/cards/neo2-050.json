@@ -1,0 +1,55 @@
+{
+  "category": "Pokemon",
+  "id": "neo2-050",
+  "localId": "050",
+  "name": "Igglybuff",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 56,
+      "total": 57
+    },
+    "id": "neo2",
+    "name": "遺跡をこえて...",
+    "symbol": "https://assets.tcgdex.net/univ/neo/neo2/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    }
+  ],
+  "dexId": [
+    174
+  ],
+  "hp": 30,
+  "types": [
+    "Colorless"
+  ],
+  "stage": "Baby",
+  "abilities": [
+    {
+      "type": "Pokemon Power",
+      "name": "視線",
+      "effect": "ターン中に<em>（攻撃の前）</em> </em>、ポクモンパワーを持つ相手のベンチ付きポッコンを1つ選択します。そのパワーは、このターンの終わりまで機能しなくなります。この効果は、そのポクモンがベンチを離れると終了します。"
+    }
+  ],
+  "attacks": [],
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:48.107Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

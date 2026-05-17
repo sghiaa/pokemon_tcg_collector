@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "S12a-122",
+  "illustrator": "Misa Tsutsui",
+  "image": "https://assets.tcgdex.net/ja/S/S12a/122",
+  "localId": "122",
+  "name": "ビーダル",
+  "set": {
+    "cardCount": {
+      "official": 172,
+      "total": 254
+    },
+    "id": "S12a",
+    "name": "VSTARユニバース"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    400
+  ],
+  "hp": 120,
+  "types": [
+    "Colorless"
+  ],
+  "description": "川を 木の幹や 泥の ダムで せき止めて 住処を 作る。 働き者として 知られている。",
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "はたらくまえば",
+      "effect": "自分の番に1回使える。自分の手札が5枚になるように、山札を引く。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "テールスマッシュ",
+      "effect": "コインを1回投げウラなら、このワザは失敗。",
+      "damage": 100
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "F",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:54.164Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 687684,
+      "avg": 0.09,
+      "low": 0.02,
+      "trend": 0.13,
+      "avg1": 0.19,
+      "avg7": 0.09,
+      "avg30": 0.11,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

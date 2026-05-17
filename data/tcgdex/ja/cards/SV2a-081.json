@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-081",
+  "illustrator": "Yuka Morii",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/081",
+  "localId": "081",
+  "name": "コイル",
+  "rarity": "Common",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "dexId": [
+    81
+  ],
+  "hp": 60,
+  "types": [
+    "Lightning"
+  ],
+  "description": "左右にある ユニットから だす 電磁波で 重力を さえぎって 空に 浮かぶのだ。",
+  "stage": "Basic",
+  "attacks": [
+    {
+      "cost": [
+        "Lightning"
+      ],
+      "name": "プチでんき",
+      "damage": 10
+    },
+    {
+      "cost": [
+        "Lightning",
+        "Colorless"
+      ],
+      "name": "ばくはつ",
+      "effect": "このポケモンにも60ダメージ。",
+      "damage": 60
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719523,
+      "avg": 0.03,
+      "low": 0.02,
+      "trend": 0.1,
+      "avg1": 0.15,
+      "avg7": 0.19,
+      "avg30": 0.05,
+      "avg-holo": 1.61,
+      "low-holo": 0.19,
+      "trend-holo": 4.79,
+      "avg1-holo": 6.25,
+      "avg7-holo": 4.7,
+      "avg30-holo": 1.89
+    },
+    "tcgplayer": null
+  }
+}

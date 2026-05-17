@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-108",
+  "illustrator": "KEIICHIRO ITO",
+  "localId": "108",
+  "name": "ガマガル",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    536
+  ],
+  "hp": 90,
+  "types": [
+    "Water"
+  ],
+  "evolveFrom": "オタマロ",
+  "description": "頭の コブを 振動させると 水中が 波立つ だけでなく 地面も 地震のように 揺れる。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "りんしょう",
+      "effect": "自分の場の、ワザ「りんしょう」を持つポケモンの数×40ダメージ。",
+      "damage": "40x"
+    },
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "スプラッシュ",
+      "damage": 60
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829351,
+      "avg": 3.64,
+      "low": 1.85,
+      "trend": 3.79,
+      "avg1": 4.03,
+      "avg7": 4.01,
+      "avg30": 3.75,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

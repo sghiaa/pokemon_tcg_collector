@@ -1,0 +1,94 @@
+{
+  "category": "Pokemon",
+  "id": "M3-006",
+  "illustrator": "kodama",
+  "localId": "006",
+  "name": "ジャローダ",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 80,
+      "total": 117
+    },
+    "id": "M3",
+    "name": "ムニキスゼロ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    497
+  ],
+  "hp": 160,
+  "types": [
+    "Grass"
+  ],
+  "evolveFrom": "ジャノビー",
+  "description": "相手を すくませる 眼光と 威風堂々たる その 姿から 森の君主 と 呼ばれている。",
+  "stage": "Stage2",
+  "attacks": [
+    {
+      "cost": [
+        "Grass"
+      ],
+      "name": "ロイヤルコマンド",
+      "effect": "自分の場のポケモンの数×20ダメージ。",
+      "damage": "20x"
+    },
+    {
+      "cost": [
+        "Grass",
+        "Grass",
+        "Grass"
+      ],
+      "name": "ソーラーワインダー",
+      "effect": "自分のトラッシュに「メイのはげまし」があるなら、150ダメージ追加。",
+      "damage": "100+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fire",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 2,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:51.975Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 867920,
+      "avg": 0.07,
+      "low": 0.02,
+      "trend": 0.09,
+      "avg1": 0.05,
+      "avg7": 0.1,
+      "avg30": 0.08,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

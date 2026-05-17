@@ -1,0 +1,22 @@
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 0,
+    "normal": 0,
+    "official": 94,
+    "reverse": 0,
+    "total": 94
+  },
+  "cards": [],
+  "id": "SM6",
+  "legal": {
+    "expanded": false,
+    "standard": false
+  },
+  "name": "禁断の光",
+  "releaseDate": "2018-03-02",
+  "serie": {
+    "id": "SM",
+    "name": "サン＆ムーン"
+  }
+}

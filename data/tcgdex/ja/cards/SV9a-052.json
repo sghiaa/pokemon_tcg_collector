@@ -1,0 +1,74 @@
+{
+  "category": "Pokemon",
+  "id": "SV9a-052",
+  "illustrator": "akagi",
+  "image": "https://assets.tcgdex.net/ja/SV/SV9a/052",
+  "localId": "052",
+  "name": "ペパーのマフィティフex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 63,
+      "total": 92
+    },
+    "id": "SV9a",
+    "name": "熱風のアリーナ"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 270,
+  "types": [
+    "Darkness"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ハッスルタックル",
+      "effect": "このポケモンにダメカンがのっていないなら、120ダメージ追加。",
+      "damage": "30+"
+    },
+    {
+      "cost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "おやぶんヘッド",
+      "effect": "次の自分の番、このポケモンは「おやぶんヘッド」が使えない。",
+      "damage": 210
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Grass",
+      "value": "×2"
+    }
+  ],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.753Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

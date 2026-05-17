@@ -1,0 +1,73 @@
+{
+  "category": "Pokemon",
+  "id": "PCG6-025",
+  "localId": "025",
+  "name": "スローキング",
+  "rarity": "Rare",
+  "set": {
+    "cardCount": {
+      "official": 86,
+      "total": 86
+    },
+    "id": "PCG6",
+    "name": "ホロンの研究塔"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "3a83wf50tz7q114spsx7dw6v5"
+    },
+    {
+      "type": "normal",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "2fnyg4g532wu18r396n1ly75loy"
+    }
+  ],
+  "dexId": [
+    199
+  ],
+  "hp": 80,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage1",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "賞シフト",
+      "effect": "ターン中に（攻撃の前に）、手からカードを選択して、賞品カードを表面に置くことができます。そうした場合は、見ずに顔を下ろした賞品を1枚選択して、手に入れてください。スローキングが特別な状態の影響を受けている場合、またはすべての賞品が表面している場合、このパワーは使用できません。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "サイキックオプション",
+      "effect": "スローキングに水エネルギーカードが付いている場合、この攻撃は20ダメージに加えて20ダメージを与えます。 Slowkingにサイキックエネルギーカードが付いている場合は、防御ポケモンに取り付けられた特別なエネルギーカードを捨ててください。"
+    }
+  ],
+  "retreat": 1,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:50.314Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

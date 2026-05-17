@@ -1,0 +1,96 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-078",
+  "illustrator": "Ayako Ozaki",
+  "localId": "078",
+  "name": "チラチーノ",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": true,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "endfynwn4n10gzq"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "pokeball",
+      "variantId": "3739bbtj3i910y5ynn9xc6ryf"
+    },
+    {
+      "type": "reverse",
+      "size": "standard",
+      "foil": "masterball",
+      "variantId": "2asus05yghmpd1ud1sdmlq3as4e"
+    }
+  ],
+  "dexId": [
+    573
+  ],
+  "hp": 100,
+  "types": [
+    "Colorless"
+  ],
+  "evolveFrom": "チラーミィ",
+  "description": "白い 体毛は 特別な 脂で コーティングされているので 敵の 攻撃を 受け流すのだ。",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "ともだちのわ",
+      "effect": "自分のベンチポケモンの数×20ダメージ追加。",
+      "damage": "20+"
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 1,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 828623,
+      "avg": 0.02,
+      "low": 0.02,
+      "trend": 0.02,
+      "avg1": 0.04,
+      "avg7": 0.02,
+      "avg30": 0.03,
+      "avg-holo": 0.25,
+      "low-holo": 0.02,
+      "trend-holo": 0.02,
+      "avg1-holo": 0.75,
+      "avg7-holo": 0.27,
+      "avg30-holo": 0.35
+    },
+    "tcgplayer": null
+  }
+}

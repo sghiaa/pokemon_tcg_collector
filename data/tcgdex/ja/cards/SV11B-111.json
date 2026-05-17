@@ -1,0 +1,93 @@
+{
+  "category": "Pokemon",
+  "id": "SV11B-111",
+  "illustrator": "Takeshi Nakamura",
+  "localId": "111",
+  "name": "アバゴーラ",
+  "rarity": "Illustration rare",
+  "set": {
+    "cardCount": {
+      "official": 174,
+      "total": 174
+    },
+    "id": "SV11B",
+    "name": "ブラックボルト"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "variantId": "jr7oetx1mqug9"
+    }
+  ],
+  "dexId": [
+    565
+  ],
+  "hp": 180,
+  "types": [
+    "Water"
+  ],
+  "evolveFrom": "プロトーガ",
+  "description": "海と 陸地で 生活する。 張り手で タンカーの 船底に 穴を 開ける パワーの 持ち主。",
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "マイティシェル",
+      "effect": "このポケモンは、特殊エネルギーがついている相手のポケモンから、ワザのダメージや効果を受けない。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "かじりつく",
+      "effect": "次の相手の番、このワザを受けたポケモンは、にげられない。",
+      "damage": 150
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Lightning",
+      "value": "x2"
+    }
+  ],
+  "resistances": [],
+  "retreat": 3,
+  "regulationMark": "I",
+  "legal": {
+    "standard": true,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.241Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 829354,
+      "avg": 3.7,
+      "low": 2.99,
+      "trend": 4.03,
+      "avg1": 3.95,
+      "avg7": 3.98,
+      "avg30": 3.73,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}

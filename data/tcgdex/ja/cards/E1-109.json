@@ -1,0 +1,75 @@
+{
+  "category": "Pokemon",
+  "id": "E1-109",
+  "localId": "109",
+  "name": "Poliwrath",
+  "rarity": "Holo Rare",
+  "set": {
+    "cardCount": {
+      "official": 128,
+      "total": 128
+    },
+    "id": "E1",
+    "name": "基本拡張パック"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": true,
+    "normal": false,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "holo",
+      "size": "standard",
+      "stamp": [
+        "1st edition"
+      ],
+      "variantId": "3a83wf50ts0ixd9ivxv6uma45"
+    },
+    {
+      "type": "holo",
+      "subtype": "unlimited",
+      "size": "standard",
+      "variantId": "4ffrmhcfiaejakhepqdkx7o"
+    }
+  ],
+  "dexId": [
+    62
+  ],
+  "hp": 100,
+  "types": [
+    "Water"
+  ],
+  "stage": "Stage2",
+  "abilities": [
+    {
+      "type": "Ability",
+      "name": "プランジ",
+      "effect": "ターン中（攻撃の前に）一度、Poliwrathがベンチにいる場合、コインをひっくり返すことができます。頭の場合は、アクティブなポクモンに取り付けられたすべてのエネルギーカードを持っていて、PoliWrathに取り付けます。次に、アクティブなポクモンでpoliwrathを切り替えます。"
+    }
+  ],
+  "attacks": [
+    {
+      "cost": [
+        "Water",
+        "Water",
+        "Colorless",
+        "Colorless"
+      ],
+      "name": "ウォーターパンチ",
+      "effect": "Poliwrathに付着した水エネルギーの量に等しい多数のコインをひっくり返します。この攻撃は、40のダメージに加えて、各ヘッドに対してさらに10ダメージを与えます。"
+    }
+  ],
+  "retreat": 2,
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:52.326Z",
+  "pricing": {
+    "cardmarket": null,
+    "tcgplayer": null
+  }
+}

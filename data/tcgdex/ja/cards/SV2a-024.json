@@ -1,0 +1,91 @@
+{
+  "category": "Pokemon",
+  "id": "SV2a-024",
+  "illustrator": "Eske Yoshinob",
+  "image": "https://assets.tcgdex.net/ja/SV/SV2a/024",
+  "localId": "024",
+  "name": "アーボックex",
+  "rarity": "Double rare",
+  "set": {
+    "cardCount": {
+      "official": 165,
+      "total": 210
+    },
+    "id": "SV2a",
+    "name": "ポケモンカード151"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": false,
+    "wPromo": false
+  },
+  "variants_detailed": [
+    {
+      "type": "normal",
+      "size": "standard",
+      "variantId": "generated"
+    }
+  ],
+  "hp": 270,
+  "types": [
+    "Darkness"
+  ],
+  "stage": "Stage1",
+  "suffix": "EX",
+  "attacks": [
+    {
+      "cost": [
+        "Darkness",
+        "Darkness"
+      ],
+      "name": "しばりつける",
+      "effect": "次の相手の番、このワザを受けたポケモンは、にげられない。",
+      "damage": 70
+    },
+    {
+      "cost": [
+        "Darkness",
+        "Darkness",
+        "Darkness"
+      ],
+      "name": "メナスファング",
+      "effect": "相手は相手自身の手札を2枚選び、トラッシュする。",
+      "damage": 150
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 2,
+  "regulationMark": "G",
+  "legal": {
+    "standard": false,
+    "expanded": false
+  },
+  "updated": "2026-05-13T21:13:53.703Z",
+  "pricing": {
+    "cardmarket": {
+      "updated": "2026-05-17T00:45:07.000Z",
+      "unit": "EUR",
+      "idProduct": 719466,
+      "avg": 0.28,
+      "low": 0.02,
+      "trend": 1.58,
+      "avg1": 10.42,
+      "avg7": 2.44,
+      "avg30": 0.61,
+      "avg-holo": null,
+      "low-holo": null,
+      "trend-holo": 0,
+      "avg1-holo": null,
+      "avg7-holo": null,
+      "avg30-holo": null
+    },
+    "tcgplayer": null
+  }
+}
