@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecting...</title>
+    <script>
+      (function () {
+        var basePath = '/pokemon_tcg_collector';
+        var path = window.location.pathname;
+        var routePath = path.indexOf(basePath) === 0 ? path.slice(basePath.length) : path;
+        var redirectTarget =
+          basePath + '/?p=' + encodeURIComponent(routePath + window.location.search + window.location.hash);
+
+        window.location.replace(redirectTarget);
+      })();
+    </script>
+  </head>
+  <body></body>
+  </html>

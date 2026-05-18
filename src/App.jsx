@@ -5,6 +5,7 @@ import japaneseSetCoverage from '../data/tcgdex/ja/derived/set-coverage.json';
 
 const STORAGE_KEY = 'pokemon-tracker-owned-v1';
 const MIN_RECOMMENDATION_OFFICIAL_CARDS = 50;
+const BASE_PATH = import.meta.env.BASE_URL.replace(/\/$/, '');
 const HOME_PATH = '/';
 const PLANNER_PATH = '/planner';
 
@@ -72,8 +73,19 @@ function getPathname() {
     return HOME_PATH;
   }
 
-  const normalized = window.location.pathname.replace(/\/+$/, '') || HOME_PATH;
-  return normalized;
+  const url = new URL(window.location.href);
+  const redirectedRoute = url.searchParams.get('p');
+  if (redirectedRoute) {
+    const normalizedRedirect = normalizeRoutePath(redirectedRoute);
+    window.history.replaceState({}, '', `${BASE_PATH}${normalizedRedirect}`);
+    return normalizedRedirect;
+  }
+
+  const pathname = window.location.pathname;
+  const withoutBase =
+    BASE_PATH && pathname.startsWith(BASE_PATH) ? pathname.slice(BASE_PATH.length) : pathname;
+
+  return normalizeRoutePath(withoutBase);
 }
 
 function navigateTo(path) {
@@ -81,11 +93,12 @@ function navigateTo(path) {
     return;
   }
 
-  if (window.location.pathname === path) {
+  const target = `${BASE_PATH}${normalizeRoutePath(path)}`;
+  if (window.location.pathname === target) {
     return;
   }
 
-  window.history.pushState({}, '', path);
+  window.history.pushState({}, '', target);
   window.scrollTo({ top: 0, behavior: 'auto' });
   window.dispatchEvent(new PopStateEvent('popstate'));
 }
@@ -105,6 +118,13 @@ function goBackOrHome() {
 
 function getPokemonPath(pokemon) {
   return `/${pokemon.slug}`;
+}
+
+function normalizeRoutePath(path) {
+  const normalized = String(path || '')
+    .replace(/\/+$/, '')
+    .replace(/^$/, HOME_PATH);
+  return normalized.startsWith('/') ? normalized : `/${normalized}`;
 }
 
 function formatReleaseDate(value) {
