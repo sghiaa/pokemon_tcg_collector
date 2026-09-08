@@ -55,6 +55,11 @@ button {
   cursor: pointer;
 }
 
+.nav-link:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
 .nav-link.active {
   background: #182431;
   color: #f5f8fc;
@@ -96,6 +101,73 @@ button {
   color: #415364;
 }
 
+.generation-filter {
+  margin-top: 1.5rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid rgba(24, 36, 49, 0.08);
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at top left, rgba(110, 190, 255, 0.22), transparent 30%),
+    rgba(248, 251, 255, 0.86);
+}
+
+.generation-filter-copy {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+.generation-filter-label {
+  color: #415364;
+}
+
+.generation-filter-note {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #5b6c7c;
+}
+
+.generation-filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.generation-button {
+  display: grid;
+  gap: 0.2rem;
+  min-width: 7rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid rgba(24, 36, 49, 0.12);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.72);
+  color: #415364;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
+}
+
+.generation-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(68, 92, 129, 0.12);
+}
+
+.generation-button.selected {
+  border-color: rgba(24, 36, 49, 0.18);
+  background: linear-gradient(135deg, #182431, #2e5278);
+  color: #f5f8fc;
+  box-shadow: 0 16px 34px rgba(46, 82, 120, 0.22);
+}
+
+.generation-button small {
+  font-size: 0.76rem;
+  letter-spacing: 0.04em;
+  opacity: 0.82;
+}
+
 .hero-note {
   margin: 1rem 0 0;
   font-size: 0.92rem;
@@ -105,7 +177,13 @@ button {
 .hero-actions {
   display: flex;
   justify-content: flex-end;
+  gap: 0.75rem;
+  flex-wrap: wrap;
   margin-bottom: 1rem;
+}
+
+.file-input-hidden {
+  display: none;
 }
 
 .pokemon-layout {
@@ -360,6 +438,25 @@ button {
   grid-template-columns: minmax(0, 1fr) auto;
   gap: 1rem;
   align-items: end;
+}
+
+.planner-market-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(24, 36, 49, 0.12);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  font-weight: 700;
+  color: #182431;
+  cursor: pointer;
+}
+
+.planner-market-toggle input {
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
 }
 
 .details-header {
@@ -729,6 +826,15 @@ button {
 
   .summary-grid {
     grid-template-columns: 1fr;
+  }
+
+  .generation-filter-copy {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .generation-button {
+    min-width: calc(50% - 0.375rem);
   }
 
   .details-panel {

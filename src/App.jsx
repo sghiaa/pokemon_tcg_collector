@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import nationalDex from '../data/pokedex/national-dex.json';
 import englishSetCoverage from '../data/tcgdex/derived/set-coverage.json';
 import japaneseSetCoverage from '../data/tcgdex/ja/derived/set-coverage.json';
@@ -8,8 +8,26 @@ const MIN_RECOMMENDATION_OFFICIAL_CARDS = 50;
 const BASE_PATH = import.meta.env.BASE_URL.replace(/\/$/, '');
 const HOME_PATH = '/';
 const PLANNER_PATH = '/planner';
+const FULL_ART_RARITY_FILTER = 'Illustration+Rare|Special+Illustration+Rare|Ultra+Rare';
+const EX_RARITY_FILTER =
+  'Secret+Rare|Double+Rare|Shiny+Holo+Rare|Shiny+Rare|Hyper+Rare|Rainbow+Rare|Rare+BREAK|Prism+Rare|Shiny+Ultra+Rare|Amazing+Rare|Mega+Hyper+Rare|Mega+Attack+Rare|Black+White+Rare';
+const COMMON_RARITY_FILTER = 'Common|Uncommon|Rare';
+const TCGPLAYER_SEARCH_BASE =
+  'https://www.tcgplayer.com/search/pokemon/product?productLineName=pokemon&page=1&view=grid&CardType=Pokemon';
+const GENERATIONS = [
+  { id: 1, label: 'Gen 1', start: 1, end: 151 },
+  { id: 2, label: 'Gen 2', start: 152, end: 251 },
+  { id: 3, label: 'Gen 3', start: 252, end: 386 },
+  { id: 4, label: 'Gen 4', start: 387, end: 493 },
+  { id: 5, label: 'Gen 5', start: 494, end: 649 },
+  { id: 6, label: 'Gen 6', start: 650, end: 721 },
+  { id: 7, label: 'Gen 7', start: 722, end: 809 },
+  { id: 8, label: 'Gen 8', start: 810, end: 905 },
+  { id: 9, label: 'Gen 9', start: 906, end: 1025 },
+];
 
 const POKEMON_LIST = nationalDex;
+const POKEMON_BY_ID = new Map(POKEMON_LIST.map((pokemon) => [pokemon.id, pokemon]));
 const POKEMON_BY_SLUG = new Map(POKEMON_LIST.map((pokemon) => [pokemon.slug, pokemon]));
 const SETS = [
   ...englishSetCoverage.map((set) => ({ ...set, market: 'English' })),
@@ -44,6 +62,10 @@ function buildSetsByPokemonId(sets) {
   }
 
   return lookup;
+}
+
+function getGenerationForPokemonId(id) {
+  return GENERATIONS.find((generation) => id >= generation.start && id <= generation.end) ?? null;
 }
 
 function readStoredOwnedPokemon() {
@@ -145,6 +167,133 @@ function formatPercent(value) {
 
 function normalizeSearchValue(value) {
   return value.trim().toLowerCase();
+}
+
+function buildTcgplayerSearchLink(pokemonName, rarityFilter) {
+  const query = encodeURIComponent(pokemonName).replace(/%20/g, '+');
+  return `${TCGPLAYER_SEARCH_BASE}&RarityName=${rarityFilter}&q=${query}`;
+}
+
+function escapeCsvValue(value) {
+  const stringValue = String(value ?? '');
+  if (!/[",\n]/.test(stringValue)) {
+    return stringValue;
+  }
+
+  return `"${stringValue.replace(/"/g, '""')}"`;
+}
+
+function downloadPokemonCsv(pokemonList, filenamePrefix, includeShoppingLinks = false) {
+  if (typeof window === 'undefined' || pokemonList.length === 0) {
+    return;
+  }
+
+  const headers = ['dex_number', 'pokemon_name', 'slug'];
+  const rows = pokemonList.map((pokemon) => {
+    const baseRow = [pokemon.id, pokemon.name, pokemon.slug];
+    return includeShoppingLinks
+      ? [
+          ...baseRow,
+          buildTcgplayerSearchLink(pokemon.name, FULL_ART_RARITY_FILTER),
+          buildTcgplayerSearchLink(pokemon.name, EX_RARITY_FILTER),
+          buildTcgplayerSearchLink(pokemon.name, COMMON_RARITY_FILTER),
+        ]
+      : baseRow;
+  });
+
+  if (includeShoppingLinks) {
+    headers.push('full_art', 'ex', 'basic');
+  }
+
+  const csv = [headers, ...rows]
+    .map((row) => row.map((value) => escapeCsvValue(value)).join(','))
+    .join('\n');
+
+  const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+  const objectUrl = window.URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  const timestamp = new Date().toISOString().slice(0, 10);
+
+  link.href = objectUrl;
+  link.download = `${filenamePrefix}-${timestamp}.csv`;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  window.URL.revokeObjectURL(objectUrl);
+}
+
+function parseCsvLine(line) {
+  const values = [];
+  let current = '';
+  let inQuotes = false;
+
+  for (let index = 0; index < line.length; index += 1) {
+    const character = line[index];
+
+    if (character === '"') {
+      if (inQuotes && line[index + 1] === '"') {
+        current += '"';
+        index += 1;
+      } else {
+        inQuotes = !inQuotes;
+      }
+      continue;
+    }
+
+    if (character === ',' && !inQuotes) {
+      values.push(current);
+      current = '';
+      continue;
+    }
+
+    current += character;
+  }
+
+  values.push(current);
+  return values;
+}
+
+function parseOwnedPokemonCsv(csvText) {
+  const trimmedText = String(csvText ?? '').trim();
+  if (!trimmedText) {
+    throw new Error('The selected CSV file is empty.');
+  }
+
+  const [headerLine, ...rowLines] = trimmedText.split(/\r?\n/).filter((line) => line.trim().length > 0);
+  const headers = parseCsvLine(headerLine).map((header) => header.trim());
+  const dexNumberIndex = headers.indexOf('dex_number');
+  const slugIndex = headers.indexOf('slug');
+
+  if (dexNumberIndex === -1 && slugIndex === -1) {
+    throw new Error('CSV must include a dex_number or slug column from the export format.');
+  }
+
+  const ownedIds = new Set();
+
+  for (const rowLine of rowLines) {
+    const columns = parseCsvLine(rowLine);
+    const dexNumberValue = dexNumberIndex >= 0 ? columns[dexNumberIndex]?.trim() : '';
+    const slugValue = slugIndex >= 0 ? columns[slugIndex]?.trim() : '';
+
+    let pokemon = null;
+
+    if (dexNumberValue) {
+      const dexNumber = Number(dexNumberValue);
+      pokemon = Number.isInteger(dexNumber) ? POKEMON_BY_ID.get(dexNumber) ?? null : null;
+    }
+
+    if (!pokemon && slugValue) {
+      pokemon = POKEMON_BY_SLUG.get(slugValue) ?? null;
+    }
+
+    if (!pokemon) {
+      throw new Error(`Could not match Pokemon from row: ${rowLine}`);
+    }
+
+    ownedIds.add(pokemon.id);
+  }
+
+  return ownedIds;
 }
 
 function buildEligibleSets(ownedPokemon) {
@@ -358,6 +507,7 @@ function SetPlannerPage({ ownedPokemon }) {
   const { missingPokemon, missingNamesById, eligibleSets } = buildEligibleSets(ownedPokemon);
   const [query, setQuery] = useState('');
   const [selectedSetKeys, setSelectedSetKeys] = useState([]);
+  const [showJapaneseOnly, setShowJapaneseOnly] = useState(false);
 
   const setByKey = new Map(eligibleSets.map((set) => [set.key, set]));
   const selectedSets = selectedSetKeys.map((key) => setByKey.get(key)).filter(Boolean);
@@ -375,7 +525,18 @@ function SetPlannerPage({ ownedPokemon }) {
     0,
   );
 
+  const filteredEligibleSets = showJapaneseOnly
+    ? eligibleSets.filter((set) => set.market === 'Japanese')
+    : eligibleSets;
+
   const recommendations = buildPlannerRecommendations(
+    filteredEligibleSets,
+    selectedSetKeys,
+    coveredByPlanner,
+    missingNamesById,
+  );
+
+  const allRecommendations = buildPlannerRecommendations(
     eligibleSets,
     selectedSetKeys,
     coveredByPlanner,
@@ -448,6 +609,15 @@ function SetPlannerPage({ ownedPokemon }) {
               placeholder="Search by set name, id, market, or series"
             />
           </label>
+
+          <label className="planner-market-toggle">
+            <input
+              type="checkbox"
+              checked={showJapaneseOnly}
+              onChange={(event) => setShowJapaneseOnly(event.target.checked)}
+            />
+            <span>Japanese sets only</span>
+          </label>
         </div>
 
         <div className="planner-selected">
@@ -492,9 +662,15 @@ function SetPlannerPage({ ownedPokemon }) {
             </div>
 
             <div className="recommendation-list">
-              {searchResults.map((set) => (
-                <SetRecommendationCard key={set.key} set={set} onAdd={addSet} />
-              ))}
+              {searchResults.length > 0 ? (
+                searchResults.map((set) => (
+                  <SetRecommendationCard key={set.key} set={set} onAdd={addSet} />
+                ))
+              ) : (
+                <p className="empty-message">
+                  No matching {showJapaneseOnly ? 'Japanese ' : ''}sets found for that search.
+                </p>
+              )}
             </div>
           </div>
         ) : null}
@@ -512,9 +688,17 @@ function SetPlannerPage({ ownedPokemon }) {
           </div>
 
           <div className="recommendation-list">
-            {recommendations.slice(0, 12).map((set, index) => (
-              <SetRecommendationCard key={set.key} set={set} rank={index + 1} onAdd={addSet} />
-            ))}
+            {recommendations.length > 0 ? (
+              recommendations.slice(0, 12).map((set, index) => (
+                <SetRecommendationCard key={set.key} set={set} rank={index + 1} onAdd={addSet} />
+              ))
+            ) : (
+              <p className="empty-message">
+                {showJapaneseOnly && allRecommendations.length > 0
+                  ? 'No Japanese sets currently cover any of your missing Pokemon.'
+                  : 'No matching sets are available right now.'}
+              </p>
+            )}
           </div>
         </div>
       </section>
@@ -557,20 +741,138 @@ function SetRecommendationCard({ set, rank, onAdd }) {
   );
 }
 
-function CollectionPage({ ownedPokemon, onToggleOwnedPokemon }) {
-  const ownedCount = ownedPokemon.size;
-  const totalCount = POKEMON_LIST.length;
+function CollectionPage({
+  ownedPokemon,
+  importMessage,
+  onImportOwnedPokemon,
+  onToggleOwnedPokemon,
+}) {
+  const [selectedGenerationIds, setSelectedGenerationIds] = useState(
+    () => new Set(GENERATIONS.map((generation) => generation.id)),
+  );
+  const importInputRef = useRef(null);
+
+  const filteredPokemon = POKEMON_LIST.filter((pokemon) => {
+    const generation = getGenerationForPokemonId(pokemon.id);
+    return generation ? selectedGenerationIds.has(generation.id) : true;
+  });
+  const ownedCount = filteredPokemon.filter((pokemon) => ownedPokemon.has(pokemon.id)).length;
+  const totalCount = filteredPokemon.length;
   const missingCount = Math.max(totalCount - ownedCount, 0);
+  const missingPokemon = filteredPokemon.filter((pokemon) => !ownedPokemon.has(pokemon.id));
+
+  function toggleGeneration(generationId) {
+    setSelectedGenerationIds((current) => {
+      const next = new Set(current);
+
+      if (next.has(generationId)) {
+        next.delete(generationId);
+      } else {
+        next.add(generationId);
+      }
+
+      return next;
+    });
+  }
+
+  async function handleImportChange(event) {
+    const file = event.target.files?.[0];
+    if (!file) {
+      return;
+    }
+
+    try {
+      const csvText = await file.text();
+      const nextOwnedPokemon = parseOwnedPokemonCsv(csvText);
+      onImportOwnedPokemon(nextOwnedPokemon);
+    } catch (error) {
+      onImportOwnedPokemon(null, error);
+    } finally {
+      event.target.value = '';
+    }
+  }
 
   return (
     <>
       <section className="hero">
+        <div className="hero-actions">
+          <input
+            ref={importInputRef}
+            type="file"
+            accept=".csv,text/csv"
+            className="file-input-hidden"
+            onChange={handleImportChange}
+          />
+          <button
+            type="button"
+            className="nav-link"
+            onClick={() => importInputRef.current?.click()}
+          >
+            Import Collection CSV
+          </button>
+          <button
+            type="button"
+            className="nav-link nav-link-secondary"
+            onClick={() =>
+              downloadPokemonCsv(
+                POKEMON_LIST.filter((pokemon) => ownedPokemon.has(pokemon.id)),
+                'pokemon-collection',
+              )
+            }
+            disabled={ownedPokemon.size === 0}
+          >
+            Export Collection
+          </button>
+          <button
+            type="button"
+            className="nav-link nav-link-secondary"
+            onClick={() =>
+              downloadPokemonCsv(
+                missingPokemon,
+                'missing-pokemon-tcgplayer-links',
+                true,
+              )
+            }
+            disabled={missingPokemon.length === 0}
+          >
+            Export Missing
+          </button>
+        </div>
+
         <p className="eyebrow">Pokemon Card Collection Tracker</p>
         <h1>Catch the full dex, one card at a time.</h1>
         <p className="hero-copy">
           Track whether you own at least one card for every Pokemon, and browse matching cached sets
           from the local TCGdex cache.
         </p>
+
+        <div className="generation-filter" aria-label="Filter collection by generation">
+          <div className="generation-filter-copy">
+            <span className="summary-label generation-filter-label">Generations</span>
+            <p className="generation-filter-note">
+              Toggle regions on or off to focus the tracker totals and card grid.
+            </p>
+          </div>
+          <div className="generation-filter-buttons">
+            {GENERATIONS.map((generation) => {
+              const isSelected = selectedGenerationIds.has(generation.id);
+              return (
+                <button
+                  key={generation.id}
+                  type="button"
+                  className={`generation-button${isSelected ? ' selected' : ''}`}
+                  onClick={() => toggleGeneration(generation.id)}
+                  aria-pressed={isSelected}
+                >
+                  <span>{generation.label}</span>
+                  <small>
+                    #{generation.start}-#{generation.end}
+                  </small>
+                </button>
+              );
+            })}
+          </div>
+        </div>
 
         <div className="summary-grid">
           <div className="summary-card">
@@ -590,10 +892,29 @@ function CollectionPage({ ownedPokemon, onToggleOwnedPokemon }) {
         <p className="hero-note">
           Cached locally: {SETS.length} combined sets and {POKEMON_LIST.length} national dex entries.
         </p>
+        <p className="hero-note">
+          Showing {totalCount} Pokemon from {selectedGenerationIds.size} selected generation
+          {selectedGenerationIds.size === 1 ? '' : 's'}.
+        </p>
+        <p className="hero-note">
+          Export Collection gives you a clean owned-Pokemon sheet you can edit and re-import later.
+        </p>
+        <p className="hero-note">
+          Export Missing includes every currently missing Pokemon plus TCGplayer links for full art,
+          other chase rarities, and basic printings.
+        </p>
+        <p className="hero-note">
+          Import replaces your current tracker state with the Pokemon listed in the collection CSV.
+        </p>
+        {importMessage ? (
+          <p className={`state-message${importMessage.type === 'error' ? ' error' : ''}`}>
+            {importMessage.text}
+          </p>
+        ) : null}
       </section>
 
       <section className="pokemon-grid" aria-label="Pokemon collection grid">
-        {POKEMON_LIST.map((pokemon) => (
+        {filteredPokemon.map((pokemon) => (
           <PokemonCard
             key={pokemon.id}
             pokemon={pokemon}
@@ -610,6 +931,7 @@ function CollectionPage({ ownedPokemon, onToggleOwnedPokemon }) {
 export default function App() {
   const [ownedPokemon, setOwnedPokemon] = useState(() => readStoredOwnedPokemon());
   const [pathname, setPathname] = useState(() => getPathname());
+  const [importMessage, setImportMessage] = useState(null);
 
   useEffect(() => {
     function handlePopstate() {
@@ -638,6 +960,22 @@ export default function App() {
       }
 
       return next;
+    });
+  }
+
+  function importOwnedPokemon(nextOwnedPokemon, error) {
+    if (error || !nextOwnedPokemon) {
+      setImportMessage({
+        type: 'error',
+        text: error instanceof Error ? error.message : 'Import failed.',
+      });
+      return;
+    }
+
+    setOwnedPokemon(nextOwnedPokemon);
+    setImportMessage({
+      type: 'success',
+      text: `Imported ${nextOwnedPokemon.size} owned Pokemon from the sheet.`,
     });
   }
 
@@ -682,7 +1020,12 @@ export default function App() {
           onToggle={toggleOwnedPokemon}
         />
       ) : (
-        <CollectionPage ownedPokemon={ownedPokemon} onToggleOwnedPokemon={toggleOwnedPokemon} />
+        <CollectionPage
+          ownedPokemon={ownedPokemon}
+          importMessage={importMessage}
+          onImportOwnedPokemon={importOwnedPokemon}
+          onToggleOwnedPokemon={toggleOwnedPokemon}
+        />
       )}
     </main>
   );
