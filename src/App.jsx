@@ -769,7 +769,7 @@ function CollectionPage({
     () => new Set(GENERATIONS.map((generation) => generation.id)),
   );
   const shared = !onToggleOwnedPokemon;
-  const [ownedOnly, setOwnedOnly] = useState(shared);
+  const [statusFilter, setStatusFilter] = useState('All');
   const importInputRef = useRef(null);
 
   const filteredPokemon = POKEMON_LIST.filter((pokemon) => {
@@ -780,6 +780,12 @@ function CollectionPage({
   const totalCount = filteredPokemon.length;
   const missingCount = Math.max(totalCount - ownedCount, 0);
   const missingPokemon = filteredPokemon.filter((pokemon) => !ownedPokemon.has(pokemon.id));
+
+  const visiblePokemon = statusFilter === 'Missing'
+    ? missingPokemon
+    : statusFilter === 'Owned'
+      ? filteredPokemon.filter((pokemon) => ownedPokemon.has(pokemon.id))
+      : filteredPokemon;
 
   function toggleGeneration(generationId) {
     setSelectedGenerationIds((current) => {
@@ -816,11 +822,7 @@ function CollectionPage({
     <>
       <section className="hero">
         <div className="hero-actions">
-          {shared ? (
-            <button className="nav-link" onClick={() => setOwnedOnly(!ownedOnly)}>
-              {ownedOnly ? 'Show all Pokemon' : 'Show owned only'}
-            </button>
-          ) : (
+          {!shared && (
             <>
               <input
                 ref={importInputRef}
@@ -872,7 +874,7 @@ function CollectionPage({
           <>
             <h1>Shared collection</h1>
             <p className="hero-copy">
-              Showing {ownedOnly ? 'owned Pokemon only' : 'all Pokemon'} from the selected generations.
+              Looking for a gift? Select Missing to see which Pokemon this collector still needs.
             </p>
           </>
         ) : (
@@ -931,8 +933,23 @@ function CollectionPage({
         <p className="hero-note">
           Cached locally: {SETS.length} combined sets and {POKEMON_LIST.length} national dex entries.
         </p>
+        {shared && (
+          <div className="generation-filter-buttons" role="group" aria-label="Filter by collection status">
+            {['All', 'Owned', 'Missing'].map((status) => (
+              <button
+                key={status}
+                type="button"
+                className={`nav-link${statusFilter === status ? ' active' : ''}`}
+                aria-pressed={statusFilter === status}
+                onClick={() => setStatusFilter(status)}
+              >
+                {status}
+              </button>
+            ))}
+          </div>
+        )}
         <p className="hero-note">
-          Showing {ownedOnly ? ownedCount : totalCount} Pokemon from {selectedGenerationIds.size} selected generation
+          Showing {visiblePokemon.length} Pokemon from {selectedGenerationIds.size} selected generation
           {selectedGenerationIds.size === 1 ? '' : 's'}.
         </p>
         <p className="hero-note">
@@ -957,8 +974,12 @@ function CollectionPage({
       </section>
 
       <section className="pokemon-grid" aria-label="Pokemon collection grid">
-        {ownedOnly && !ownedCount && <p>No owned Pokemon in these generations.</p>}
-        {filteredPokemon.filter(pokemon => !ownedOnly || ownedPokemon.has(pokemon.id)).map((pokemon) => (
+        {visiblePokemon.length === 0 && (
+          <p>{selectedGenerationIds.size === 0
+            ? 'Select a generation to see Pokemon.'
+            : `No ${statusFilter.toLowerCase()} Pokemon in the selected generations.`}</p>
+        )}
+        {visiblePokemon.map((pokemon) => (
           <PokemonCard
             key={pokemon.id}
             pokemon={pokemon}
