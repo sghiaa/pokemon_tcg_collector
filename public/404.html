@@ -8,10 +8,11 @@
         var basePath = '/pokemon_tcg_collector';
         var path = window.location.pathname;
         var routePath = path.indexOf(basePath) === 0 ? path.slice(basePath.length) : path;
-        var redirectTarget =
-          basePath + '/?p=' + encodeURIComponent(routePath + window.location.search + window.location.hash);
+        var redirectTarget = new URL(window.location.href);
+        redirectTarget.pathname = basePath + '/';
+        redirectTarget.searchParams.set('p', routePath);
 
-        window.location.replace(redirectTarget);
+        window.location.replace(redirectTarget.href);
       })();
     </script>
   </head>

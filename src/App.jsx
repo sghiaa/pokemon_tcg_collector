@@ -1,3 +1,5 @@
+import ProfileDialog from './ProfileDialog';
+import { decodeProfile, PROFILE_HASH } from './profile';
 import { useEffect, useRef, useState } from 'react';
 import nationalDex from '../data/pokedex/national-dex.json';
 import englishSetCoverage from '../data/tcgdex/derived/set-coverage.json';
@@ -99,7 +101,9 @@ function getPathname() {
   const redirectedRoute = url.searchParams.get('p');
   if (redirectedRoute) {
     const normalizedRedirect = normalizeRoutePath(redirectedRoute);
-    window.history.replaceState({}, '', `${BASE_PATH}${normalizedRedirect}`);
+    url.searchParams.delete('p');
+    url.pathname = BASE_PATH + normalizedRedirect;
+    window.history.replaceState({}, '', url.href);
     return normalizedRedirect;
   }
 
@@ -110,17 +114,25 @@ function getPathname() {
   return normalizeRoutePath(withoutBase);
 }
 
-function navigateTo(path) {
+function readRoute() {
+  const pathname = getPathname();
+  const hash = window.location.hash;
+  const sharing = hash.startsWith(PROFILE_HASH);
+  const profile = sharing ? decodeProfile(hash.slice(PROFILE_HASH.length)) : null;
+  return { pathname, profile, sharing };
+}
+
+function navigateTo(path, hash = window.location.hash) {
   if (typeof window === 'undefined') {
     return;
   }
 
   const target = `${BASE_PATH}${normalizeRoutePath(path)}`;
-  if (window.location.pathname === target) {
+  if (window.location.pathname === target && window.location.hash === hash) {
     return;
   }
 
-  window.history.pushState({}, '', target);
+  window.history.pushState({}, '', target + hash);
   window.scrollTo({ top: 0, behavior: 'auto' });
   window.dispatchEvent(new PopStateEvent('popstate'));
 }
@@ -411,9 +423,11 @@ function PokemonCard({ pokemon, owned, setCount, onToggle }) {
         <p className="set-count">{setCount} cached set{setCount === 1 ? '' : 's'}</p>
       </button>
 
-      <button type="button" className="toggle-button" onClick={() => onToggle(pokemon.id)}>
-        {owned ? 'Mark missing' : 'Mark owned'}
-      </button>
+      {onToggle && (
+        <button type="button" className="toggle-button" onClick={() => onToggle(pokemon.id)}>
+          {owned ? 'Mark missing' : 'Mark owned'}
+        </button>
+      )}
     </article>
   );
 }
@@ -447,25 +461,29 @@ function PokemonDetailsPage({ pokemon, owned, onToggle }) {
             <div className="details-header">
               <div>
                 <p className="details-kicker">Collection Status</p>
-                <h2>{owned ? 'In your collection' : 'Still missing'}</h2>
-                <p className="details-copy">
-                  Toggle whether you already own at least one card for this Pokemon.
-                </p>
+                <h2>{owned ? 'In collection' : 'Still missing'}</h2>
+                {onToggle && (
+                  <p className="details-copy">
+                    Toggle whether you already own at least one card for this Pokemon.
+                  </p>
+                )}
               </div>
             </div>
 
-            <div className="details-actions">
-              <button
-                type="button"
-                className="toggle-button details-toggle"
-                onClick={() => onToggle(pokemon.id)}
-              >
-                {owned ? 'Mark missing' : 'Mark owned'}
-              </button>
-              <span className={`status-pill details-status${owned ? ' owned' : ''}`}>
-                {owned ? 'In collection' : 'Still missing'}
-              </span>
-            </div>
+            {onToggle && (
+              <div className="details-actions">
+                <button
+                  type="button"
+                  className="toggle-button details-toggle"
+                  onClick={() => onToggle(pokemon.id)}
+                >
+                  {owned ? 'Mark missing' : 'Mark owned'}
+                </button>
+                <span className={`status-pill details-status${owned ? ' owned' : ''}`}>
+                  {owned ? 'In collection' : 'Still missing'}
+                </span>
+              </div>
+            )}
           </div>
         </div>
       </aside>
@@ -750,6 +768,8 @@ function CollectionPage({
   const [selectedGenerationIds, setSelectedGenerationIds] = useState(
     () => new Set(GENERATIONS.map((generation) => generation.id)),
   );
+  const shared = !onToggleOwnedPokemon;
+  const [ownedOnly, setOwnedOnly] = useState(shared);
   const importInputRef = useRef(null);
 
   const filteredPokemon = POKEMON_LIST.filter((pokemon) => {
@@ -796,20 +816,28 @@ function CollectionPage({
     <>
       <section className="hero">
         <div className="hero-actions">
-          <input
-            ref={importInputRef}
-            type="file"
-            accept=".csv,text/csv"
-            className="file-input-hidden"
-            onChange={handleImportChange}
-          />
-          <button
-            type="button"
-            className="nav-link"
-            onClick={() => importInputRef.current?.click()}
-          >
-            Import Collection CSV
-          </button>
+          {shared ? (
+            <button className="nav-link" onClick={() => setOwnedOnly(!ownedOnly)}>
+              {ownedOnly ? 'Show all Pokemon' : 'Show owned only'}
+            </button>
+          ) : (
+            <>
+              <input
+                ref={importInputRef}
+                type="file"
+                accept=".csv,text/csv"
+                className="file-input-hidden"
+                onChange={handleImportChange}
+              />
+              <button
+                type="button"
+                className="nav-link"
+                onClick={() => importInputRef.current?.click()}
+              >
+                Import Collection CSV
+              </button>
+            </>
+          )}
           <button
             type="button"
             className="nav-link nav-link-secondary"
@@ -840,11 +868,22 @@ function CollectionPage({
         </div>
 
         <p className="eyebrow">Pokemon Card Collection Tracker</p>
-        <h1>Catch the full dex, one card at a time.</h1>
-        <p className="hero-copy">
-          Track whether you own at least one card for every Pokemon, and browse matching cached sets
-          from the local TCGdex cache.
-        </p>
+        {shared ? (
+          <>
+            <h1>Shared collection</h1>
+            <p className="hero-copy">
+              Showing {ownedOnly ? 'owned Pokemon only' : 'all Pokemon'} from the selected generations.
+            </p>
+          </>
+        ) : (
+          <>
+            <h1>Catch the full dex, one card at a time.</h1>
+            <p className="hero-copy">
+              Track whether you own at least one card for every Pokemon, and browse matching cached sets
+              from the local TCGdex cache.
+            </p>
+          </>
+        )}
 
         <div className="generation-filter" aria-label="Filter collection by generation">
           <div className="generation-filter-copy">
@@ -893,7 +932,7 @@ function CollectionPage({
           Cached locally: {SETS.length} combined sets and {POKEMON_LIST.length} national dex entries.
         </p>
         <p className="hero-note">
-          Showing {totalCount} Pokemon from {selectedGenerationIds.size} selected generation
+          Showing {ownedOnly ? ownedCount : totalCount} Pokemon from {selectedGenerationIds.size} selected generation
           {selectedGenerationIds.size === 1 ? '' : 's'}.
         </p>
         <p className="hero-note">
@@ -903,18 +942,23 @@ function CollectionPage({
           Export Missing includes every currently missing Pokemon plus TCGplayer links for full art,
           other chase rarities, and basic printings.
         </p>
-        <p className="hero-note">
-          Import replaces your current tracker state with the Pokemon listed in the collection CSV.
-        </p>
-        {importMessage ? (
-          <p className={`state-message${importMessage.type === 'error' ? ' error' : ''}`}>
-            {importMessage.text}
-          </p>
-        ) : null}
+        {!shared && (
+          <>
+            <p className="hero-note">
+              Import Collection CSV replaces your current tracker state with the Pokemon listed in the collection CSV.
+            </p>
+            {importMessage ? (
+              <p className={`state-message${importMessage.type === 'error' ? ' error' : ''}`}>
+                {importMessage.text}
+              </p>
+            ) : null}
+          </>
+        )}
       </section>
 
       <section className="pokemon-grid" aria-label="Pokemon collection grid">
-        {filteredPokemon.map((pokemon) => (
+        {ownedOnly && !ownedCount && <p>No owned Pokemon in these generations.</p>}
+        {filteredPokemon.filter(pokemon => !ownedOnly || ownedPokemon.has(pokemon.id)).map((pokemon) => (
           <PokemonCard
             key={pokemon.id}
             pokemon={pokemon}
@@ -929,25 +973,31 @@ function CollectionPage({
 }
 
 export default function App() {
-  const [ownedPokemon, setOwnedPokemon] = useState(() => readStoredOwnedPokemon());
-  const [pathname, setPathname] = useState(() => getPathname());
+  const [localPokemon, setOwnedPokemon] = useState(() => readStoredOwnedPokemon());
+  const [{ pathname, profile, sharing }, setRoute] = useState(readRoute);
+  const ownedPokemon = profile ?? localPokemon;
+  const savedPokemon = useRef(localPokemon);
   const [importMessage, setImportMessage] = useState(null);
 
   useEffect(() => {
     function handlePopstate() {
-      setPathname(getPathname());
+      setRoute(readRoute());
       window.scrollTo({ top: 0, behavior: 'auto' });
     }
 
     window.addEventListener('popstate', handlePopstate);
+    window.addEventListener('hashchange', handlePopstate);
     return () => {
+      window.removeEventListener('hashchange', handlePopstate);
       window.removeEventListener('popstate', handlePopstate);
     };
   }, []);
 
   useEffect(() => {
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify([...ownedPokemon]));
-  }, [ownedPokemon]);
+    if (savedPokemon.current === localPokemon) return;
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify([...localPokemon]));
+    savedPokemon.current = localPokemon;
+  }, [localPokemon]);
 
   function toggleOwnedPokemon(id) {
     setOwnedPokemon((current) => {
@@ -1004,6 +1054,9 @@ export default function App() {
           </button>
         </div>
 
+        {!sharing && (
+          <ProfileDialog owned={localPokemon} onView={code => navigateTo(HOME_PATH, PROFILE_HASH + code)} />
+        )}
         {showBackButton ? (
           <button type="button" className="nav-link nav-link-secondary" onClick={goBackOrHome}>
             Back
@@ -1011,20 +1064,28 @@ export default function App() {
         ) : null}
       </nav>
 
-      {pathname === PLANNER_PATH ? (
-        <SetPlannerPage ownedPokemon={ownedPokemon} />
+      {sharing && (
+        <div className="profile-row profile-banner">
+          <strong>{profile ? 'Shared profile · Read only' : 'Invalid profile link. Ask for a new link.'}</strong>
+          <button className="nav-link" onClick={() => navigateTo(HOME_PATH, '')}>My collection</button>
+        </div>
+      )}
+
+      {sharing && !profile ? null : pathname === PLANNER_PATH ? (
+        <SetPlannerPage key={window.location.hash} ownedPokemon={ownedPokemon} />
       ) : currentPokemon ? (
         <PokemonDetailsPage
           pokemon={currentPokemon}
           owned={ownedPokemon.has(currentPokemon.id)}
-          onToggle={toggleOwnedPokemon}
+          onToggle={sharing ? null : toggleOwnedPokemon}
         />
       ) : (
         <CollectionPage
+          key={window.location.hash}
           ownedPokemon={ownedPokemon}
           importMessage={importMessage}
-          onImportOwnedPokemon={importOwnedPokemon}
-          onToggleOwnedPokemon={toggleOwnedPokemon}
+          onImportOwnedPokemon={sharing ? null : importOwnedPokemon}
+          onToggleOwnedPokemon={sharing ? null : toggleOwnedPokemon}
         />
       )}
     </main>
