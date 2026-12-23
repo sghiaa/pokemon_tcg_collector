@@ -4,6 +4,9 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/build-catalog.mjs",
+    "prebuild": "node scripts/build-catalog.mjs",
+    "catalog:refresh": "node scripts/build-catalog.mjs --refresh",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",

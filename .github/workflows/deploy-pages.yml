@@ -4,7 +4,14 @@ on:
   push:
     branches:
       - main
+  schedule:
+    - cron: '37 5 * * *'
   workflow_dispatch:
+    inputs:
+      initial_import:
+        description: 'Run the throttled initial TCGdex import before publishing'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -13,7 +20,7 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -25,17 +32,43 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
 
       - name: Install dependencies
         run: npm ci
 
+      - name: Setup Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Restore the last published card catalog
+        env:
+          SITE: ${{ steps.pages.outputs.base_url }}
+        run: |
+          mkdir -p public/catalog
+          status=$(curl --silent --show-error --location --max-time 90 --retry 2 \
+            --output catalog.tmp --write-out '%{http_code}' \
+            "${SITE%/}/catalog/v1.json?run=${GITHUB_RUN_ID}")
+          case "$status" in
+            200) mv catalog.tmp public/catalog/v1.json ;;
+            404) echo "No published catalog yet. Using the repository snapshot." ;;
+            *) echo "Cannot restore catalog (HTTP $status)"; exit 1 ;;
+          esac
+
+      - name: Test catalog and profile handling
+        run: node --test test/*.test.js
+
+      - name: Import missing historical card details
+        if: github.event_name == 'workflow_dispatch' && inputs.initial_import
+        run: npm run catalog:refresh -- --initial
+
+      - name: Refresh TCGdex once daily
+        if: github.event_name == 'schedule'
+        run: npm run catalog:refresh
+
       - name: Build site
         run: npm run build
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

@@ -1,14 +1,15 @@
+import CardBrowser from './CardBrowser';
 import ProfileDialog from './ProfileDialog';
 import { decodeProfile, PROFILE_HASH } from './profile';
 import { useEffect, useRef, useState } from 'react';
 import nationalDex from '../data/pokedex/national-dex.json';
-import englishSetCoverage from '../data/tcgdex/derived/set-coverage.json';
-import japaneseSetCoverage from '../data/tcgdex/ja/derived/set-coverage.json';
+import SETS from '../data/catalog-coverage.json';
 
 const STORAGE_KEY = 'pokemon-tracker-owned-v1';
 const MIN_RECOMMENDATION_OFFICIAL_CARDS = 50;
 const BASE_PATH = import.meta.env.BASE_URL.replace(/\/$/, '');
 const HOME_PATH = '/';
+const CARDS_PATH = '/cards';
 const PLANNER_PATH = '/planner';
 const FULL_ART_RARITY_FILTER = 'Illustration+Rare|Special+Illustration+Rare|Ultra+Rare';
 const EX_RARITY_FILTER =
@@ -31,10 +32,6 @@ const GENERATIONS = [
 const POKEMON_LIST = nationalDex;
 const POKEMON_BY_ID = new Map(POKEMON_LIST.map((pokemon) => [pokemon.id, pokemon]));
 const POKEMON_BY_SLUG = new Map(POKEMON_LIST.map((pokemon) => [pokemon.slug, pokemon]));
-const SETS = [
-  ...englishSetCoverage.map((set) => ({ ...set, market: 'English' })),
-  ...japaneseSetCoverage.map((set) => ({ ...set, market: 'Japanese' })),
-];
 const SETS_BY_POKEMON_ID = buildSetsByPokemonId(SETS);
 
 function buildSetsByPokemonId(sets) {
@@ -313,7 +310,7 @@ function buildEligibleSets(ownedPokemon) {
   const missingIds = new Set(missingPokemon.map((pokemon) => pokemon.id));
   const missingNamesById = new Map(missingPokemon.map((pokemon) => [pokemon.id, pokemon.name]));
 
-  const eligibleSets = SETS.map((set) => {
+  const eligibleSets = SETS.filter(set => !set.incomplete).map((set) => {
     const coveredMissingIds = (set.uniqueDexIds ?? []).filter((dexId) => missingIds.has(dexId));
     const uniquePokemonCount = set.uniquePokemonCount || 1;
     const missingCoveredCount = coveredMissingIds.length;
@@ -1073,6 +1070,13 @@ export default function App() {
           >
             Set Planner
           </button>
+          <button
+            type="button"
+            className={`nav-link${pathname === CARDS_PATH ? ' active' : ''}`}
+            onClick={() => navigateTo(CARDS_PATH)}
+          >
+            Card Browser
+          </button>
         </div>
 
         {!sharing && (
@@ -1092,7 +1096,9 @@ export default function App() {
         </div>
       )}
 
-      {sharing && !profile ? null : pathname === PLANNER_PATH ? (
+      {sharing && !profile ? null : pathname === CARDS_PATH ? (
+        <CardBrowser ownedPokemon={ownedPokemon} />
+      ) : pathname === PLANNER_PATH ? (
         <SetPlannerPage key={window.location.hash} ownedPokemon={ownedPokemon} />
       ) : currentPokemon ? (
         <PokemonDetailsPage
