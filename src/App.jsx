@@ -1,4 +1,3 @@
-import CardBrowser from './CardBrowser';
 import ProfileDialog from './ProfileDialog';
 import { decodeProfile, PROFILE_HASH } from './profile';
 import { useEffect, useRef, useState } from 'react';
@@ -9,7 +8,6 @@ const STORAGE_KEY = 'pokemon-tracker-owned-v1';
 const MIN_RECOMMENDATION_OFFICIAL_CARDS = 50;
 const BASE_PATH = import.meta.env.BASE_URL.replace(/\/$/, '');
 const HOME_PATH = '/';
-const CARDS_PATH = '/cards';
 const PLANNER_PATH = '/planner';
 const FULL_ART_RARITY_FILTER = 'Illustration+Rare|Special+Illustration+Rare|Ultra+Rare';
 const EX_RARITY_FILTER =
@@ -96,19 +94,17 @@ function getPathname() {
 
   const url = new URL(window.location.href);
   const redirectedRoute = url.searchParams.get('p');
-  if (redirectedRoute) {
-    const normalizedRedirect = normalizeRoutePath(redirectedRoute);
+  const withoutBase = BASE_PATH && url.pathname.startsWith(BASE_PATH)
+    ? url.pathname.slice(BASE_PATH.length) : url.pathname;
+  const route = normalizeRoutePath(redirectedRoute || withoutBase);
+  // Keep old Card Browser bookmarks, including shared profile hashes, usable.
+  const pathname = route === '/cards' ? HOME_PATH : route;
+  if (redirectedRoute || pathname !== route) {
     url.searchParams.delete('p');
-    url.pathname = BASE_PATH + normalizedRedirect;
+    url.pathname = BASE_PATH + pathname;
     window.history.replaceState({}, '', url.href);
-    return normalizedRedirect;
   }
-
-  const pathname = window.location.pathname;
-  const withoutBase =
-    BASE_PATH && pathname.startsWith(BASE_PATH) ? pathname.slice(BASE_PATH.length) : pathname;
-
-  return normalizeRoutePath(withoutBase);
+  return pathname;
 }
 
 function readRoute() {
@@ -878,8 +874,8 @@ function CollectionPage({
           <>
             <h1>Catch the full dex, one card at a time.</h1>
             <p className="hero-copy">
-              Track whether you own at least one card for every Pokemon, and browse matching cached sets
-              from the local TCGdex cache.
+              Track which Pokemon you own and use the Set Planner to find sets that cover
+              the most gaps in your collection.
             </p>
           </>
         )}
@@ -928,7 +924,8 @@ function CollectionPage({
         </div>
 
         <p className="hero-note">
-          Cached locally: {SETS.length} combined sets and {POKEMON_LIST.length} national dex entries.
+          Set data from <a href="https://tcgdex.dev/">TCGdex</a> ·{' '}
+          <a href={import.meta.env.BASE_URL + 'TCGdex-LICENSE.txt'}>MIT license</a>
         </p>
         {shared && (
           <div className="generation-filter-buttons" role="group" aria-label="Filter by collection status">
@@ -1070,13 +1067,6 @@ export default function App() {
           >
             Set Planner
           </button>
-          <button
-            type="button"
-            className={`nav-link${pathname === CARDS_PATH ? ' active' : ''}`}
-            onClick={() => navigateTo(CARDS_PATH)}
-          >
-            Card Browser
-          </button>
         </div>
 
         {!sharing && (
@@ -1096,9 +1086,7 @@ export default function App() {
         </div>
       )}
 
-      {sharing && !profile ? null : pathname === CARDS_PATH ? (
-        <CardBrowser ownedPokemon={ownedPokemon} />
-      ) : pathname === PLANNER_PATH ? (
+      {sharing && !profile ? null : pathname === PLANNER_PATH ? (
         <SetPlannerPage key={window.location.hash} ownedPokemon={ownedPokemon} />
       ) : currentPokemon ? (
         <PokemonDetailsPage

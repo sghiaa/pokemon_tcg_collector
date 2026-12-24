@@ -36,8 +36,8 @@ quotas. Re-running skips previously saved card details.
 
 Both `npm run dev` and `npm run build` use local files only. They generate
 `public/catalog/v1.json` if absent and derive `data/catalog-coverage.json` for
-the collection and set planner. The browser loads the larger published file
-only when opening Card Browser. Both generated files are ignored by Git.
+the collection and set planner. The site uses only the derived coverage.
+The full catalog is published for the next workflow run. Git ignores both files.
 Run `node --test test/*.test.js` to exercise the sync offline.
 
 The older `sync:tcgdex*` commands are standalone bulk import tools and are
